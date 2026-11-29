@@ -14,6 +14,8 @@ export const PYPI_URL = "https://pypi.org/project/asasked/";
 export const RELEASE_URL = `${GITHUB_URL}/releases/tag/v${VERSION}`;
 
 export const CONCORD_URL = "https://concord.solutions";
+/** AsAsked Lab: shops that take crypto, with the guard on every cart. */
+export const LAB_URL = "https://lab.asasked.dev";
 
 export const VI_URL = "https://github.com/agent-intent/verifiable-intent";
 
