@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { MARK_END, MARK_PATH } from "@/lib/mark";
-import { CONCORD_URL, GITHUB_URL, NAV, PYPI_URL, RELEASE_URL, STATUS, TOKEN, VERSION, VI_URL } from "@/lib/content";
+import { CONCORD_URL, GITHUB_URL, LAB_URL, NAV, PYPI_URL, RELEASE_URL, STATUS, TOKEN, VERSION, VI_URL } from "@/lib/content";
 
 /** Link into the public repository. */
 export function GitHubLink({ path = "", children }: { path?: string; children: React.ReactNode }) {
@@ -46,6 +46,9 @@ export function Header() {
               {item.label}
             </Link>
           ))}
+          <a href={LAB_URL} className="text-muted hover:text-ink">
+            Lab
+          </a>
           <GitHubLink>GitHub</GitHubLink>
           <a href={PYPI_URL} className="link">
             PyPI
@@ -71,6 +74,9 @@ export function Footer() {
               {item.label}
             </Link>
           ))}
+          <a href={LAB_URL} className="link">
+            Lab: shops that take crypto
+          </a>
         </nav>
         <p>
           Made by{" "}
