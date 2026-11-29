@@ -125,7 +125,12 @@ export default function TokenPage() {
         <h2 id="not"><a href="#not">What the token is not</a></h2>
         <ul>
           <li>Not a share in AsAsked or Concord, and not a claim on any income.</li>
-          <li>No voting rights, no access to anything, no promise of a price or a return.</li>
+          <li>No voting rights and no promise of a price or a return.</li>
+          <li>The guard and Lab are free and open to everyone. Holding the token doesn&apos;t unlock them.</li>
+          <li>
+            From time to time we thank early supporters, top holders included, with small extras such as a personal
+            AI agent. These are thank-yous, not part of what the token is, and they may change.
+          </li>
           <li>Not financial advice. Tokens like this can lose all their value.</li>
         </ul>
 
@@ -200,7 +205,7 @@ export default function TokenPage() {
         <ul>
           <li>We never message you first, on any platform.</li>
           <li>We never ask for your seed phrase, private key or wallet access.</li>
-          <li>We run no giveaways and no airdrops.</li>
+          <li>We run no token giveaways and no airdrops.</li>
         </ul>
         <p>Anyone who does any of this in our name is not us.</p>
 
