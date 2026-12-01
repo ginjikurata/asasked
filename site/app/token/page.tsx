@@ -66,7 +66,12 @@ function BurnProgress() {
         <ul>
           {TOKEN.burns.map((b) => (
             <li key={b.burnTx}>
-              {b.date}: {fmt(b.amount)} burned (<a href={`https://solscan.io/tx/${b.buyTx}`}>buyback</a>,{" "}
+              {b.date}: {fmt(b.amount)} burned (
+              {(Array.isArray(b.buyTx) ? b.buyTx : [b.buyTx]).map((tx, i, all) => (
+                <span key={tx}>
+                  <a href={`https://solscan.io/tx/${tx}`}>{all.length > 1 ? `buyback ${i + 1}` : "buyback"}</a>,{" "}
+                </span>
+              ))}
               <a href={`https://solscan.io/tx/${b.burnTx}`}>burn</a>).
             </li>
           ))}

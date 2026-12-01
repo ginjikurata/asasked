@@ -108,7 +108,17 @@ export const TOKEN = {
       buyTx: "29kKbgz9hjDNALNXrUpTD8mhBHUufDN8M3sEqV6aR7P63ds96EXJy21d6jdUwmw9BXt536EqxatVczeVJWCEsjNT",
       burnTx: "3Sfsh3CPhJvsbDPpVDbEE5fPDeYQQMavp9cMQg3Mc8nG59SXRgNxd8y784c9bJL7RtZLsvKLcAmtjQYJxFhwbXmh",
     },
-  ] as { date: string; amount: number; buyTx: string; burnTx: string }[],
+    {
+      date: "1 December 2026",
+      amount: 3_617_568.795206,
+      // two buybacks (2,416,323.757026 + 1,201,245.03818), burned in one transaction
+      buyTx: [
+        "P9nRjx8z4F9jADbrpxMNNNrvBa2ehynXsw1DmrfH561jwKJRQYazuaMc3NdS5jQRpo6A8SwMkezU4hBG3Yth67k",
+        "2fV4nYfUfohXTKNjj4Smwh4xXL7UW9D7spCzYsCQhqWfbgRiH6mKYq7zPZZw7qyuVUdgyZVa292YDpgp1AvCzuDC",
+      ],
+      burnTx: "5hhrieaDxz3B9g8LP9BWcA68G4AX2towoATZfUbaxn8vtaEvNt85cUVTrpjoux5prVVYBjfdjQCjXbub784pQzpq",
+    },
+  ] as { date: string; amount: number; buyTx: string | string[]; burnTx: string }[],
 };
 
 /** Status line in the header: facts about the last benchmark run. */
