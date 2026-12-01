@@ -47,7 +47,7 @@ export const TOKEN = {
     { text: "AI model costs: benchmark runs with more agents and the live “Try it” demo on this site." },
     { text: "The server and the domain for asasked.dev." },
     { text: "A paid DEX Screener profile for $ASASKED, so its page shows the real logo, links and description.", paid: "Done: paid from creator fees on 3 November 2026." },
-    { text: "The verified checkmark for the AsAsked account on X, so people can tell it from fakes.", paid: "Done: paid from creator fees on 3 November 2026." },
+    { text: "The verified checkmark for the AsAsked account on X, so people can tell it from fakes.", paid: "Done: bought on 3 November 2026 with the owner's own money, paid back to him from creator fees later in November." },
     { text: "Development time on the guard, the sandbox store and the benchmark." },
     { text: "Building our own AI agents that help us develop AsAsked." },
     { text: "Paying a second person to label and check dataset tasks, so the labels do not rest on one reviewer." },
@@ -65,7 +65,12 @@ export const TOKEN = {
     { pct: 10, what: "Buying back and burning $ASASKED" },
     { pct: 5, what: "The server and the domain" },
   ],
-  reports: [] as { month: string; text: string }[],
+  reports: [
+    {
+      month: "2 November – 1 December 2026",
+      text: "Creator fees claimed: 7.241977 SOL in 16 claims, $607 at the SOL price at the time of each claim. Spent: the DEX Screener profile, 3.26 SOL ($301, 49.5%); 9 buybacks, 1.05 SOL ($83, 13.7%): 8 of them burned in 7 burns, 10,621,745 $ASASKED, 53.1% of the 20,000,000 goal, and 1,118,628 bought on 1 December wait for the next burn; hosting $30, API access for AI agents about $30 and the X checkmark $15 (the owner paid for it with his own money on 3 November and was paid back), covered from fees through an exchange account ($75, 12.4%; about $14 went to exchange fees or is left there); the Claude subscription for development, $33 (5.4%); withdrawn by the owner, $83 (13.7%). Network fees for the launch and failed transactions: $2.5. Left in the fee wallet on 1 December: 0.271 SOL. The approved split was not followed this month: the DEX Screener profile, which is not in the split, took half of the fees, and nothing went to a second dataset reviewer or bug bounties yet. Every transaction is on chain from the fee wallet Cf3nmCGCHbshJzS7J8xHzxHyAMxKbTEG5o14e4zB7d6b.",
+    },
+  ] as { month: string; text: string }[],
   /** Total supply on chain at launch (getTokenSupply, 4 November 2026: 999,999,994.42 — pump.fun's 1,000,000,000 less ~5.58 burned by someone else). */
   supply: 1_000_000_000,
   /** Buyback-and-burn goal: 2% of the supply, burned from creator fees. The launcher's 353,134 tokens on the incinerator address do not count. */
