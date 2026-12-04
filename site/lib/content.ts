@@ -126,7 +126,15 @@ export const TOKEN = {
     {
       date: "4 December 2026",
       amount: 1_621_468.20199,
-      buyTx: [],
+      // six buybacks: 1,118,628.079615 on 1 December, five of about 100,000 on 2 December; burned in one transaction
+      buyTx: [
+        "4fgtcvRepYdq6nhdXHz69HHAN1vqdtdsdtQ5PfKTg5vWzNnGGcAZraxVV4cqPNuJLQE8y5Yo5FDCZMUwg2Ti5Y3G",
+        "ivSrzKuuypT8jfHHL7Wyk2kwDZGrxoiVSZme5gkRjU41ykdq2QVFLx633gM26oCmzWmDWRkGbubmAdBSU3uwBwt",
+        "EVGU5nB3s3NC7wDiqJ85yfZJtQAUzbWqy81KEtH7uoqAMZVi9u24veFVfkcgbpLdEfd3RwaHiPXFKqffjxaSqo7",
+        "3rPmw8T7KWqkrDce8LHXiTpKfKrwuqG32KN6LLBBhqcmFkuosqWh6QnoniNJobUz3WuVNL32FwXKtfvSHd3AwbXz",
+        "4tW9dEfz7m6uJFPjFRwE2MSU6mqUfMwgA8Hk8uWxmP4YFRtsdmNKJ2BAbydPTKgbronEUZkhz2nEx3qxU1q28jc",
+        "3564XUnVy9xEExuRRvdewBCq1CMQBWDBFJg3poN15sHP1EBHaDa8B8gAA5UfwAuQLfjEuZLY2kdY6bLdxiGhgPhd",
+      ],
       burnTx: "2fEETBFzgLoWKexzXsm1e8NyiRJ594Yc8S8PrfGhxV6F9kXPuYs2SRZL45s5GJka3ZnKSvpr3UHA1RBE9P1DG4e",
     },
   ] as { date: string; amount: number; buyTx: string | string[]; burnTx: string }[],
