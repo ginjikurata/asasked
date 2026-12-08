@@ -3,12 +3,13 @@
 /* ── Design tokens ─────────────────────────────────────────────── */
 /* A lab notebook: ink on white, pixel art in the margins, one signal red for "ask". */
 @theme {
-  /* Warm paper page, white cards, one signal red-orange for "ask". Light only. */
-  --color-paper: #faf8f4;
+  /* White page, quiet grey lines, a serif for the big words, one signal red-orange. Light only. */
+  --color-paper: #ffffff;
+  --color-wash: #f6f5f2; /* quiet fills: pills, user bubbles on white */
   --color-panel: #ffffff;
   --color-ink: #1b1a17;
   --color-muted: #625d54;
-  --color-faint: #6f6a60; /* 4.5:1 or more on paper, panel, the photo tile and signal-soft */
+  --color-faint: #6f6a60; /* 4.5:1 or more on paper, panel, wash and signal-soft */
   --color-line: #e9e4da;
   --color-signal: #e0371f;
   --color-signal-soft: #fde9e5;
@@ -17,6 +18,7 @@
 
   --font-sans: var(--font-inter-tight), system-ui, sans-serif;
   --font-mono: var(--font-plex-mono), ui-monospace, monospace;
+  --font-serif: var(--font-newsreader), Georgia, serif;
 }
 
 
@@ -76,4 +78,16 @@ body {
   max-width: 1080px;
   margin-inline: auto;
   padding-inline: var(--gutter);
+}
+
+/* The soft lilac light behind the ask box. Decorative only. */
+@utility glow {
+  background: radial-gradient(closest-side, rgb(206 190 255 / 0.7), rgb(255 208 188 / 0.35) 55%, transparent);
+  filter: blur(24px);
+  pointer-events: none;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
 }

@@ -38,6 +38,8 @@ Environment=LAB_DATA=/var/lib/asasked-lab
 Environment=LAB_PRODUCTS=$SITE/products.json
 Environment=LAB_MERCHANTS=$CODE/lib/merchants.json
 Environment=LAB_TRUST_PROXY=1
+# Test payments on Solana devnet and Base Sepolia only (test money; the server never signs). Remove to turn off.
+Environment=LAB_PAY=devnet
 EnvironmentFile=-/etc/asasked-lab/llm.env
 DynamicUser=yes
 StateDirectory=asasked-lab

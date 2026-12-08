@@ -10,7 +10,9 @@ RSYNC=$(command -v /opt/homebrew/bin/rsync || command -v rsync)
 
 "$RSYNC" -a --relative \
   server/main.mjs server/mcp.mjs server/catalog.mjs server/store.mjs \
-  server/woo.mjs server/invoice.mjs server/orders.mjs server/chat.mjs extension/guard.js \
+  server/woo.mjs server/shopify.mjs server/invoice.mjs server/orders.mjs server/chat.mjs extension/guard.js \
+  server/pay.mjs server/evmsig.mjs prototypes/request-payment/payreq.mjs prototypes/request-payment/paytx.mjs \
+  prototypes/request-payment/payevm.mjs \
   lib/intent.ts lib/products.ts lib/merchants.json package.json \
   "$ROOT_HOST:/opt/asasked-lab/"
 ssh "$ROOT_HOST" sh -s < deploy/api-remote.sh

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="asasked-test-merchant" content="AsAsked Test Shop">
+<title>Checkout · AsAsked Test Shop</title>
+<link rel="stylesheet" href="shop.css">
+</head>
+<body>
+<main>
+  <p class="tag">Test shop · no real money or cards</p>
+  <h1>Checkout</h1>
+  <p class="m"><a href="/test-shop">Back to the test shop</a></p>
+  <h2>Your order</h2>
+  <table id="cart" aria-label="Order summary"><tbody></tbody></table>
+  <p class="row" style="margin-top:8px"><button type="button" class="s" id="fee">Add a surprise fee (test)</button></p>
+  <h2>Card</h2>
+  <p class="m">Only test cards issued by the AsAsked Lab extension are accepted. Any other number is declined.</p>
+  <form id="pay" autocomplete="off">
+    <label class="w">Card number<input id="card_number" inputmode="numeric" required></label>
+    <label>Expiry (MM/YY)<input id="card_exp" required></label>
+    <label>CVC<input id="card_cvc" inputmode="numeric" required></label>
+    <div class="row"><button type="submit">Place test order</button></div>
+    <p id="result" role="status" aria-live="polite"></p>
+  </form>
+</main>
+<script src="shop.js"></script>
+</body>
+</html>

@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "AsAsked Lab checkout helper",
-  "version": "0.2.0",
-  "description": "Fills a store's checkout with delivery details kept in this browser and checks the cart and the crypto invoice before you pay. It never pays, signs or places an order for you.",
+  "version": "0.3.0",
+  "description": "Fills a store's checkout with delivery details kept in this browser and checks the cart and the crypto invoice before you pay. On the AsAsked Test Shop it also tries out one-time test cards. It never pays, signs or places an order for you.",
   "permissions": [
     "storage"
   ],
@@ -24,6 +24,17 @@
       ],
       "js": [
         "lab.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://lab.asasked.dev/test-shop/checkout*"
+      ],
+      "js": [
+        "guard.js",
+        "panel.js",
+        "testcard.js"
       ],
       "run_at": "document_idle"
     },

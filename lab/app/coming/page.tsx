@@ -46,6 +46,13 @@ const STEPS: Step[] = [
     links: [["/chat", "Open the chat"]],
   },
   {
+    tag: "Testing · devnet test money",
+    now: true,
+    title: "Pay from your own wallet, with test money first",
+    body: "On your account you can try the whole payment with 1 test USDC on Solana devnet or Base Sepolia: no store, no order, no real money. You sign in your wallet; the page shows paid once the chain confirms it. We never hold your keys, and the server never signs.",
+    links: [["/account#test-payment", "Try a test payment"]],
+  },
+  {
     tag: "Later",
     title: "Let the agent pay within a limit you set",
     body: "Give the agent an allowance you choose and can revoke at any moment. Anything the guard isn't sure about still waits for you. This comes only after a legal review and an independent security check.",

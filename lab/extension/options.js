@@ -14,7 +14,7 @@ f.addEventListener("submit", (e) => {
   chrome.storage.local.set({ profile }, () => say("Saved in this browser."));
 });
 document.getElementById("clear").onclick = () =>
-  chrome.storage.local.remove(["profile", "order", "checkout"], () => {
+  chrome.storage.local.remove(["profile", "order", "checkout", "testCards"], () => {
     f.reset();
     say("Deleted.");
   });

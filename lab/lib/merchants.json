@@ -24,7 +24,7 @@
     "gateway": "Shopify Payments",
     "network": "Base",
     "status": "yes",
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "how": "https://alexlexington.com/pages/pay-with-usdc — USDC payment page;"
   },
   {
@@ -94,7 +94,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-28",
+    "checked": "2026-12-01",
     "how": "https://www.bottegasenatore.com/faq/ — FAQ: cryptocurrency via BitPay;"
   },
   {
@@ -164,7 +164,7 @@
     "gateway": "own",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "how": "https://coinsbee.com — homepage: pay with crypto;"
   },
   {
@@ -206,7 +206,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "how": "https://crmjewelers.com/pages/bitcoin-crypto — Bitcoin/crypto page;"
   },
   {
@@ -234,7 +234,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "how": "https://davidsw.com/about/crypto/ — BitPay option at checkout;"
   },
   {
@@ -262,7 +262,7 @@
     "gateway": "Shopify Payments",
     "network": "Base",
     "status": "yes",
-    "checked": "2026-11-28",
+    "checked": "2026-12-01",
     "how": "https://www.djkit.com/blogs/news/drop-the-bass-not-your-cash-djkit-now-accepts-usdc-payments — USDC at checkout;"
   },
   {
@@ -276,7 +276,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "how": "https://fastprivatejet.com/en/secure-payment — crypto payment;"
   },
   {
@@ -318,7 +318,7 @@
     "gateway": "Shopify Payments",
     "network": "Base",
     "status": "yes",
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "how": "https://growershouse.com/pages/pay-with-usdc-cryptocurrency-at-checkout — USDC at checkout;"
   },
   {
@@ -332,7 +332,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-28",
+    "checked": "2026-12-01",
     "how": "https://hostkey.com/dedicated-servers/bitcoin/ — crypto via BitPay;"
   },
   {
@@ -346,7 +346,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-28",
+    "checked": "2026-12-01",
     "how": "https://www.jasboutique.co.uk/cryptocurrency/ — BitPay: BTC, ETH;"
   },
   {
@@ -360,7 +360,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "how": "https://jetfinder.com/private-jet-crypto/ — crypto payment;"
   },
   {
@@ -374,7 +374,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "how": "https://jewelryaffairs.com/pages/bitcoin-litecoin-ethereum-currency — BTC/LTC/ETH;"
   },
   {
@@ -402,7 +402,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "how": "https://jomashop.com/pay-with-bitcoin-ethereum-dogecoin-sale.html — BTC/ETH/DOGE;"
   },
   {
@@ -416,7 +416,7 @@
     "gateway": "unknown",
     "network": "",
     "status": "yes",
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "how": "https://keepshooting.com/pay-with-crypto-at-keep-shooting — crypto checkout;"
   },
   {
@@ -430,7 +430,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-28",
+    "checked": "2026-12-01",
     "how": "https://www.leibish.com/pages/leibish-cryptocurrency-payment-policy — crypto via BitPay, online orders;"
   },
   {
@@ -444,7 +444,7 @@
     "gateway": "Shopify Payments",
     "network": "Base+",
     "status": "yes",
-    "checked": "2026-11-28",
+    "checked": "2026-12-01",
     "how": "https://lindaslook.com/pages/pay-with-usdc-cryptocurrency-at-checkout — USDC on Base at checkout;"
   },
   {
@@ -458,7 +458,7 @@
     "gateway": "Shopify Payments",
     "network": "Base+",
     "status": "yes",
-    "checked": "2026-11-28",
+    "checked": "2026-12-01",
     "how": "https://littlewildkid.store/pages/faq — FAQ: USDC accepted;"
   },
   {
@@ -472,7 +472,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "how": "https://lodgis.com/en/paris,long-term-rentals/how-to-pay-with-bitcoins/ — Bitcoin;"
   },
   {
@@ -486,7 +486,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "how": "https://lunajets.com/en/why-lunajets/private-jet-hire-cost/pay-with-cryptocurrency — crypto;"
   },
   {
@@ -500,7 +500,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "how": "https://mackabler.dk/faqs/om-betaling/hvordan-betaler-jeg-med-bitcoin-hos-jer.html — bitcoin in the cart;"
   },
   {
@@ -514,7 +514,7 @@
     "gateway": "Shopify Payments",
     "network": "Base",
     "status": "yes",
-    "checked": "2026-11-28",
+    "checked": "2026-12-01",
     "how": "https://help.maingear.com/article/13-does-maingear-accept-bitcoin — BTC, ETH, USDC;"
   },
   {
@@ -528,7 +528,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "how": "Pay with BitPay badge in footer;"
   },
   {
@@ -542,7 +542,7 @@
     "gateway": "Shopify Payments",
     "network": "Base",
     "status": "yes",
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "how": "https://www.mdcnorte.com/pages/payment-methods — USDC on Base for online orders;"
   },
   {
@@ -570,7 +570,7 @@
     "gateway": "Shopify Payments",
     "network": "Base",
     "status": "yes",
-    "checked": "2026-11-28",
+    "checked": "2026-12-01",
     "how": "https://mukorombolt.hu/en/blogs/hirek/uj-fizetesi-lehetoseg-usdc-kriptovaluta — new payment option: USDC;"
   },
   {
@@ -640,7 +640,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "how": "https://onlinecarstereo.com/Help/bitpay-faq.aspx — BitPay;"
   },
   {
@@ -654,7 +654,7 @@
     "gateway": "Shopify Payments",
     "network": "Base+",
     "status": "yes",
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "how": "pi-usdc icon + UCP catalog;"
   },
   {
@@ -682,7 +682,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-28",
+    "checked": "2026-12-01",
     "how": "https://plusshop.ca/pages/bitpayplus — BitPay page;"
   },
   {
@@ -696,7 +696,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "how": "https://privatefly.com/about/bitcoin-payments-for-private-flights.html — Bitcoin;"
   },
   {
@@ -710,7 +710,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-28",
+    "checked": "2026-12-01",
     "how": "https://help.providentmetals.com/article/261-how-do-i-pay-with-bitcoin — Bitcoin via BitPay;"
   },
   {
@@ -724,7 +724,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-28",
+    "checked": "2026-12-01",
     "how": "https://m.qeeq.com/rent-a-car-with-bitcoin — BTC, BCH, ETH, XRP, stablecoins;"
   },
   {
@@ -738,7 +738,7 @@
     "gateway": "Shopify Payments",
     "network": "Base",
     "status": "yes",
-    "checked": "2026-11-28",
+    "checked": "2026-12-01",
     "how": "https://raydin.store/pages/articles — now accepting USDC;"
   },
   {
@@ -752,7 +752,7 @@
     "gateway": "Shopify Payments",
     "network": "Base+",
     "status": "yes",
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "how": "https://hot-tent.com/pages/payment-policy — USDC at checkout via Shopify Payments;"
   },
   {
@@ -780,7 +780,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-28",
+    "checked": "2026-12-01",
     "how": "https://safari-guru.com/2021/11/18/the-next-generation-of-safari-bookings/ — payments via BitPay (page from 2021);"
   },
   {
@@ -850,7 +850,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-28",
+    "checked": "2026-12-01",
     "how": "https://simply-jet.ch/en/crypto-payments — cryptocurrency via BitPay;"
   },
   {
@@ -892,7 +892,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "how": "https://the1916company.com/payment-options/ — BitPay listed;"
   },
   {
@@ -934,7 +934,7 @@
     "gateway": "Triple-A",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "how": "https://tradingview.com/support/solutions/43000485536 — crypto via Triple-A;"
   },
   {
@@ -948,7 +948,7 @@
     "gateway": "Confirmo",
     "network": "USDC Ethereum only",
     "status": "yes",
-    "checked": "2026-11-27",
+    "checked": "2026-12-01",
     "how": "https://trezor.io/faqs — pay with crypto in shop;"
   },
   {
@@ -962,7 +962,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-28",
+    "checked": "2026-12-01",
     "how": "https://www.truefacet.com/bitpay-terms — checkout with crypto via BitPay;"
   },
   {
@@ -976,7 +976,7 @@
     "gateway": "unknown",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-28",
+    "checked": "2026-12-01",
     "how": "https://shopvoltvault.com/pay-with-usdc — USDC on Base, Ethereum, Solana;"
   },
   {
@@ -991,7 +991,7 @@
     "network": "multi",
     "status": "yes",
     "checked": "2026-11-27",
-    "how": "https://docs.vultr.com — payment methods incl. crypto;"
+    "how": "https://docs.vultr.com/support/platform/billing/what-payment-methods-do-you-accept — crypto via BitPay (BTC ETH USDC and more);"
   },
   {
     "name": "Wrist Aficionado",
@@ -1004,7 +1004,7 @@
     "gateway": "BitPay",
     "network": "multi",
     "status": "yes",
-    "checked": "2026-11-28",
+    "checked": "2026-12-01",
     "how": "https://wristaficionado.com/pages/bitpay — now accepting BitPay;"
   }
 ]

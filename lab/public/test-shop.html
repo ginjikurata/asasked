@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>AsAsked Test Shop</title>
+<link rel="stylesheet" href="/test-shop/shop.css">
+</head>
+<body>
+<main>
+  <p class="tag">Test shop · nothing here is sold · no real money or cards</p>
+  <h1>AsAsked Test Shop</h1>
+  <p class="m">A practice store for the AsAsked Lab one-time card prototype. With the AsAsked Lab extension installed, click Buy: the extension checks the cart on the checkout, issues a one-time <b>test</b> card for the exact total and types it into the card fields. You place the test order yourself.</p>
+  <ul class="grid">
+    <li>
+      <h2>Field Notebook</h2>
+      <p class="m">Dot grid, 96 pages. Option: A5.</p>
+      <p class="price">$24.00</p>
+      <a class="b" href="/test-shop/checkout.html?item=notebook" data-asasked-order='{"title":"Field Notebook","size":"A5","price":24,"currency":"USD","store":"test-shop"}'>Buy</a>
+    </li>
+    <li>
+      <h2>Canvas Tote</h2>
+      <p class="m">Natural canvas. Option: Large.</p>
+      <p class="price">$38.00</p>
+      <a class="b" href="/test-shop/checkout.html?item=tote" data-asasked-order='{"title":"Canvas Tote","size":"Large","price":38,"currency":"USD","store":"test-shop"}'>Buy</a>
+    </li>
+  </ul>
+  <h2>Carts that should be stopped</h2>
+  <p class="m">These open the checkout with a cart that differs from what you clicked. The extension should refuse to issue a card.</p>
+  <ul class="links">
+    <li><a href="/test-shop/checkout.html?item=notebook&amp;tamper=qty" data-asasked-order='{"title":"Field Notebook","size":"A5","price":24,"currency":"USD","store":"test-shop"}'>Notebook, but the cart has 2</a></li>
+    <li><a href="/test-shop/checkout.html?item=notebook&amp;tamper=price" data-asasked-order='{"title":"Field Notebook","size":"A5","price":24,"currency":"USD","store":"test-shop"}'>Notebook, but the price went up</a></li>
+    <li><a href="/test-shop/checkout.html?item=tote&amp;tamper=swap" data-asasked-order='{"title":"Canvas Tote","size":"Large","price":38,"currency":"USD","store":"test-shop"}'>Tote, but the cart holds a notebook</a></li>
+  </ul>
+</main>
+</body>
+</html>

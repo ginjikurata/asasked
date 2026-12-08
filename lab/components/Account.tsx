@@ -6,6 +6,7 @@
 import { useEffect, useRef, useState } from "react";
 import { EMPTY, LockError, open, seal, signForLock, type Address, type Box } from "@/lib/addressBox";
 import { findWallets, forget, getSession, onWalletChange, short, signIn, signOut, type WalletChoice } from "@/lib/wallet";
+import { TestPay } from "@/components/TestPay";
 
 type Prefs = { sizes?: Record<string, string>; budget?: number; stores?: string[]; crypto_only?: boolean };
 type Agent = { id: string; name: string; scopes: string[]; created: number; expires: number; last_used: number | null; revoked: number | null };
@@ -47,7 +48,7 @@ type Order = {
   expires: number;
 };
 type Verdict = "pass" | "check" | "stop";
-type Profile = { address: string; prefs: Prefs; history: { q: string }[]; agents: Agent[]; carts: Cart[]; orders?: Order[] };
+type Profile = { address: string; prefs: Prefs; history: { q: string }[]; agents: Agent[]; carts: Cart[]; orders?: Order[]; pay?: "devnet" | null };
 type Grant = { id: string; name: string; token: string; mcp_url: string; expires: number };
 type Store = { name: string; domain: string };
 
@@ -140,7 +141,7 @@ export function Account({ stores }: { stores: Store[] }) {
   // A wallet signature for this account: connects the wallet the person signed in with and checks it is the same address.
   async function signWith(text: string, address?: string) {
     const w = wallets.find((x) => x.name === walletName.current) ?? wallets[0];
-    if (!w) throw new Error("No Solana wallet found in this browser.");
+    if (!w) throw new Error("No wallet found in this browser.");
     const acct = await w.connect();
     if (address && acct.address !== address) throw new Error(`Switch your wallet to ${short(address)} and try again.`);
     walletName.current = w.name;
@@ -150,7 +151,7 @@ export function Account({ stores }: { stores: Store[] }) {
   // The key for the delivery address: a signature of the fixed lock text from the signed-in wallet.
   async function lockKey(address: string, check: boolean) {
     const w = wallets.find((x) => x.name === walletName.current) ?? wallets[0];
-    if (!w) throw new Error("No Solana wallet found in this browser.");
+    if (!w) throw new Error("No wallet found in this browser.");
     const acct = await w.connect();
     if (acct.address !== address) throw new Error(`Switch your wallet to ${short(address)} and try again.`);
     walletName.current = w.name;
@@ -195,7 +196,8 @@ export function Account({ stores }: { stores: Store[] }) {
       <DeliveryAddress wallet={profile.address} lockKey={lockKey} />
       <Agents profile={profile} signWith={signWith} reload={load} />
       <Carts carts={profile.carts} reload={load} />
-      <Orders orders={profile.orders ?? []} wallet={profile.address} lockKey={lockKey} reload={load} />
+      <Orders orders={profile.orders ?? []} wallet={profile.address} lockKey={lockKey} reload={load} pay={profile.pay ?? null} />
+      {profile.pay === "devnet" && <TryPay />}
       <Stored history={profile.history.length} onDeleted={() => (forget(), setProfile(null), setState("out"))} />
     </div>
   );
@@ -256,19 +258,35 @@ function SignIn({ wallets, walletName, onDone }: { wallets: WalletChoice[]; wall
               href={`https://phantom.app/ul/browse/${encodeURIComponent("https://lab.asasked.dev/account")}?ref=${encodeURIComponent("https://lab.asasked.dev")}`}
               className="link"
             >
-              Open in Phantom app
+              Phantom
+            </a>
+            ,{" "}
+            <a href="https://metamask.app.link/dapp/lab.asasked.dev/account" className="link">
+              MetaMask
+            </a>{" "}
+            or{" "}
+            <a href={`https://go.cb-w.com/dapp?cb_url=${encodeURIComponent("https://lab.asasked.dev/account")}`} className="link">
+              Coinbase Wallet
             </a>
             .
           </span>
-          No Solana wallet found in this browser. Install{" "}
+          No wallet found in this browser. Install a Solana wallet (
           <a href="https://phantom.com/download" target="_blank" rel="noopener noreferrer" className="link">
             Phantom
-          </a>{" "}
-          or{" "}
+          </a>
+          ,{" "}
           <a href="https://solflare.com/download" target="_blank" rel="noopener noreferrer" className="link">
             Solflare
           </a>
-          , then reload this page.
+          ) or an EVM wallet (
+          <a href="https://metamask.io/download" target="_blank" rel="noopener noreferrer" className="link">
+            MetaMask
+          </a>
+          ,{" "}
+          <a href="https://www.coinbase.com/wallet/downloads" target="_blank" rel="noopener noreferrer" className="link">
+            Coinbase Wallet
+          </a>
+          ), then reload this page.
         </p>
       )}
       {error && <p className="mt-2 text-[12px] text-[#9a6a0c]">{error}</p>}
@@ -820,16 +838,40 @@ const STATUS: Record<Order["status"], string> = {
   expired: "Expired, not ordered",
 };
 
+
+// A devnet try-out with no store: the whole path (QR, phone wallet, browser extension, chain check)
+// for anyone signed in, without placing a real order first.
+function TryPay() {
+  const ref = useRef<HTMLElement>(null);
+  // The section appears only after the profile loads, so a /account#test-payment link scrolls here itself.
+  useEffect(() => {
+    if (location.hash === "#test-payment") ref.current?.scrollIntoView({ block: "start" });
+  }, []);
+  return (
+    <section id="test-payment" ref={ref} className="scroll-mt-16">
+      <Head
+        title="Try a test payment"
+        note="See how paying works here, with test money on Solana devnet or Base Sepolia. You sign in your own wallet; we only read the chain. Faucets: faucet.solana.com for devnet SOL, faucet.circle.com for test USDC on both networks."
+      />
+      <div className={`${card} text-sm`}>
+        <TestPay tryOut />
+      </div>
+    </section>
+  );
+}
+
 function Orders({
   orders,
   wallet,
   lockKey,
   reload,
+  pay,
 }: {
   orders: Order[];
   wallet: string;
   lockKey: (address: string, check: boolean) => Promise<Uint8Array>;
   reload: () => Promise<unknown>;
+  pay: "devnet" | null;
 }) {
   const [busy, setBusy] = useState("");
   const [sure, setSure] = useState("");
@@ -949,6 +991,7 @@ function Orders({
                             Pay on BitPay with your wallet
                           </a>
                         )}
+                        {pay === "devnet" && o.invoice.verdict !== "stop" && o.invoice.pay && <TestPay orderId={o.id} />}
                       </>
                     ) : (
                       <p className="text-muted">No invoice from the store.</p>

@@ -85,7 +85,7 @@ export function WalletButton() {
         onClick={() => setOpen((o) => !o)}
         aria-expanded={open}
         aria-haspopup="dialog"
-        className={`grid h-8 min-w-8 place-items-center whitespace-nowrap rounded-full border px-2 text-sm sm:px-3 ${
+        className={`grid h-10 min-w-10 place-items-center whitespace-nowrap rounded-full border px-2 text-sm font-medium sm:px-5 ${
           session ? "border-line bg-panel font-mono text-[12px]" : "border-ink bg-ink text-paper hover:bg-ink/85"
         }`}
       >
@@ -113,7 +113,7 @@ export function WalletButton() {
         <div
           role="dialog"
           aria-label={session ? "Your wallet" : "Connect a wallet"}
-          className="absolute right-0 top-10 z-30 whitespace-normal w-[min(20rem,calc(100vw-2*var(--gutter)))] rounded-2xl border border-line bg-paper p-4 text-sm shadow-[0_12px_40px_-12px_rgba(0,0,0,0.25)]"
+          className="absolute right-0 top-12 z-30 whitespace-normal w-[min(20rem,calc(100vw-2*var(--gutter)))] rounded-2xl border border-line bg-paper p-4 text-sm shadow-[0_12px_40px_-12px_rgba(0,0,0,0.25)]"
         >
           {session ? (
             <>
@@ -203,15 +203,23 @@ export function WalletButton() {
                 </ul>
               ) : (
                 <p className="mt-3 rounded-xl bg-panel p-3 leading-snug">
-                  No Solana wallet found in this browser. Install{" "}
+                  No wallet found in this browser. Install a Solana wallet (
                   <a href="https://phantom.com/download" target="_blank" rel="noopener noreferrer" className="link">
                     Phantom
-                  </a>{" "}
-                  or{" "}
+                  </a>
+                  ,{" "}
                   <a href="https://solflare.com/download" target="_blank" rel="noopener noreferrer" className="link">
                     Solflare
                   </a>
-                  , then reload this page.
+                  ) or an EVM wallet (
+                  <a href="https://metamask.io/download" target="_blank" rel="noopener noreferrer" className="link">
+                    MetaMask
+                  </a>
+                  ,{" "}
+                  <a href="https://www.coinbase.com/wallet/downloads" target="_blank" rel="noopener noreferrer" className="link">
+                    Coinbase Wallet
+                  </a>
+                  ), then reload this page.
                 </p>
               )}
               {error && <p className="mt-2 text-[12px] text-[#9a6a0c]">{error}</p>}

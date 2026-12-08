@@ -4,3 +4,7 @@ next-env.d.ts
 tsconfig.tsbuildinfo
 out
 server/data
+
+# generated catalog data and other shops' product images (scripts/products-*.mjs)
+public/p/
+public/products.json

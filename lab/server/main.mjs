@@ -6,6 +6,7 @@
 //   LAB_DATA     folder for the SQLite file (default server/data)
 //   LAB_PRODUCTS path to products.json (default ../public/products.json)
 //   LAB_STATIC   for local checks only: also serve this folder (e.g. out/) like Caddy does
+//   LAB_PAY      devnet turns on test payments for placed orders (off by default); LAB_SOLANA_RPC is in pay.mjs
 //   LAB_LLM      the chat's model: stub (rules only, default) or claude; its LAB_CLAUDE_* and LAB_FALLBACK_* settings are in chat.mjs
 import { createServer } from "node:http";
 import { createPublicKey, randomBytes, verify } from "node:crypto";
@@ -17,6 +18,8 @@ import { chatTurn } from "./chat.mjs";
 import * as orders from "./orders.mjs";
 import { clear as clearStoreCart } from "./woo.mjs";
 import * as S from "./store.mjs";
+import * as pay from "./pay.mjs";
+import { evmSignedBy, isEvmAddress } from "./evmsig.mjs";
 
 const PORT = Number(process.env.LAB_PORT ?? 3103);
 const SECURE = ORIGIN.startsWith("https://");
@@ -42,10 +45,14 @@ function base58(s) {
   }
   return Buffer.from(bytes);
 }
-const isAddress = (a) => base58(a)?.length === 32;
+const isSolana = (a) => base58(a)?.length === 32;
+// An account is a Solana address (base58) or an EVM address (0x…, kept in lower case).
+const isAddress = (a) => typeof a === "string" && (isEvmAddress(a) || isSolana(a));
+const account = (a) => (isEvmAddress(a) ? a.toLowerCase() : a);
 
-// Ed25519: a Solana address is the raw public key.
+// Ed25519 for Solana (the address is the raw public key); personal_sign (EIP-191) for EVM.
 function signedBy(address, text, signatureB64) {
+  if (isEvmAddress(address)) return evmSignedBy(address, text, signatureB64);
   try {
     const raw = base58(address);
     const sig = Buffer.from(String(signatureB64), "base64");
@@ -202,8 +209,9 @@ async function api(req, res, path) {
   if (path === "/api/auth/challenge" && m === "POST") {
     sameOrigin(req);
     limit(req, "auth", 20);
-    const { address } = await body(req);
-    if (!isAddress(address)) throw new HttpError(400, "That is not a Solana wallet address.");
+    const b = await body(req);
+    if (!isAddress(b.address)) throw new HttpError(400, "That is not a Solana or EVM wallet address.");
+    const address = account(b.address);
     const nonce = randomBytes(12).toString("hex");
     const text = signInText(address, nonce);
     S.addChallenge({ nonce, address, purpose: "signin", text, expires: Date.now() + 5 * 60_000 });
@@ -236,7 +244,7 @@ async function api(req, res, path) {
     const address = signedIn(req);
     if (m === "GET") {
       const p = S.getProfile(address);
-      return send(res, 200, { ...p, agents: S.listAgents(address), carts: S.listCarts(address), orders: S.listOrders(address) });
+      return send(res, 200, { ...p, agents: S.listAgents(address), carts: S.listCarts(address), orders: S.listOrders(address), pay: pay.MODE });
     }
     sameOrigin(req);
     if (m === "PUT") {
@@ -330,7 +338,7 @@ async function api(req, res, path) {
     limit(req, "chat", 30);
     const address = S.sessionAddress(cookies(req)[COOKIE]) ?? null;
     const b = await body(req);
-    const out = await chatTurn({ messages: b.messages, state: b.state }, address);
+    const out = await chatTurn({ messages: b.messages, state: b.state, country: b.country }, address);
     return send(res, out.error ? 400 : 200, out);
   }
   if (path === "/api/orders") {
@@ -361,6 +369,69 @@ async function api(req, res, path) {
       return send(res, 200, { order: o });
     } catch (e) {
       if (e instanceof orders.OrderError) return send(res, e.status, { error: e.message, order: e.order });
+      throw e;
+    }
+  }
+  // Test payments (LAB_PAY=devnet): an unsigned request the person signs in their own wallet.
+  r = pay.MODE && path.match(/^\/api\/orders\/([\w-]{1,20})\/pay$/);
+  if (r && m === "POST") {
+    const address = signedIn(req);
+    sameOrigin(req);
+    limit(req, "pay", 20);
+    try {
+      return send(res, 200, { payment: await pay.payOrder(address, r[1]) });
+    } catch (e) {
+      if (e instanceof pay.PayRefused) return send(res, e.status, { error: e.message, lines: e.lines });
+      throw e;
+    }
+  }
+  // "Buy" in the chat (test network): the person's click on a prepared cart. The model has no tool for it.
+  r = pay.MODE && path.match(/^\/api\/orders\/([\w-]{1,20})\/testbuy$/);
+  if (r && m === "POST") {
+    const address = signedIn(req);
+    sameOrigin(req);
+    limit(req, "testbuy", 10);
+    try {
+      return send(res, 200, { payment: await pay.payCart(address, r[1]) });
+    } catch (e) {
+      if (e instanceof pay.PayRefused) return send(res, e.status, { error: e.message, lines: e.lines });
+      throw e;
+    }
+  }
+  if (pay.MODE && path === "/api/pay/try" && m === "POST") {
+    const address = signedIn(req);
+    sameOrigin(req);
+    limit(req, "paytry", 10);
+    const b = await body(req);
+    try {
+      return send(res, 200, { payment: await pay.payDemo(address, b.to, b.network ?? "solana-devnet") });
+    } catch (e) {
+      if (e instanceof pay.PayRefused) return send(res, e.status, { error: e.message, lines: e.lines });
+      throw e;
+    }
+  }
+  r = pay.MODE && path.match(/^\/api\/pay\/([\w-]{1,20})\/tx$/);
+  if (r && m === "POST") {
+    const address = signedIn(req);
+    sameOrigin(req);
+    limit(req, "paytx", 20);
+    // A Base Sepolia request sends {from}: the EVM wallet connected in the browser.
+    const b = /^application\/json\b/i.test(req.headers["content-type"] ?? "") ? await body(req) : {};
+    try {
+      return send(res, 200, { transaction: await pay.payTransaction(address, r[1], b.from) });
+    } catch (e) {
+      if (e instanceof pay.PayRefused) return send(res, e.status, { error: e.message });
+      throw e;
+    }
+  }
+  r = pay.MODE && path.match(/^\/api\/pay\/([\w-]{1,20})$/);
+  if (r && m === "GET") {
+    const address = signedIn(req);
+    limit(req, "paycheck", 60);
+    try {
+      return send(res, 200, { payment: await pay.payStatus(address, r[1]) });
+    } catch (e) {
+      if (e instanceof pay.PayRefused) return send(res, e.status, { error: e.message });
       throw e;
     }
   }
