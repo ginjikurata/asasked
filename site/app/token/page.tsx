@@ -88,7 +88,7 @@ export default function TokenPage() {
         <p className="text-muted">
           {TOKEN.launched ? "We launched" : "We plan to launch"} ${TOKEN.ticker}, a token on pump.fun, to pay for
           work on AsAsked. Creator fees from trading {TOKEN.launched ? "go" : "will go"} to development. The code stays
-          free and open, and nothing about it depends on the token.
+          free and open and works without the token. Holding it will also give free full access to the AsAsked agent.
         </p>
         <p className="meta mt-8">Contract address · Solana</p>
         <p className="mt-2 font-mono text-[15px] break-all md:text-base">
@@ -127,14 +127,38 @@ export default function TokenPage() {
           is not part of the guard and is never needed to use it.
         </p>
 
+        <h2 id="access"><a href="#access">Agent access for holders</a></h2>
+        <p>
+          We&apos;re building paid access to the AsAsked agent on Lab. It is not live yet: today the agent chat and
+          payments work as before.
+        </p>
+        <p>
+          Full access means unlimited agent chat and paying within a limit you set, in the chat and through MCP. There
+          will be two ways to get it:
+        </p>
+        <ul>
+          <li>Hold a set % of the ${TOKEN.ticker} supply, at no cost. Your tokens stay in your wallet.</li>
+          <li>Or pay 20 USDC a month.</li>
+        </ul>
+        <p>
+          Free for everyone: the store catalog, search, the guard, the browser extension and MCP for your own agent,
+          where you sign every payment. Plus 10 agent chat requests per wallet to try it.
+        </p>
+        <p>
+          We&apos;ll announce the exact % and the full terms once it&apos;s built. We never hold your money or keys.
+        </p>
+
         <h2 id="not"><a href="#not">What the token is not</a></h2>
         <ul>
           <li>Not a share in AsAsked or Concord, and not a claim on any income.</li>
           <li>No voting rights and no promise of a price or a return.</li>
-          <li>The guard and Lab are free and open to everyone. Holding the token doesn&apos;t unlock them.</li>
+          <li>
+            The guard, the catalog, search, the extension and MCP for your own agent stay free for everyone. The token
+            only adds full agent access (<a href="#access" className="link">see above</a>).
+          </li>
           <li>
             From time to time we thank early supporters, top holders included, with small extras such as a personal
-            AI agent. These are thank-yous, not part of what the token is, and they may change.
+            AI agent. These are thank-yous, separate from agent access, and they may change.
           </li>
           <li>Not financial advice. Tokens like this can lose all their value.</li>
         </ul>
