@@ -137,6 +137,12 @@ export const TOKEN = {
       ],
       burnTx: "2fEETBFzgLoWKexzXsm1e8NyiRJ594Yc8S8PrfGhxV6F9kXPuYs2SRZL45s5GJka3ZnKSvpr3UHA1RBE9P1DG4e",
     },
+    {
+      date: "8 December 2026",
+      amount: 3_428_252.428787,
+      buyTx: [],
+      burnTx: "5boAZ57tctWPMJt3KXMKShZiyDcFJDPUtkSvVpCC23TkxkFwhYMMBpaam38jikYuPMZ3CF5ZQWevYJMcXnD9aAsC",
+    },
   ] as { date: string; amount: number; buyTx: string | string[]; burnTx: string }[],
 };
 
