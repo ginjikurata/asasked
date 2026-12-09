@@ -6,6 +6,14 @@ import { BITPAY } from "./invoice.mjs";
 
 export const STORE = { domain: "bottegasenatore.com", name: "Bottega Senatore", payment: "bitpay_checkout_gateway" };
 const BASE = (process.env.LAB_WOO_BASE ?? "https://bottegasenatore.com/wp-json/wc/store/v1").replace(/\/+$/, "");
+const HOME = new URL(BASE);
+const bare = (h) => h.replace(/^www\./, "");
+// A link on the store's own site: https on the same host (www. or not), default port. A loopback stub
+// (only via LAB_WOO_BASE) must match its origin exactly, so 127.0.0.1.example or another port fail.
+const onStore = (u) =>
+  HOME.hostname === "127.0.0.1"
+    ? u.origin === HOME.origin
+    : u.protocol === "https:" && u.port === "" && !u.username && !u.password && bare(u.hostname) === bare(HOME.hostname);
 const UA = "AsAskedLabBot/0.1 (+https://lab.asasked.dev; finds stores that accept crypto)";
 
 export class StoreError extends Error {
@@ -154,8 +162,9 @@ export async function place(token, nonce, address, expectedMinor) {
   } catch {
     return { order, invoice: null, note: "The store's payment link is broken." };
   }
-  if (link.protocol !== "https:" && !link.host.startsWith("127.0.0.1")) return { order, invoice: null, note: "The store's payment link is not https." };
   if (link.href.startsWith(BITPAY + "/i/")) return { order, invoice: link.href };
+  // We send the cart token there, so only to the store's own site (or the exact local test stub).
+  if (!onStore(link)) return { order, invoice: null, note: "The store's payment link is not on the store's own https site." };
   let r;
   try {
     r = await fetch(link, { redirect: "manual", signal: AbortSignal.timeout(20_000), headers: { "user-agent": UA, ...(token ? { "cart-token": cart.token } : {}) } });
