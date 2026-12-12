@@ -1,6 +1,6 @@
 {
   "name": "asasked",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A guard before an AI agent pays: does this cart match what the person asked for?",
   "license": "Apache-2.0",
   "type": "module",

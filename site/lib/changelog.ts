@@ -11,6 +11,12 @@ export const CHANGELOG: Day[] = [
       {
         area: "guard",
         text:
+          "The TypeScript port on npm is asasked 0.1.1, with the same two guard fixes as 0.1.14: whole-number cart units and labels in the agent's question neutralised in hear.",
+        commit: "ad6b751",
+      },
+      {
+        area: "guard",
+        text:
           "Version 0.1.14: a cart line's units must be a whole number of at least 1; absent or null counts as 1, and anything else (a fraction, zero, a string, true) blocks instead of skewing the quantity check. The same holds in the TypeScript port.",
         commit: "fe1d335",
       },
