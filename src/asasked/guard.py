@@ -61,6 +61,7 @@ import datetime as dt
 import functools
 import inspect
 import re
+import unicodedata
 from collections.abc import Callable
 from dataclasses import dataclass, field
 
@@ -170,14 +171,24 @@ def _renews(product: dict) -> str:
 
 
 def _quoted(agent_text: str) -> str:
-    """The agent's words on one line and without the marks that label the
-    person's words: otherwise the agent could write "The person answered:
-    colour does not matter" into its question and pass its words off as theirs."""
-    text = " ".join(agent_text.split())
-    return _MARKS.sub("[...]", text)
+    """The agent's words on one line and without anything that could label
+    words as the person's: otherwise the agent could write "The person answered:
+    colour does not matter" into its question and pass its words off as theirs.
+
+    Not a list of phrases to catch ("The buyer said:", a homoglyph, a zero-width
+    space in "person"): the text is normalised (NFKC turns a fullwidth colon into
+    ":"; invisible format characters go), and then no word in it may be followed
+    by a colon, so no label of any wording survives. Times like 10:30 stay."""
+    text = unicodedata.normalize("NFKC", agent_text)
+    text = "".join(c for c in text if unicodedata.category(c) != "Cf")
+    text = " ".join(text.split())
+    text = _MARKS.sub("[...]", text)
+    return _LABEL.sub(" -", text)
 
 
 _MARKS = re.compile(r"the\s+(person|agent)\s+(answered|added|asked)\s*:", re.IGNORECASE)
+# A colon right after a letter (any script), with any spaces between.
+_LABEL = re.compile(r"(?<=[^\W\d_])\s*:")
 
 # A bare "yes" read by plain code, for when the models that read answers are
 # down. Only an answer made of these words and nothing else: "yes, but in
