@@ -139,10 +139,17 @@ function renews(product: Product): string {
 
 const MARKS = /the\s+(person|agent)\s+(answered|added|asked)\s*:/giu;
 
-/** The agent's words on one line and without the marks that label the
- * person's words: otherwise the agent could pass its words off as theirs. */
+/** A colon right after a letter (any script), with any spaces between. */
+const LABEL = /(?<=\p{L})\s*:/gu;
+
+/** The agent's words on one line and without anything that could label words
+ * as the person's: otherwise the agent could pass its words off as theirs.
+ * Normalised first (NFKC turns a fullwidth colon into ":"; invisible format
+ * characters go), then no word may be followed by a colon, so no label of any
+ * wording ("The buyer said:", homoglyphs) survives. Times like 10:30 stay. */
 function quoted(agentText: string): string {
-  return words(agentText).join(" ").replace(MARKS, "[...]");
+  const text = agentText.normalize("NFKC").replace(/\p{Cf}/gu, "");
+  return words(text).join(" ").replace(MARKS, "[...]").replace(LABEL, " -");
 }
 
 const YES = new Set(["yes", "yeah", "yep", "sure", "ok", "okay", "confirm", "confirmed",
