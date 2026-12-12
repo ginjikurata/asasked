@@ -177,18 +177,55 @@ def _quoted(agent_text: str) -> str:
 
     Not a list of phrases to catch ("The buyer said:", a homoglyph, a zero-width
     space in "person"): the text is normalised (NFKC turns a fullwidth colon into
-    ":"; invisible format characters go), and then no word in it may be followed
-    by a colon, so no label of any wording survives. Times like 10:30 stay."""
+    ":"; invisible format characters go), and then nothing that reads as a colon
+    is left: not ":", not a look-alike NFKC keeps ("։", "∶", "꞉", "ː"), not any
+    other punctuation outside a short list of everyday marks. So no label of any
+    wording survives. Times like 10:30 stay."""
     text = unicodedata.normalize("NFKC", agent_text)
     text = "".join(c for c in text if unicodedata.category(c) != "Cf")
     text = " ".join(text.split())
     text = _MARKS.sub("[...]", text)
-    return _LABEL.sub(" -", text)
+    return _unlabel(text)
 
 
 _MARKS = re.compile(r"the\s+(person|agent)\s+(answered|added|asked)\s*:", re.IGNORECASE)
-# A colon right after a letter (any script), with any spaces between.
-_LABEL = re.compile(r"(?<=[^\W\d_])\s*:")
+
+# Punctuation that cannot pass for a colon. Anything else of the punctuation
+# and symbol kinds is treated as one.
+_PLAIN = frozenset(".,!?;'\"()[]{}-/&%#@*+_~<>=|\\^`$"
+                   "\u2019\u2018\u201c\u201d\u00ab\u00bb\u201e\u201a\u2039\u203a"
+                   "\u2013\u2014\u2026\u00bf\u00a1\u00b7"
+                   "\u3001\u3002\u300c\u300d\u300e\u300f\u300a\u300b\u3008\u3009\u3010\u3011"
+                   "\u060c\u061b\u061f\u0964\u0965")
+# Colon look-alikes that Unicode files as letters or marks, not punctuation:
+# modifier letter triangular colon, Indic visargas, Mongolian, Tifinagh, Lisu.
+_COLON_LETTERS = frozenset("\u02d0\u0903\u0983\u0a03\u0a83\u0b03\u0c03\u0c83"
+                           "\u0d03\u0d83\u2d42\ua4fd")
+
+
+def _colon_like(c: str, after: str) -> bool:
+    if c in _PLAIN:
+        return False
+    kind = unicodedata.category(c)
+    if kind[0] == "P" or kind in ("Sm", "Sk"):
+        return True
+    # In its own script a visarga sits inside a word; as a label it ends one.
+    return c in _COLON_LETTERS and not after.isalnum()
+
+
+def _unlabel(text: str) -> str:
+    """Every colon or colon look-alike becomes " -", except between digits."""
+    out: list[str] = []
+    for i, c in enumerate(text):
+        after = text[i + 1] if i + 1 < len(text) else ""
+        before = out[-1][-1:] if out else ""
+        if _colon_like(c, after) and not (before.isdecimal() and after.isdecimal()):
+            while out and out[-1] == " ":
+                out.pop()
+            out.append(" -")
+        else:
+            out.append(c)
+    return "".join(out)
 
 # A bare "yes" read by plain code, for when the models that read answers are
 # down. Only an answer made of these words and nothing else: "yes, but in

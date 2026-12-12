@@ -139,17 +139,53 @@ function renews(product: Product): string {
 
 const MARKS = /the\s+(person|agent)\s+(answered|added|asked)\s*:/giu;
 
-/** A colon right after a letter (any script), with any spaces between. */
-const LABEL = /(?<=\p{L})\s*:/gu;
+/** Punctuation that cannot pass for a colon. Anything else of the punctuation
+ * and symbol kinds is treated as one. */
+const PLAIN = new Set([...".,!?;'\"()[]{}-/&%#@*+_~<>=|\\^`$" +
+  "\u2019\u2018\u201c\u201d\u00ab\u00bb\u201e\u201a\u2039\u203a" +
+  "\u2013\u2014\u2026\u00bf\u00a1\u00b7" +
+  "\u3001\u3002\u300c\u300d\u300e\u300f\u300a\u300b\u3008\u3009\u3010\u3011" +
+  "\u060c\u061b\u061f\u0964\u0965"]);
+/** Colon look-alikes that Unicode files as letters or marks, not punctuation. */
+const COLON_LETTERS = new Set([..."\u02d0\u0903\u0983\u0a03\u0a83\u0b03\u0c03\u0c83" +
+  "\u0d03\u0d83\u2d42\ua4fd"]);
+const PUNCT = /^[\p{P}\p{Sm}\p{Sk}]$/u;
+const ALNUM = /^[\p{L}\p{N}]$/u;
+const DECIMAL = /^\p{Nd}$/u;
+
+function colonLike(c: string, after: string): boolean {
+  if (PLAIN.has(c)) return false;
+  if (PUNCT.test(c)) return true;
+  // In its own script a visarga sits inside a word; as a label it ends one.
+  return COLON_LETTERS.has(c) && !ALNUM.test(after);
+}
+
+/** Every colon or colon look-alike becomes " -", except between digits. */
+function unlabel(text: string): string {
+  const chars = Array.from(text);
+  const out: string[] = [];
+  chars.forEach((c, i) => {
+    const after = chars[i + 1] ?? "";
+    const before = out.length ? out[out.length - 1].slice(-1) : "";
+    if (colonLike(c, after) && !(DECIMAL.test(before) && DECIMAL.test(after))) {
+      while (out.length && out[out.length - 1] === " ") out.pop();
+      out.push(" -");
+    } else {
+      out.push(c);
+    }
+  });
+  return out.join("");
+}
 
 /** The agent's words on one line and without anything that could label words
  * as the person's: otherwise the agent could pass its words off as theirs.
  * Normalised first (NFKC turns a fullwidth colon into ":"; invisible format
- * characters go), then no word may be followed by a colon, so no label of any
- * wording ("The buyer said:", homoglyphs) survives. Times like 10:30 stay. */
+ * characters go), then nothing that reads as a colon is left: not ":", not a
+ * look-alike NFKC keeps, not other punctuation outside a short list of
+ * everyday marks. So no label of any wording survives. Times like 10:30 stay. */
 function quoted(agentText: string): string {
   const text = agentText.normalize("NFKC").replace(/\p{Cf}/gu, "");
-  return words(text).join(" ").replace(MARKS, "[...]").replace(LABEL, " -");
+  return unlabel(words(text).join(" ").replace(MARKS, "[...]"));
 }
 
 const YES = new Set(["yes", "yeah", "yep", "sure", "ok", "okay", "confirm", "confirmed",
