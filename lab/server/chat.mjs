@@ -568,7 +568,16 @@ function toolDesk(state, noArgs, run, country) {
     return { reply, cards, state: cur };
   }
 
-  return { use, finish };
+  // The model stopped after a search (out of time, AnyModel busy): the cards it found answer,
+  // instead of the backup model or the rules searching again from the start.
+  function found(why, label) {
+    const cards = searchCards ?? [...checkCards.values()];
+    if (!cards.length) return null;
+    console.log(`[chat] ${label} stopped (${why}); the cards it found answer`);
+    return { reply: "Here is what I found.", cards, state: cur };
+  }
+
+  return { use, finish, found };
 }
 
 const REFUSED = { reply: "I can't help with that here. Tell me what product you are looking for." };
@@ -588,7 +597,14 @@ async function claude({ messages, state, country, signedIn, tools, run, deadline
   const desk = toolDesk(state, noArgs, run, country);
 
   for (let call = 1; call <= MAX_CALLS; call++) {
-    const res = await callModel(CLAUDE_API, cfg, { model: cfg.model, max_tokens: 6000, system, tools: spec, messages: convo, output_config: { effort: cfg.effort } }, deadline);
+    let res;
+    try {
+      res = await callModel(CLAUDE_API, cfg, { model: cfg.model, max_tokens: 6000, system, tools: spec, messages: convo, output_config: { effort: cfg.effort } }, deadline);
+    } catch (e) {
+      const got = e instanceof ModelError && desk.found(e.message, "claude");
+      if (got) return got;
+      throw e;
+    }
     if (res.stop_reason === "refusal") return REFUSED;
     const uses = res.content.filter((b) => b.type === "tool_use");
     if (res.stop_reason !== "tool_use" || !uses.length || call === MAX_CALLS) {
@@ -622,7 +638,14 @@ async function fallback({ messages, state, country, signedIn, tools, run, deadli
   const desk = toolDesk(state, noArgs, run, country);
 
   for (let call = 1; call <= MAX_CALLS; call++) {
-    const res = await callModel(OPENAI_API, cfg, { model: cfg.model, messages: convo, tools: fns, tool_choice: "auto", reasoning_effort: cfg.effort }, deadline);
+    let res;
+    try {
+      res = await callModel(OPENAI_API, cfg, { model: cfg.model, messages: convo, tools: fns, tool_choice: "auto", reasoning_effort: cfg.effort }, deadline);
+    } catch (e) {
+      const got = e instanceof ModelError && desk.found(e.message, "fallback");
+      if (got) return got;
+      throw e;
+    }
     const msg = res.choices[0].message;
     if (typeof msg.refusal === "string" && msg.refusal.trim()) return REFUSED;
     const calls = (Array.isArray(msg.tool_calls) ? msg.tool_calls : [])

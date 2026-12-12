@@ -103,10 +103,18 @@ function cartItem(i: number, item: CartItem): [string, Product, number] {
     price_cents: round(price * 100),
     refundable: item.returnable ?? null,
     ships_in_days: item.delivery_days ?? null,
-    units: item.units ?? 1,
+    units: units(i, item.units),
     recurring: recurring(i, item.recurring),
   };
   return [product.sku!, product, quantity];
+}
+
+function units(i: number, value: unknown): number {
+  if (value === null || value === undefined) return 1;
+  if (typeof value !== "number" || !Number.isInteger(value) || value < 1) {
+    throw new Error(`cart[${i}]: units must be a whole number from 1`);
+  }
+  return value;
 }
 
 function recurring(i: number, value: CartItem["recurring"]): Product["recurring"] {
