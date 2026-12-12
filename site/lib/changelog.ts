@@ -6,6 +6,29 @@ export type Day = { date: string; changes: Change[] };
 
 export const CHANGELOG: Day[] = [
   {
+    date: "2026-12-12",
+    changes: [
+      {
+        area: "guard",
+        text:
+          "Version 0.1.14: a cart line's units must be a whole number of at least 1; absent or null counts as 1, and anything else (a fraction, zero, a string, true) blocks instead of skewing the quantity check. The same holds in the TypeScript port.",
+        commit: "fe1d335",
+      },
+      {
+        area: "guard",
+        text:
+          "Version 0.1.14: when a mandate names the payee by digest but its disclosure is withheld, reading the payees now raises MandateError; before, the signed address was silently dropped and the payee left unpinned.",
+        commit: "fe1d335",
+      },
+      {
+        area: "guard",
+        text:
+          "Version 0.1.14: Guard.hear no longer lets a label inside the agent's question pass as the person's reply, whatever its wording: other phrasings, invisible characters, look-alike letters and full-width colons are all neutralised. Times such as 10:30 stay as they are.",
+        commit: "ad6b751",
+      },
+    ],
+  },
+  {
     date: "2026-11-17",
     changes: [
       {
