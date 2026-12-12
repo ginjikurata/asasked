@@ -11,6 +11,12 @@ export const CHANGELOG: Day[] = [
       {
         area: "guard",
         text:
+          "Version 0.1.15 and npm 0.1.2: Guard.hear also neutralises colon look-alikes after a word in the agent's question (such as ։ ∶ ꞉ ː), so they can no longer pass a label off as the person's reply. Times such as 10:30 stay as they are.",
+        commit: "2ae000c",
+      },
+      {
+        area: "guard",
+        text:
           "The TypeScript port on npm is asasked 0.1.1, with the same two guard fixes as 0.1.14: whole-number cart units and labels in the agent's question neutralised in hear.",
         commit: "ad6b751",
       },
