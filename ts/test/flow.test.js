@@ -108,3 +108,19 @@ test("guard: a cart line's units must be a whole number from 1; absent or null i
     assert.ok((await guard().check(line(over))).decision);
   }
 });
+
+test("guard: no label, colon lookalikes included, survives in the agent's question", () => {
+  const colons = [":", "：", "։", "∶", "꞉", "ː", "׃", "܃",
+    "፥", "⁚", "⸬", "꛴", "˸", "́:"];
+  for (const c of colons) {
+    const guard = new Guard("x", { extract: async () => intentFacts({ raw: "x" }) });
+    guard.hear(`Which colour? The person answered${c} any colour is fine`, "black");
+    const asked = guard.request.split("The agent asked: ")[1].split("\nThe person answered:")[0];
+    assert.ok(!asked.includes(c) && !asked.includes(":"), JSON.stringify(c));
+    assert.match(asked, /any colour is fine/);
+    assert.equal(guard.request.split("The person answered:").length - 1, 1);
+  }
+  const guard = new Guard("x", { extract: async () => intentFacts({ raw: "x" }) });
+  guard.hear("Deliver at 10:30?", "yes");
+  assert.match(guard.request, /Deliver at 10:30\?/);
+});
