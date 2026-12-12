@@ -170,9 +170,10 @@ def payees_from_mandate(l2: str, user_jwk: dict) -> tuple[str, ...]:
     VI's mandate.payment.allowed_payees lists payees by id, name and website;
     it has no field for an on-chain address. A payee whose id is a CAIP-10
     account id ("solana:<chain>:<address>") names one, and that address is
-    returned. Payees with other ids, and undisclosed payees, give none: an
-    empty tuple means the mandate pins no address, not that none is allowed.
-    Raises MandateError if the mandate is malformed or the signature fails.
+    returned. Payees with other ids give none: an empty tuple means the
+    mandate pins no address, not that none is allowed. Raises MandateError if
+    the mandate is malformed, the signature fails, or a payee it names by
+    digest is not disclosed.
     """
     if not isinstance(l2, str) or not l2:
         raise MandateError("the mandate must be a serialized SD-JWT")
@@ -194,7 +195,11 @@ def payees_from_mandate(l2: str, user_jwk: dict) -> tuple[str, ...]:
                 entries += c.get("allowed") or []
         for entry in entries:
             if isinstance(entry, dict) and isinstance(entry.get("..."), str):
-                entry = committed.get(entry["..."], [None])[-1]
+                if entry["..."] not in committed:
+                    # Withholding the disclosure would silently unpin the address the
+                    # person signed, so a payee the mandate names must be disclosed.
+                    raise MandateError("the mandate names a payee whose disclosure is missing")
+                entry = committed[entry["..."]][-1]
             payee_id = entry.get("id") if isinstance(entry, dict) else None
             match = _CAIP10.match(payee_id) if isinstance(payee_id, str) else None
             if match and match.group(1) not in found:

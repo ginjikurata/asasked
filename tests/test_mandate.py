@@ -252,10 +252,21 @@ def test_reads_inline_and_immediate_mode_payees(key):
 
 
 def test_payees_without_an_address_pin_nothing(key):
-    # A merchant id that is not CAIP-10, an undisclosed payee, a checkout mandate
-    plain = _payment({"id": "merchant-42", "name": "Shop", "website": "https://s.example"},
-                     {"...": "undisclosed-digest"})
+    # A merchant id that is not CAIP-10, a checkout mandate
+    plain = _payment({"id": "merchant-42", "name": "Shop", "website": "https://s.example"})
     assert payees_from_mandate(_l2(key, {}, [plain, _checkout(REQUEST)]), _jwk(key)) == ()
+
+
+def test_a_payee_named_but_not_disclosed_is_an_error(key):
+    # Dropping the payee disclosure must not silently unpin the signed address.
+    shop = _enc(["salt-p", {"id": SOL_ID, "name": "Shop", "website": "https://s.example"}])
+    l2 = _l2(key, {}, [shop, _payment({"...": _digest(shop)}), _checkout(REQUEST)])
+    jwt, *parts = l2.split("~")
+    stripped = "~".join([jwt] + [d for d in parts if d != shop])
+    with pytest.raises(MandateError, match="disclosure is missing"):
+        payees_from_mandate(stripped, _jwk(key))
+    with pytest.raises(MandateError, match="disclosure is missing"):
+        Guard.from_mandate(stripped, _jwk(key))
 
 
 def test_a_payee_the_signature_does_not_reach_is_ignored(key):
@@ -263,7 +274,8 @@ def test_a_payee_the_signature_does_not_reach_is_ignored(key):
     payment = _payment({"...": _digest(shop)})
     l2 = _l2(key, {}, [payment])            # signed without the payee disclosure
     added = l2 + _enc(["salt-x", {"id": f"solana:x:{THIEF}", "name": "T", "website": "t"}]) + "~"
-    assert payees_from_mandate(added, _jwk(key)) == ()
+    with pytest.raises(MandateError, match="disclosure is missing"):
+        payees_from_mandate(added, _jwk(key))
 
 
 def test_from_mandate_pins_the_signed_address(key):

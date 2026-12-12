@@ -97,3 +97,14 @@ test("guard: when extraction fails, a bare yes approves the unchecked order", as
   guard.answer("yes");
   assert.equal(await guard.gate([shoe]), null);
 });
+
+test("guard: a cart line's units must be a whole number from 1; absent or null is 1", async () => {
+  const guard = () => new Guard("x", { extract: async () => intentFacts({ raw: "x" }) });
+  const line = (over) => [{ name: "Wilson US Open tennis balls, can of 3", price: 5.99, ...over }];
+  for (const units of [0, -3, 1.5, true, "4", [4], Number.NaN]) {
+    await assert.rejects(async () => guard().check(line({ units })), /units must be a whole number from 1/);
+  }
+  for (const over of [{}, { units: null }, { units: 4 }]) {
+    assert.ok((await guard().check(line(over))).decision);
+  }
+});

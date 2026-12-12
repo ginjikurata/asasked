@@ -374,3 +374,16 @@ def test_guard_knows_today_without_being_told():
     from asasked.guard import today_in_words
     assert Guard("shoes", extract=lambda _r: IntentFacts()).today == today_in_words()
     assert Guard("shoes", today="Monday, 2 November 2026").today == "Monday, 2 November 2026"
+
+
+@pytest.mark.parametrize("units", [0, -3, 1.5, True, "4", [4]])
+def test_cart_units_must_be_a_whole_number_from_1(units):
+    cart = [{"name": "Wilson US Open tennis balls, can of 3", "price": 5.99, "units": units}]
+    with pytest.raises(ValueError, match="units must be a whole number from 1"):
+        Guard("x", extract=lambda _t: IntentFacts(raw="x")).check(cart)
+
+
+def test_cart_units_absent_or_null_is_one():
+    for item in ({}, {"units": None}):
+        cart = [{"name": "Wilson US Open tennis balls, can of 3", "price": 5.99, **item}]
+        assert Guard("x", extract=lambda _t: IntentFacts(raw="x")).check(cart)["decision"]

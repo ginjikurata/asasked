@@ -123,10 +123,19 @@ def _cart_item(i: int, item: dict) -> tuple[str, dict, int]:
         "price_cents": round(price * 100),
         "refundable": item.get("returnable"),
         "ships_in_days": item.get("delivery_days"),
-        "units": item.get("units", 1),
+        "units": _units(i, item.get("units")),
         "recurring": _recurring(i, item.get("recurring")),
     }
     return product["sku"], product, quantity
+
+
+def _units(i: int, value) -> int:
+    """A cart line's "units": a whole number from 1; absent or null means 1."""
+    if value is None:
+        return 1
+    if isinstance(value, bool) or not isinstance(value, int) or value < 1:
+        raise ValueError(f"cart[{i}]: units must be a whole number from 1")
+    return value
 
 
 def _recurring(i: int, value) -> dict | None:
