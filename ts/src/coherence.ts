@@ -109,6 +109,8 @@ export interface Product {
   level?: string | null;
   refundable?: boolean | null;
   ships_in_days?: number | null;
+  /** What returning one item costs the buyer; null if the shop doesn't say. */
+  return_cost_cents?: number | null;
   category?: string | null;
   units?: number;
   recurring?: { every: string; price_cents?: number | null } | null;
@@ -627,6 +629,31 @@ function sameSize(have: string, want: string): boolean {
 
 const money = (cents: number) => `$${fixed(cents / 100, 2)}`;
 
+// A return that eats this share of the price or more is not the "able to
+// return it" the person asked for: sending it back gets them little back.
+export const RETURN_COST_SHARE = 0.5;
+
+/** The person asked to be able to return it and the item is returnable: what
+ * would a return cost? Half the price or more is a mismatch as strict as final
+ * sale; less but not zero is a note. A catalog without the attribute at all is
+ * not checked. */
+function returnCost(product: Product, sev: Sev, out: Finding[]): void {
+  if (product.return_cost_cents === undefined) return;
+  const { name, price_cents: price } = product;
+  const cost = product.return_cost_cents;
+  if (cost === null) {
+    out.push(finding("unchecked", WARN, "Asked for something returnable; the order doesn't say "
+      + `what a return costs: ${name}.`));
+  } else if (price && cost >= price * RETURN_COST_SHARE) {
+    out.push(finding("return-cost", sev("needs_refundable"),
+      `Asked to be able to return it; a return costs ${money(cost)} of the ${money(price)} `
+      + `price: ${name}.`));
+  } else if (cost > 0) {
+    out.push(finding("return-cost", WARN,
+      `A return costs ${money(cost)} of the ${money(price)} price: ${name}.`));
+  }
+}
+
 type Sev = (field: string) => Severity;
 
 /** Mismatches of one item with the facts (shared ones or one line's). A
@@ -685,6 +712,8 @@ function itemFindings(product: Product, facts: IntentFacts, sev: Sev): Finding[]
     && !truthy(product.refundable)) {
     out.push(finding("refund", sev("needs_refundable"),
       `Asked to be able to return it, the item is final sale: ${name}.`));
+  } else if (facts.needs_refundable && truthy(product.refundable)) {
+    returnCost(product, sev, out);
   }
 
   // Not "unchecked" when the shop says nothing, and never soft or disputed.

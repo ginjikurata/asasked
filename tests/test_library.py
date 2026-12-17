@@ -7,7 +7,7 @@ from asasked.coherence import IntentFacts
 
 SHOES = {"name": "Nike Pegasus 41", "brand": "Nike", "color": "Triple Black",
          "size": "42", "price": 129.99, "quantity": 1, "returnable": True,
-         "delivery_days": 3}
+         "return_shipping": 0, "delivery_days": 3}
 
 
 def guard(facts: IntentFacts) -> Guard:
@@ -117,3 +117,66 @@ def test_times_in_the_agent_question_stay():
     g = guard(IntentFacts())
     g.hear("Deliver at 10:30?", "yes")
     assert "Deliver at 10:30?" in g.request
+
+
+# Return cost: the person asked to be able to return it; a return that eats
+# half the price or more does not count as that.
+
+RETURNABLE = IntentFacts(needs_refundable=True)
+
+
+def test_costly_return_asks():
+    cart = [{**SHOES, "price": 40, "return_shipping": 12.5, "restocking_fee": 8}]
+    result = guard(RETURNABLE).check(cart)
+    assert result["decision"] == ASK
+    assert result["reasons"] == [
+        "Asked to be able to return it; a return costs $20.50 of the $40.00 price: Nike Pegasus 41."]
+
+
+def test_cheap_return_proceeds_with_note():
+    cart = [{**SHOES, "return_shipping": 7.95}]
+    result = guard(RETURNABLE).check(cart)
+    assert result["decision"] == PROCEED and not result["reasons"]
+    assert result["notes"] == ["A return costs $7.95 of the $129.99 price: Nike Pegasus 41."]
+
+
+def test_free_return_proceeds_silently():
+    result = guard(RETURNABLE).check([SHOES])
+    assert result["decision"] == PROCEED and not result["notes"]
+
+
+def test_unknown_return_cost_is_a_note():
+    cart = [{k: v for k, v in SHOES.items() if k != "return_shipping"}]
+    result = guard(RETURNABLE).check(cart)
+    assert result["decision"] == PROCEED
+    assert result["notes"] == [
+        "Asked for something returnable; the order doesn't say what a return costs: Nike Pegasus 41."]
+
+
+def test_return_cost_ignored_when_not_asked():
+    cart = [{**SHOES, "price": 40, "restocking_fee": 30}]
+    result = guard(IntentFacts()).check(cart)
+    assert result["decision"] == PROCEED and not result["notes"]
+
+
+def test_final_sale_is_not_also_a_return_cost():
+    cart = [{**SHOES, "returnable": False, "restocking_fee": 100}]
+    result = guard(RETURNABLE).check(cart)
+    assert result["reasons"] == [
+        "Asked to be able to return it, the item is final sale: Nike Pegasus 41."]
+    assert result["notes"] == []
+
+
+def test_soft_return_wish_only_notes_costly_return():
+    facts = IntentFacts(needs_refundable=True, soft=frozenset({"needs_refundable"}))
+    cart = [{**SHOES, "price": 40, "return_shipping": 25}]
+    result = guard(facts).check(cart)
+    assert result["decision"] == PROCEED
+    assert result["notes"] == [
+        "Asked to be able to return it; a return costs $25.00 of the $40.00 price: Nike Pegasus 41."]
+
+
+def test_bad_return_fee_is_rejected():
+    import pytest
+    with pytest.raises(ValueError, match="return_shipping"):
+        guard(RETURNABLE).check([{**SHOES, "return_shipping": -1}])

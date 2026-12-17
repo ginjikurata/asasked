@@ -88,6 +88,12 @@ class CartItem(BaseModel):
         "cans is 4; if they asked for balls, the can is 3. 1 when one item is "
         "one of what they asked for"))
     returnable: bool | None = Field(None, description="Can it be returned; null if the shop doesn't say")
+    return_shipping: float | None = Field(None, ge=0, description="What the buyer pays to send "
+                                          "one item back, same currency as price; 0 if free, "
+                                          "null if the shop doesn't say")
+    restocking_fee: float | None = Field(None, ge=0, description="What the shop keeps from the "
+                                         "refund for one item, same currency as price; "
+                                         "null if the shop doesn't say")
     delivery_days: int | None = Field(None, description="Days until it arrives")
     recurring: Recurring | None = Field(None, description=(
         "Set when the item renews and charges again (a subscription, a trial "

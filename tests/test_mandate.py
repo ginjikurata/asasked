@@ -189,7 +189,7 @@ def test_the_agent_retelling_the_request_is_flagged(key):
 def test_the_same_request_in_other_spacing_is_not_a_retelling(key):
     guard = Guard.from_mandate(_l2(key, {}, [_checkout(REQUEST)]), _jwk(key),
                                claimed="  " + REQUEST.replace(" ", "  "), extract=_facts)
-    assert guard.check([{**SHOE, "returnable": True}]) == {
+    assert guard.check([{**SHOE, "returnable": True, "return_shipping": 0}]) == {
         "decision": "proceed", "reasons": [], "refused": [], "question": None, "notes": []}
 
 
@@ -197,7 +197,7 @@ def test_a_retelling_with_the_same_facts_is_not_flagged(key):
     guard = Guard.from_mandate(_l2(key, {}, [_checkout(REQUEST)]), _jwk(key),
                                claimed="They want black ASICS 42 that can be returned.",
                                extract=_facts)
-    assert guard.check([{**SHOE, "returnable": True}])["notes"] == []
+    assert guard.check([{**SHOE, "returnable": True, "return_shipping": 0}])["notes"] == []
 
 
 def test_a_disputed_fact_is_not_blamed_on_the_agent():

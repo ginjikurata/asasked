@@ -37,6 +37,11 @@ address is whatever the shop's payment request says, unless it is pinned:
 Guard(request, payees=[...]), or payees in the person's signed mandate. Then
 a payment to any other address is refused, even if the request names it.
 
+When the person asks to be able to return it, a cart line can also say what a
+return costs: "return_shipping" (what the buyer pays to send one item back,
+0 if free) and "restocking_fee" (what the shop keeps). A return costing half
+the price or more is a reason to ask; a cheaper one is a note.
+
 A Verifiable Intent mandate is optional. A feature the cart does not have is
 not checked but goes into notes ("could not be checked"). With the person's
 signed L2 mandate, Guard.from_mandate(l2, user_jwk) takes the request from it
@@ -113,6 +118,13 @@ def _cart_item(i: int, item: dict) -> tuple[str, dict, int]:
     quantity = item.get("quantity", 1)
     if isinstance(quantity, bool) or not isinstance(quantity, int) or quantity < 1:
         raise ValueError(f"cart[{i}]: quantity must be an integer from 1")
+    fees = []
+    for key in ("return_shipping", "restocking_fee"):
+        fee = item.get(key)
+        if fee is not None and (isinstance(fee, bool) or not isinstance(fee, (int, float))
+                                or not fee >= 0):
+            raise ValueError(f"cart[{i}]: {key} must be a number not below zero, or null")
+        fees.append(fee)
     product = {
         "sku": f"cart-{i}",
         "name": item["name"],
@@ -124,6 +136,10 @@ def _cart_item(i: int, item: dict) -> tuple[str, dict, int]:
         "price_cents": round(price * 100),
         "refundable": item.get("returnable"),
         "ships_in_days": item.get("delivery_days"),
+        # What a return of one item costs the buyer: return shipping plus the
+        # restocking fee. None when the shop says neither.
+        "return_cost_cents": (None if all(f is None for f in fees)
+                              else round(sum(f or 0 for f in fees) * 100)),
         "units": _units(i, item.get("units")),
         "recurring": _recurring(i, item.get("recurring")),
     }

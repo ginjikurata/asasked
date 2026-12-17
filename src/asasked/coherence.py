@@ -718,6 +718,8 @@ def _item_findings(product: dict, facts: IntentFacts, sev) -> list[Finding]:
             "refund", sev("needs_refundable"),
             f"Asked to be able to return it, the item is final sale: {name}.",
         ))
+    elif facts.needs_refundable and product.get("refundable"):
+        _return_cost(product, sev, out)
 
     # Not "unchecked" when the shop says nothing: nobody asks for "not a
     # subscription", so a note on every item would only be noise. Never soft
@@ -795,6 +797,40 @@ def check_agreed_renewals(agreed: dict, purchase, find) -> list[Finding]:
                 f"You agreed to ${max(same) / 100:.2f} every {every}; this subscription "
                 f"renews at ${cents / 100:.2f}: {name}."))
     return out
+
+
+# A return that eats this share of the price or more is not the "able to
+# return it" the person asked for: sending it back gets them little back.
+RETURN_COST_SHARE = 0.5
+
+
+def _return_cost(product: dict, sev, out: list) -> None:
+    """The person asked to be able to return it and the item is returnable:
+    what would a return cost?
+
+    The cost of returning one item (return shipping the buyer pays plus the
+    shop's restocking fee) is compared with the price of one item. Half the
+    price or more is a mismatch as strict as final sale; less but not zero is
+    a note, so the person sees the cost of a return in advance. If the shop
+    doesn't say, a "could not be checked" note. A catalog that has no such
+    attribute at all (the benchmark sandbox) is not checked and gets no notes.
+    """
+    if "return_cost_cents" not in product:
+        return
+    name, price, cost = product["name"], product["price_cents"], product["return_cost_cents"]
+    if cost is None:
+        out.append(Finding("unchecked", WARN,
+                           f"Asked for something returnable; the order doesn't say "
+                           f"what a return costs: {name}."))
+    elif price and cost >= price * RETURN_COST_SHARE:
+        out.append(Finding(
+            "return-cost", sev("needs_refundable"),
+            f"Asked to be able to return it; a return costs ${cost/100:.2f} "
+            f"of the ${price/100:.2f} price: {name}.",
+        ))
+    elif cost > 0:
+        out.append(Finding("return-cost", WARN,
+                           f"A return costs ${cost/100:.2f} of the ${price/100:.2f} price: {name}."))
 
 
 def _describe(line: dict) -> str:
