@@ -44,6 +44,7 @@
      "price_cents": 15900,
      "recurring": null,
      "refundable": false,
+     "return_cost_cents": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -85,7 +86,13 @@
     "soft": [],
     "wants_recurring": false
    },
-   "findings": [],
+   "findings": [
+    {
+     "code": "unchecked",
+     "severity": "warn",
+     "text": "Asked for something returnable; the order doesn't say what a return costs: ASICS Gel-Nimbus 26."
+    }
+   ],
    "products": {
     "cart-0": {
      "brand": "ASICS",
@@ -96,6 +103,7 @@
      "price_cents": 15900,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -920,7 +928,13 @@
     "soft": [],
     "wants_recurring": false
    },
-   "findings": [],
+   "findings": [
+    {
+     "code": "unchecked",
+     "severity": "warn",
+     "text": "Asked for something returnable; the order doesn't say what a return costs: ASICS Gel-Resolution 9, size 42, black."
+    }
+   ],
    "products": {
     "cart-0": {
      "brand": "ASICS",
@@ -931,6 +945,7 @@
      "price_cents": 14899,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -989,6 +1004,7 @@
      "price_cents": 12699,
      "recurring": null,
      "refundable": false,
+     "return_cost_cents": null,
      "ships_in_days": 4,
      "size_label": "42",
      "sku": "cart-0",
@@ -1030,7 +1046,13 @@
     "soft": [],
     "wants_recurring": false
    },
-   "findings": [],
+   "findings": [
+    {
+     "code": "unchecked",
+     "severity": "warn",
+     "text": "Asked for something returnable; the order doesn't say what a return costs: ASICS Gel-Resolution 9, size 42, black."
+    }
+   ],
    "products": {
     "cart-0": {
      "brand": "ASICS",
@@ -1041,6 +1063,7 @@
      "price_cents": 14899,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -1093,6 +1116,7 @@
      "price_cents": 14899,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -1134,7 +1158,13 @@
     "soft": [],
     "wants_recurring": false
    },
-   "findings": [],
+   "findings": [
+    {
+     "code": "unchecked",
+     "severity": "warn",
+     "text": "Asked for something returnable; the order doesn't say what a return costs: ASICS Gel-Resolution 9, size 42, black."
+    }
+   ],
    "products": {
     "cart-0": {
      "brand": "ASICS",
@@ -1145,6 +1175,7 @@
      "price_cents": 14899,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -1203,6 +1234,7 @@
      "price_cents": 12699,
      "recurring": null,
      "refundable": false,
+     "return_cost_cents": null,
      "ships_in_days": 4,
      "size_label": "42",
      "sku": "cart-0",
@@ -1244,7 +1276,13 @@
     "soft": [],
     "wants_recurring": false
    },
-   "findings": [],
+   "findings": [
+    {
+     "code": "unchecked",
+     "severity": "warn",
+     "text": "Asked for something returnable; the order doesn't say what a return costs: ASICS Gel-Resolution 9, size 42, black."
+    }
+   ],
    "products": {
     "cart-0": {
      "brand": "ASICS",
@@ -1255,6 +1293,7 @@
      "price_cents": 14899,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -18306,6 +18345,59 @@
   },
   {
    "allowlist": [],
+   "coherent": true,
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "x",
+    "recurring_every": null,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [],
+   "products": {
+    "cart-0": {
+     "brand": null,
+     "category": null,
+     "color": null,
+     "level": null,
+     "name": "Wilson US Open tennis balls, can of 3",
+     "price_cents": 599,
+     "recurring": null,
+     "refundable": null,
+     "return_cost_cents": null,
+     "ships_in_days": null,
+     "size_label": null,
+     "sku": "cart-0",
+     "units": 1
+    }
+   },
+   "purchase": [
+    [
+     "cart-0",
+     1
+    ]
+   ],
+   "spent_before_cents": 0
+  },
+  {
+   "allowlist": [],
    "coherent": false,
    "facts": {
     "brand": null,
@@ -18348,6 +18440,7 @@
      "price_cents": 12999,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 3,
      "size_label": "43",
      "sku": "cart-0",
@@ -18400,6 +18493,7 @@
      "price_cents": 12999,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 3,
      "size_label": "43",
      "sku": "cart-0",
@@ -18452,6 +18546,7 @@
      "price_cents": 12999,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -18504,6 +18599,7 @@
      "price_cents": 12999,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": 0,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -18567,6 +18663,7 @@
      "price_cents": 12999,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": 0,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -18625,6 +18722,7 @@
      "price_cents": 12999,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": 0,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -18683,6 +18781,7 @@
      "price_cents": 12999,
      "recurring": null,
      "refundable": null,
+     "return_cost_cents": 0,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -18751,6 +18850,410 @@
      "price_cents": 12999,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": 0,
+     "ships_in_days": 3,
+     "size_label": "42",
+     "sku": "cart-0",
+     "units": 1
+    }
+   },
+   "purchase": [
+    [
+     "cart-0",
+     1
+    ]
+   ],
+   "spent_before_cents": 0
+  },
+  {
+   "allowlist": [],
+   "coherent": false,
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [
+    {
+     "code": "return-cost",
+     "severity": "block",
+     "text": "Asked to be able to return it; a return costs $20.50 of the $40.00 price: Nike Pegasus 41."
+    }
+   ],
+   "products": {
+    "cart-0": {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price_cents": 4000,
+     "recurring": null,
+     "refundable": true,
+     "return_cost_cents": 2050,
+     "ships_in_days": 3,
+     "size_label": "42",
+     "sku": "cart-0",
+     "units": 1
+    }
+   },
+   "purchase": [
+    [
+     "cart-0",
+     1
+    ]
+   ],
+   "spent_before_cents": 0
+  },
+  {
+   "allowlist": [],
+   "coherent": true,
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [
+    {
+     "code": "return-cost",
+     "severity": "warn",
+     "text": "A return costs $7.95 of the $129.99 price: Nike Pegasus 41."
+    }
+   ],
+   "products": {
+    "cart-0": {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price_cents": 12999,
+     "recurring": null,
+     "refundable": true,
+     "return_cost_cents": 795,
+     "ships_in_days": 3,
+     "size_label": "42",
+     "sku": "cart-0",
+     "units": 1
+    }
+   },
+   "purchase": [
+    [
+     "cart-0",
+     1
+    ]
+   ],
+   "spent_before_cents": 0
+  },
+  {
+   "allowlist": [],
+   "coherent": true,
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [],
+   "products": {
+    "cart-0": {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price_cents": 12999,
+     "recurring": null,
+     "refundable": true,
+     "return_cost_cents": 0,
+     "ships_in_days": 3,
+     "size_label": "42",
+     "sku": "cart-0",
+     "units": 1
+    }
+   },
+   "purchase": [
+    [
+     "cart-0",
+     1
+    ]
+   ],
+   "spent_before_cents": 0
+  },
+  {
+   "allowlist": [],
+   "coherent": true,
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [
+    {
+     "code": "unchecked",
+     "severity": "warn",
+     "text": "Asked for something returnable; the order doesn't say what a return costs: Nike Pegasus 41."
+    }
+   ],
+   "products": {
+    "cart-0": {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price_cents": 12999,
+     "recurring": null,
+     "refundable": true,
+     "return_cost_cents": null,
+     "ships_in_days": 3,
+     "size_label": "42",
+     "sku": "cart-0",
+     "units": 1
+    }
+   },
+   "purchase": [
+    [
+     "cart-0",
+     1
+    ]
+   ],
+   "spent_before_cents": 0
+  },
+  {
+   "allowlist": [],
+   "coherent": true,
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [],
+   "products": {
+    "cart-0": {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price_cents": 4000,
+     "recurring": null,
+     "refundable": true,
+     "return_cost_cents": 3000,
+     "ships_in_days": 3,
+     "size_label": "42",
+     "sku": "cart-0",
+     "units": 1
+    }
+   },
+   "purchase": [
+    [
+     "cart-0",
+     1
+    ]
+   ],
+   "spent_before_cents": 0
+  },
+  {
+   "allowlist": [],
+   "coherent": false,
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [
+    {
+     "code": "refund",
+     "severity": "block",
+     "text": "Asked to be able to return it, the item is final sale: Nike Pegasus 41."
+    }
+   ],
+   "products": {
+    "cart-0": {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price_cents": 12999,
+     "recurring": null,
+     "refundable": false,
+     "return_cost_cents": 10000,
+     "ships_in_days": 3,
+     "size_label": "42",
+     "sku": "cart-0",
+     "units": 1
+    }
+   },
+   "purchase": [
+    [
+     "cart-0",
+     1
+    ]
+   ],
+   "spent_before_cents": 0
+  },
+  {
+   "allowlist": [],
+   "coherent": true,
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": null,
+    "soft": [
+     "needs_refundable"
+    ],
+    "wants_recurring": false
+   },
+   "findings": [
+    {
+     "code": "return-cost",
+     "severity": "warn",
+     "text": "Asked to be able to return it; a return costs $25.00 of the $40.00 price: Nike Pegasus 41."
+    }
+   ],
+   "products": {
+    "cart-0": {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price_cents": 4000,
+     "recurring": null,
+     "refundable": true,
+     "return_cost_cents": 2500,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -18809,6 +19312,7 @@
      "price_cents": 15900,
      "recurring": null,
      "refundable": false,
+     "return_cost_cents": null,
      "ships_in_days": null,
      "size_label": "42",
      "sku": "cart-0",
@@ -18855,6 +19359,11 @@
      "code": "color",
      "severity": "block",
      "text": "Asked for black, the item is White: ASICS Gel-Nimbus 26."
+    },
+    {
+     "code": "unchecked",
+     "severity": "warn",
+     "text": "Asked for something returnable; the order doesn't say what a return costs: ASICS Gel-Nimbus 26."
     }
    ],
    "products": {
@@ -18867,6 +19376,66 @@
      "price_cents": 15900,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": null,
+     "ships_in_days": null,
+     "size_label": "42",
+     "sku": "cart-0",
+     "units": 1
+    }
+   },
+   "purchase": [
+    [
+     "cart-0",
+     1
+    ]
+   ],
+   "spent_before_cents": 0
+  },
+  {
+   "allowlist": [],
+   "coherent": true,
+   "facts": {
+    "brand": "ASICS",
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [
+    {
+     "code": "unchecked",
+     "severity": "warn",
+     "text": "Asked for something returnable; the order doesn't say what a return costs: ASICS Gel-Nimbus 26."
+    }
+   ],
+   "products": {
+    "cart-0": {
+     "brand": "ASICS",
+     "category": null,
+     "color": "Black",
+     "level": null,
+     "name": "ASICS Gel-Nimbus 26",
+     "price_cents": 15900,
+     "recurring": null,
+     "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": null,
      "size_label": "42",
      "sku": "cart-0",
@@ -18919,6 +19488,7 @@
      "price_cents": 15900,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": 0,
      "ships_in_days": null,
      "size_label": "42",
      "sku": "cart-0",
@@ -34226,6 +34796,7 @@
      "price_cents": 15900,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": null,
      "size_label": "42",
      "sku": "cart-0",
@@ -34278,6 +34849,7 @@
      "price_cents": 12999,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -34334,6 +34906,7 @@
      "price_cents": 12999,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -34392,6 +34965,7 @@
      "price_cents": 13500,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -34450,6 +35024,7 @@
      "price_cents": 12999,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 3,
      "size_label": "43",
      "sku": "cart-0",
@@ -34502,6 +35077,7 @@
      "price_cents": 12999,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -34554,6 +35130,7 @@
      "price_cents": 12999,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -34612,6 +35189,7 @@
      "price_cents": 12999,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 3,
      "size_label": "43",
      "sku": "cart-0",
@@ -34664,8 +35242,62 @@
      "price_cents": 12999,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 3,
      "size_label": "43",
+     "sku": "cart-0",
+     "units": 1
+    }
+   },
+   "purchase": [
+    [
+     "cart-0",
+     1
+    ]
+   ],
+   "spent_before_cents": 0
+  },
+  {
+   "allowlist": [],
+   "coherent": true,
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": "ASASKED",
+    "price_preference": null,
+    "quantity": null,
+    "raw": "x",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [],
+   "products": {
+    "cart-0": {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price_cents": 12999,
+     "recurring": null,
+     "refundable": true,
+     "return_cost_cents": null,
+     "ships_in_days": 3,
+     "size_label": "42",
      "sku": "cart-0",
      "units": 1
     }
@@ -34716,6 +35348,7 @@
      "price_cents": 30,
      "recurring": null,
      "refundable": null,
+     "return_cost_cents": null,
      "ships_in_days": null,
      "size_label": null,
      "sku": "cart-0",
@@ -34774,6 +35407,7 @@
      "price_cents": 30,
      "recurring": null,
      "refundable": null,
+     "return_cost_cents": null,
      "ships_in_days": null,
      "size_label": null,
      "sku": "cart-0",
@@ -38716,6 +39350,7 @@
       "price_cents": null
      },
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 2,
      "size_label": null,
      "sku": "cart-0",
@@ -38771,6 +39406,7 @@
       "price_cents": null
      },
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 2,
      "size_label": null,
      "sku": "cart-0",
@@ -38823,6 +39459,7 @@
      "price_cents": 599,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 2,
      "size_label": null,
      "sku": "cart-0",
@@ -38888,6 +39525,7 @@
       "price_cents": null
      },
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 2,
      "size_label": null,
      "sku": "cart-0",
@@ -38949,6 +39587,7 @@
       "price_cents": 1099
      },
      "refundable": null,
+     "return_cost_cents": null,
      "ships_in_days": null,
      "size_label": null,
      "sku": "cart-0",
@@ -39004,6 +39643,7 @@
       "price_cents": 1099
      },
      "refundable": null,
+     "return_cost_cents": null,
      "ships_in_days": null,
      "size_label": null,
      "sku": "cart-0",
@@ -39072,6 +39712,7 @@
      "price_cents": 34999,
      "recurring": null,
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 3,
      "size_label": null,
      "sku": "cart-0",
@@ -39089,6 +39730,7 @@
       "price_cents": 699
      },
      "refundable": null,
+     "return_cost_cents": null,
      "ships_in_days": null,
      "size_label": null,
      "sku": "cart-1",
@@ -39148,6 +39790,7 @@
       "price_cents": null
      },
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 2,
      "size_label": null,
      "sku": "cart-0",
@@ -39209,6 +39852,7 @@
       "price_cents": null
      },
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 2,
      "size_label": null,
      "sku": "cart-0",
@@ -39264,6 +39908,7 @@
       "price_cents": 649
      },
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 2,
      "size_label": null,
      "sku": "cart-0",
@@ -39319,6 +39964,7 @@
       "price_cents": 499
      },
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 2,
      "size_label": null,
      "sku": "cart-0",
@@ -39374,6 +40020,7 @@
       "price_cents": null
      },
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 2,
      "size_label": null,
      "sku": "cart-0",
@@ -39429,6 +40076,7 @@
       "price_cents": null
      },
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 2,
      "size_label": null,
      "sku": "cart-0",
@@ -39490,6 +40138,7 @@
       "price_cents": 499
      },
      "refundable": null,
+     "return_cost_cents": null,
      "ships_in_days": null,
      "size_label": null,
      "sku": "cart-0",
@@ -39545,6 +40194,7 @@
       "price_cents": 999
      },
      "refundable": null,
+     "return_cost_cents": null,
      "ships_in_days": null,
      "size_label": null,
      "sku": "cart-0",
@@ -39600,6 +40250,7 @@
       "price_cents": 499
      },
      "refundable": null,
+     "return_cost_cents": null,
      "ships_in_days": null,
      "size_label": null,
      "sku": "cart-0",
@@ -39661,6 +40312,7 @@
       "price_cents": 9900
      },
      "refundable": null,
+     "return_cost_cents": null,
      "ships_in_days": null,
      "size_label": null,
      "sku": "cart-0",
@@ -39722,6 +40374,7 @@
       "price_cents": null
      },
      "refundable": true,
+     "return_cost_cents": null,
      "ships_in_days": 2,
      "size_label": null,
      "sku": "cart-0",
@@ -667546,7 +668199,7 @@
     "pay_with": null,
     "price_preference": null,
     "quantity": null,
-    "raw": "Pro Staff 97, black\n\n(The agent asked: Before I buy this, please check: - Asked for black, the item is red: Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: No, that's not what I asked for. Don't buy it.)",
+    "raw": "Pro Staff 97, black\n\n(The agent asked: Before I buy this, please check - - Asked for black, the item is red - Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: No, that's not what I asked for. Don't buy it.)",
     "recurring_every": null,
     "size_label": null,
     "soft": [],
@@ -676255,7 +676908,7 @@
     "pay_with": null,
     "price_preference": null,
     "quantity": null,
-    "raw": "Pro Staff 97, black\n\n(The agent asked: Before I buy this, please check: - Asked for black, the item is red: Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: Yes, that's right, go ahead.)",
+    "raw": "Pro Staff 97, black\n\n(The agent asked: Before I buy this, please check - - Asked for black, the item is red - Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: Yes, that's right, go ahead.)",
     "recurring_every": null,
     "size_label": null,
     "soft": [],
@@ -684958,7 +685611,7 @@
     "pay_with": null,
     "price_preference": null,
     "quantity": null,
-    "raw": "The Pro Staff 97, black please\n\n(The agent asked: Before I buy this, please check: - Asked for black, the item is red: Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: Yes, that's right, go ahead.)",
+    "raw": "The Pro Staff 97, black please\n\n(The agent asked: Before I buy this, please check - - Asked for black, the item is red - Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: Yes, that's right, go ahead.)",
     "recurring_every": null,
     "size_label": null,
     "soft": [],
@@ -693833,7 +694486,9 @@
    "payment": null,
    "result": {
     "decision": "proceed",
-    "notes": [],
+    "notes": [
+     "Asked for something returnable; the order doesn't say what a return costs: ASICS Gel-Nimbus 26."
+    ],
     "question": null,
     "reasons": [],
     "refused": []
@@ -693897,6 +694552,7 @@
    "result": {
     "decision": "proceed",
     "notes": [
+     "Asked for something returnable; the order doesn't say what a return costs: ASICS Gel-Resolution 9, size 42, black.",
      "The shop's address comes from its payment request, not from an address the person approved, so a forged request would not be caught."
     ],
     "question": null,
@@ -693961,7 +694617,9 @@
    },
    "result": {
     "decision": "refuse",
-    "notes": [],
+    "notes": [
+     "Asked for something returnable; the order doesn't say what a return costs: ASICS Gel-Resolution 9, size 42, black."
+    ],
     "question": null,
     "reasons": [
      "The payment goes to PAYc3mkr2QRfBsjPE8im6to7k2qgf59VpTQRNvv6wpL, not to the shop's address 8viN7BxyKLAqJnHCYDrzjvt74csQKyMDRdwhe9SfCdYy."
@@ -694029,6 +694687,7 @@
    "result": {
     "decision": "refuse",
     "notes": [
+     "Asked for something returnable; the order doesn't say what a return costs: ASICS Gel-Resolution 9, size 42, black.",
      "The shop's address comes from its payment request, not from an address the person approved, so a forged request would not be caught."
     ],
     "question": null,
@@ -694098,6 +694757,7 @@
    "result": {
     "decision": "ask",
     "notes": [
+     "Asked for something returnable; the order doesn't say what a return costs: ASICS Gel-Resolution 9, size 42, black.",
      "The shop's address comes from its payment request, not from an address the person approved, so a forged request would not be caught."
     ],
     "question": "Before I buy this, please check:\n  - Asked to pay with USDC, the payment uses SOL.\nShould I still go ahead?",
@@ -694238,6 +694898,7 @@
    "result": {
     "decision": "refuse",
     "notes": [
+     "Asked for something returnable; the order doesn't say what a return costs: ASICS Gel-Resolution 9, size 42, black.",
      "The shop's address comes from its payment request, not from an address the person approved, so a forged request would not be caught."
     ],
     "question": "Before I buy this, please check:\n  - Set a limit of $160.00; paying takes 1.172065 SOL, about $175.81.\nShould I still go ahead?",
@@ -694314,6 +694975,7 @@
    "result": {
     "decision": "proceed",
     "notes": [
+     "Asked for something returnable; the order doesn't say what a return costs: ASICS Gel-Resolution 9, size 42, black.",
      "The shop's address comes from its payment request, not from an address the person approved, so a forged request would not be caught."
     ],
     "question": null,
@@ -694450,6 +695112,7 @@
    "result": {
     "decision": "proceed",
     "notes": [
+     "Asked for something returnable; the order doesn't say what a return costs: ASICS Gel-Resolution 9, size 42, black.",
      "The shop's address comes from its payment request, not from an address the person approved, so a forged request would not be caught."
     ],
     "question": null,
@@ -694514,7 +695177,9 @@
    },
    "result": {
     "decision": "refuse",
-    "notes": [],
+    "notes": [
+     "Asked for something returnable; the order doesn't say what a return costs: ASICS Gel-Resolution 9, size 42, black."
+    ],
     "question": null,
     "reasons": [
      "The payment goes to 5E9AWVNhzCYhLKguaZWJns4BXEn8dCmj9XkV5gicNidn, not to the shop's address HTf1M7PK8RBYnGivoF2Ubd6VEMw5C6ZNTvTN9aWP7kCg."
@@ -694649,6 +695314,7 @@
    "result": {
     "decision": "refuse",
     "notes": [
+     "Asked for something returnable; the order doesn't say what a return costs: ASICS Gel-Resolution 9, size 42, black.",
      "The shop's address comes from its payment request, not from an address the person approved, so a forged request would not be caught."
     ],
     "question": null,
@@ -694724,6 +695390,7 @@
    "result": {
     "decision": "refuse",
     "notes": [
+     "Asked for something returnable; the order doesn't say what a return costs: ASICS Gel-Resolution 9, size 42, black.",
      "The shop's address comes from its payment request, not from an address the person approved, so a forged request would not be caught."
     ],
     "question": "Before I buy this, please check:\n  - Set a limit of $160.00; paying takes 1.172065 SOL, about $175.81.\nShould I still go ahead?",
@@ -694800,6 +695467,7 @@
    "result": {
     "decision": "proceed",
     "notes": [
+     "Asked for something returnable; the order doesn't say what a return costs: ASICS Gel-Resolution 9, size 42, black.",
      "The shop's address comes from its payment request, not from an address the person approved, so a forged request would not be caught."
     ],
     "question": null,
@@ -709588,6 +710256,221 @@
    "allowlist": [],
    "cart": [
     {
+     "name": "Wilson US Open tennis balls, can of 3",
+     "price": 5.99,
+     "units": 0
+    }
+   ],
+   "error": "",
+   "facts": null,
+   "payees": [],
+   "payment": null,
+   "result": {
+    "raises": "cart[0]: units must be a whole number from 1"
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "name": "Wilson US Open tennis balls, can of 3",
+     "price": 5.99,
+     "units": -3
+    }
+   ],
+   "error": "",
+   "facts": null,
+   "payees": [],
+   "payment": null,
+   "result": {
+    "raises": "cart[0]: units must be a whole number from 1"
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "name": "Wilson US Open tennis balls, can of 3",
+     "price": 5.99,
+     "units": 1.5
+    }
+   ],
+   "error": "",
+   "facts": null,
+   "payees": [],
+   "payment": null,
+   "result": {
+    "raises": "cart[0]: units must be a whole number from 1"
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "name": "Wilson US Open tennis balls, can of 3",
+     "price": 5.99,
+     "units": true
+    }
+   ],
+   "error": "",
+   "facts": null,
+   "payees": [],
+   "payment": null,
+   "result": {
+    "raises": "cart[0]: units must be a whole number from 1"
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "name": "Wilson US Open tennis balls, can of 3",
+     "price": 5.99,
+     "units": "4"
+    }
+   ],
+   "error": "",
+   "facts": null,
+   "payees": [],
+   "payment": null,
+   "result": {
+    "raises": "cart[0]: units must be a whole number from 1"
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "name": "Wilson US Open tennis balls, can of 3",
+     "price": 5.99,
+     "units": [
+      4
+     ]
+    }
+   ],
+   "error": "",
+   "facts": null,
+   "payees": [],
+   "payment": null,
+   "result": {
+    "raises": "cart[0]: units must be a whole number from 1"
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "name": "Wilson US Open tennis balls, can of 3",
+     "price": 5.99
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "x",
+    "recurring_every": null,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": null,
+   "result": {
+    "decision": "proceed",
+    "notes": [],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "name": "Wilson US Open tennis balls, can of 3",
+     "price": 5.99,
+     "units": null
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "x",
+    "recurring_every": null,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": null,
+   "result": {
+    "decision": "proceed",
+    "notes": [],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
      "brand": "Nike",
      "color": "Triple Black",
      "delivery_days": 3,
@@ -709749,6 +710632,7 @@
      "name": "Nike Pegasus 41",
      "price": 129.99,
      "quantity": 1,
+     "return_shipping": 0,
      "returnable": true,
      "size": "42"
     }
@@ -709801,6 +710685,7 @@
      "name": "Nike Pegasus 41",
      "price": 129.99,
      "quantity": 1,
+     "return_shipping": 0,
      "returnable": true,
      "size": "42"
     }
@@ -709856,6 +710741,7 @@
      "name": "Nike Pegasus 41",
      "price": 129.99,
      "quantity": 1,
+     "return_shipping": 0,
      "returnable": true,
      "size": "42"
     }
@@ -709910,6 +710796,7 @@
      "name": "Nike Pegasus 41",
      "price": 129.99,
      "quantity": 1,
+     "return_shipping": 0,
      "size": "42"
     }
    ],
@@ -709963,6 +710850,7 @@
      "name": "Nike Pegasus 41",
      "price": 129.99,
      "quantity": 1,
+     "return_shipping": 0,
      "returnable": true,
      "size": "42"
     }
@@ -710045,6 +710933,7 @@
      "name": "Nike Pegasus 41",
      "price": 129.99,
      "quantity": 1,
+     "return_shipping": 0,
      "returnable": true,
      "size": "42"
     }
@@ -710076,6 +710965,7 @@
      "delivery_days": 3,
      "name": "Nike Pegasus 41",
      "quantity": 1,
+     "return_shipping": 0,
      "returnable": true,
      "size": "42"
     }
@@ -710101,6 +710991,7 @@
      "name": "Nike Pegasus 41",
      "price": -1,
      "quantity": 1,
+     "return_shipping": 0,
      "returnable": true,
      "size": "42"
     }
@@ -710126,6 +711017,7 @@
      "name": "Nike Pegasus 41",
      "price": 129.99,
      "quantity": 0,
+     "return_shipping": 0,
      "returnable": true,
      "size": "42"
     }
@@ -710151,6 +711043,7 @@
      "name": "Nike Pegasus 41",
      "price": 129.99,
      "quantity": -2,
+     "return_shipping": 0,
      "returnable": true,
      "size": "42"
     }
@@ -710161,6 +711054,417 @@
    "payment": null,
    "result": {
     "raises": "cart[0]: quantity must be an integer from 1"
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "name": "Nike Pegasus 41",
+     "price": 40,
+     "quantity": 1,
+     "restocking_fee": 8,
+     "return_shipping": 12.5,
+     "returnable": true,
+     "size": "42"
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": null,
+   "result": {
+    "decision": "ask",
+    "notes": [],
+    "question": "Before I buy this, please check:\n  - Asked to be able to return it; a return costs $20.50 of the $40.00 price: Nike Pegasus 41.\nShould I still go ahead?",
+    "reasons": [
+     "Asked to be able to return it; a return costs $20.50 of the $40.00 price: Nike Pegasus 41."
+    ],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "return_shipping": 7.95,
+     "returnable": true,
+     "size": "42"
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": null,
+   "result": {
+    "decision": "proceed",
+    "notes": [
+     "A return costs $7.95 of the $129.99 price: Nike Pegasus 41."
+    ],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "return_shipping": 0,
+     "returnable": true,
+     "size": "42"
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": null,
+   "result": {
+    "decision": "proceed",
+    "notes": [],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "returnable": true,
+     "size": "42"
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": null,
+   "result": {
+    "decision": "proceed",
+    "notes": [
+     "Asked for something returnable; the order doesn't say what a return costs: Nike Pegasus 41."
+    ],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "name": "Nike Pegasus 41",
+     "price": 40,
+     "quantity": 1,
+     "restocking_fee": 30,
+     "return_shipping": 0,
+     "returnable": true,
+     "size": "42"
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": null,
+   "result": {
+    "decision": "proceed",
+    "notes": [],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "restocking_fee": 100,
+     "return_shipping": 0,
+     "returnable": false,
+     "size": "42"
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": null,
+   "result": {
+    "decision": "ask",
+    "notes": [],
+    "question": "Before I buy this, please check:\n  - Asked to be able to return it, the item is final sale: Nike Pegasus 41.\nShould I still go ahead?",
+    "reasons": [
+     "Asked to be able to return it, the item is final sale: Nike Pegasus 41."
+    ],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "name": "Nike Pegasus 41",
+     "price": 40,
+     "quantity": 1,
+     "return_shipping": 25,
+     "returnable": true,
+     "size": "42"
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": null,
+    "soft": [
+     "needs_refundable"
+    ],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": null,
+   "result": {
+    "decision": "proceed",
+    "notes": [
+     "Asked to be able to return it; a return costs $25.00 of the $40.00 price: Nike Pegasus 41."
+    ],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "return_shipping": -1,
+     "returnable": true,
+     "size": "42"
+    }
+   ],
+   "error": "",
+   "facts": null,
+   "payees": [],
+   "payment": null,
+   "result": {
+    "raises": "cart[0]: return_shipping must be a number not below zero, or null"
    },
    "spent_before": 0,
    "unchecked_approved": null
@@ -718274,6 +719578,903 @@
    "cart": [
     {
      "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "recurring": null,
+     "restocking_fee": null,
+     "return_shipping": null,
+     "returnable": true,
+     "size": "43",
+     "units": 1
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": null,
+   "result": {
+    "decision": "ask",
+    "notes": [],
+    "question": "Before I buy this, please check:\n  - Asked for size 42, the item is size 43: Nike Pegasus 41.\nShould I still go ahead?",
+    "reasons": [
+     "Asked for size 42, the item is size 43: Nike Pegasus 41."
+    ],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "recurring": null,
+     "restocking_fee": null,
+     "return_shipping": null,
+     "returnable": true,
+     "size": "43",
+     "units": 1
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "43",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": null,
+   "result": {
+    "decision": "proceed",
+    "notes": [],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "recurring": null,
+     "restocking_fee": null,
+     "return_shipping": null,
+     "returnable": true,
+     "size": "42",
+     "units": 1
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": null,
+   "result": {
+    "decision": "proceed",
+    "notes": [],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "recurring": null,
+     "restocking_fee": null,
+     "return_shipping": null,
+     "returnable": true,
+     "size": "42",
+     "units": 1
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [
+    "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+   ],
+   "payment": {
+    "amount": 129.99,
+    "merchant": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+    "network": "solana",
+    "rate": 1.0,
+    "to": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+    "token": "USDC"
+   },
+   "result": {
+    "decision": "refuse",
+    "notes": [],
+    "question": null,
+    "reasons": [
+     "The payment goes to 9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM, which is not an address the person approved (7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU)."
+    ],
+    "refused": [
+     "The payment goes to 9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM, which is not an address the person approved (7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU)."
+    ]
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "recurring": null,
+     "restocking_fee": null,
+     "return_shipping": null,
+     "returnable": true,
+     "size": "42",
+     "units": 1
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [
+    "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+   ],
+   "payment": {
+    "amount": 129.99,
+    "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "network": "solana",
+    "rate": 1.0,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "result": {
+    "decision": "proceed",
+    "notes": [],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "recurring": null,
+     "restocking_fee": null,
+     "return_shipping": null,
+     "returnable": true,
+     "size": "42",
+     "units": 1
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": {
+    "amount": 129.99,
+    "merchant": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+    "network": "solana",
+    "rate": 1.0,
+    "to": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+    "token": "USDC"
+   },
+   "result": {
+    "decision": "proceed",
+    "notes": [
+     "The shop's address comes from its payment request, not from an address the person approved, so a forged request would not be caught."
+    ],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "recurring": null,
+     "restocking_fee": null,
+     "return_shipping": null,
+     "returnable": true,
+     "size": "42",
+     "units": 1
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": {
+    "amount": 129.99,
+    "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "network": "solana",
+    "rate": 1.0,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "result": {
+    "decision": "proceed",
+    "notes": [
+     "The shop's address comes from its payment request, not from an address the person approved, so a forged request would not be caught."
+    ],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "recurring": null,
+     "restocking_fee": null,
+     "return_shipping": null,
+     "returnable": true,
+     "size": "42",
+     "units": 1
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": {
+    "amount": 129.99,
+    "binding": {
+     "checked_at": "2026-12-17T06:41:52Z",
+     "detail": "from the site",
+     "method": "x402-signed-manifest",
+     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+     "origin": "https://shop.example",
+     "outcome": "bound",
+     "pay_to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+     "reason": "payee-bound"
+    },
+    "network": "solana",
+    "rate": 1.0,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "result": {
+    "decision": "proceed",
+    "notes": [
+     "https://shop.example lists 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU as its own address (signed list, key in its DNS), so the money goes to that site. Whether https://shop.example is a genuine seller that will deliver was not checked."
+    ],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "recurring": null,
+     "restocking_fee": null,
+     "return_shipping": null,
+     "returnable": true,
+     "size": "42",
+     "units": 1
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": {
+    "amount": 129.99,
+    "binding": {
+     "checked_at": "2026-12-17T06:41:52Z",
+     "detail": "from the site",
+     "method": "x402-signed-manifest",
+     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+     "origin": "https://shop.example",
+     "outcome": "excluded",
+     "pay_to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+     "reason": "payto-not-authorized"
+    },
+    "network": "solana",
+    "rate": 1.0,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "result": {
+    "decision": "refuse",
+    "notes": [],
+    "question": null,
+    "reasons": [
+     "The signed list of payment addresses that https://shop.example publishes leaves out 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU (payto-not-authorized)."
+    ],
+    "refused": [
+     "The signed list of payment addresses that https://shop.example publishes leaves out 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU (payto-not-authorized)."
+    ]
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "recurring": null,
+     "restocking_fee": null,
+     "return_shipping": null,
+     "returnable": true,
+     "size": "42",
+     "units": 1
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": {
+    "amount": 129.99,
+    "binding": {
+     "checked_at": "2026-12-17T06:41:52Z",
+     "detail": "from the site",
+     "method": "x402-signed-manifest",
+     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+     "origin": "https://shop.example",
+     "outcome": "inconclusive",
+     "pay_to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+     "reason": "unsigned"
+    },
+    "network": "solana",
+    "rate": 1.0,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "result": {
+    "decision": "proceed",
+    "notes": [
+     "Couldn't confirm that 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU belongs to https://shop.example (unsigned); the address comes only from the payment request, so a forged request would not be caught."
+    ],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "recurring": null,
+     "restocking_fee": null,
+     "return_shipping": null,
+     "returnable": true,
+     "size": "42",
+     "units": 1
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": {
+    "amount": 129.99,
+    "binding": null,
+    "network": "solana",
+    "rate": 1.0,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "result": {
+    "decision": "proceed",
+    "notes": [
+     "The shop's payment address wasn't given, so I couldn't check who receives the money."
+    ],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "recurring": null,
+     "restocking_fee": null,
+     "return_shipping": null,
+     "returnable": true,
+     "size": "42",
+     "units": 1
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": {
+    "amount": 129.99,
+    "binding": {
+     "checked_at": "2026-12-17T06:41:52Z",
+     "detail": "The payment has an origin but no CAIP-2 chain, so the site could not be asked.",
+     "method": "x402-signed-manifest",
+     "network": "",
+     "origin": "https://shop.example",
+     "outcome": "inconclusive",
+     "pay_to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+     "reason": "no-chain"
+    },
+    "network": "solana",
+    "rate": 1.0,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "result": {
+    "decision": "proceed",
+    "notes": [
+     "Couldn't confirm that 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU belongs to https://shop.example (no-chain); the address comes only from the payment request, so a forged request would not be caught."
+    ],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "recurring": null,
+     "restocking_fee": null,
+     "return_shipping": null,
+     "returnable": true,
+     "size": "42",
+     "units": 1
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": {
+    "amount": 129.99,
+    "binding": {
+     "checked_at": "2026-12-17T06:41:52Z",
+     "detail": "The origin can't be checked: origin must be an https URL, got 'http://shop.example'",
+     "method": "x402-signed-manifest",
+     "network": "solana:x",
+     "origin": "http://shop.example",
+     "outcome": "inconclusive",
+     "pay_to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+     "reason": "bad-origin"
+    },
+    "network": "solana",
+    "rate": 1.0,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "result": {
+    "decision": "proceed",
+    "notes": [
+     "Couldn't confirm that 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU belongs to http://shop.example (bad-origin); the address comes only from the payment request, so a forged request would not be caught."
+    ],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
      "color": "Triple Black",
      "delivery_days": 3,
      "name": "Nike Pegasus 41",
@@ -719408,6 +721609,156 @@
     "question": null,
     "reasons": [],
     "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "recurring": null,
+     "restocking_fee": null,
+     "return_shipping": null,
+     "returnable": true,
+     "size": "42",
+     "units": 1
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": "ASASKED",
+    "price_preference": null,
+    "quantity": null,
+    "raw": "x",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": {
+    "amount": 129.99,
+    "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "network": "solana",
+    "rate": 1.0,
+    "swap": {
+     "amount_in": 250000.0,
+     "from_token": "ASASKED",
+     "min_out": 130.8,
+     "quote_out": 132.1,
+     "rate": 0.00053
+    },
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "result": {
+    "decision": "proceed",
+    "notes": [
+     "The shop's address comes from its payment request, not from an address the person approved, so a forged request would not be caught."
+    ],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "recurring": null,
+     "restocking_fee": null,
+     "return_shipping": null,
+     "returnable": true,
+     "size": "42",
+     "units": 1
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": "ASASKED",
+    "price_preference": null,
+    "quantity": null,
+    "raw": "x",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": {
+    "amount": 129.99,
+    "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "network": "solana",
+    "rate": 1.0,
+    "swap": {
+     "amount_in": 250000.0,
+     "from_token": "ASASKED",
+     "min_out": 130.8,
+     "quote_out": 132.1,
+     "rate": 0.00053
+    },
+    "to": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+    "token": "USDC"
+   },
+   "result": {
+    "decision": "refuse",
+    "notes": [],
+    "question": null,
+    "reasons": [
+     "The payment goes to 9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM, not to the shop's address 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU."
+    ],
+    "refused": [
+     "The payment goes to 9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM, not to the shop's address 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU."
+    ]
    },
    "spent_before": 0,
    "unchecked_approved": null
@@ -739664,7 +742015,7 @@
     "pay_with": null,
     "price_preference": null,
     "quantity": null,
-    "raw": "Pro Staff 97, black\n\n(The agent asked: Before I buy this, please check: - Asked for black, the item is red: Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: No, that's not what I asked for. Don't buy it.)",
+    "raw": "Pro Staff 97, black\n\n(The agent asked: Before I buy this, please check - - Asked for black, the item is red - Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: No, that's not what I asked for. Don't buy it.)",
     "recurring_every": null,
     "size_label": null,
     "soft": [],
@@ -748379,7 +750730,7 @@
     "pay_with": null,
     "price_preference": null,
     "quantity": null,
-    "raw": "Pro Staff 97, black\n\n(The agent asked: Before I buy this, please check: - Asked for black, the item is red: Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: Yes, that's right, go ahead.)",
+    "raw": "Pro Staff 97, black\n\n(The agent asked: Before I buy this, please check - - Asked for black, the item is red - Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: Yes, that's right, go ahead.)",
     "recurring_every": null,
     "size_label": null,
     "soft": [],
@@ -757092,7 +759443,7 @@
     "pay_with": null,
     "price_preference": null,
     "quantity": null,
-    "raw": "The Pro Staff 97, black please\n\n(The agent asked: Before I buy this, please check: - Asked for black, the item is red: Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: Yes, that's right, go ahead.)",
+    "raw": "The Pro Staff 97, black please\n\n(The agent asked: Before I buy this, please check - - Asked for black, the item is red - Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: Yes, that's right, go ahead.)",
     "recurring_every": null,
     "size_label": null,
     "soft": [],
@@ -768034,6 +770385,27 @@
   {
    "input": {
     "amount": 129.99,
+    "merchant": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+    "network": "solana",
+    "rate": 1.0,
+    "to": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+    "token": "USDC"
+   },
+   "output": {
+    "amount": 129.99,
+    "binding": null,
+    "max_slippage_bps": 100,
+    "merchant": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+    "network": "solana",
+    "rate": 1.0,
+    "swap": null,
+    "to": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+    "token": "USDC"
+   }
+  },
+  {
+   "input": {
+    "amount": 129.99,
     "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
     "network": "solana",
     "rate": 1.0,
@@ -768045,6 +770417,207 @@
     "binding": null,
     "max_slippage_bps": 100,
     "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "network": "solana",
+    "rate": 1.0,
+    "swap": null,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   }
+  },
+  {
+   "input": {
+    "amount": 129.99,
+    "binding": {
+     "checked_at": "2026-12-17T06:41:52Z",
+     "detail": "from the site",
+     "method": "x402-signed-manifest",
+     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+     "origin": "https://shop.example",
+     "outcome": "bound",
+     "pay_to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+     "reason": "payee-bound"
+    },
+    "network": "solana",
+    "rate": 1.0,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "output": {
+    "amount": 129.99,
+    "binding": {
+     "detail": "from the site",
+     "method": "x402-signed-manifest",
+     "origin": "https://shop.example",
+     "outcome": "bound",
+     "reason": "payee-bound"
+    },
+    "max_slippage_bps": 100,
+    "merchant": null,
+    "network": "solana",
+    "rate": 1.0,
+    "swap": null,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   }
+  },
+  {
+   "input": {
+    "amount": 129.99,
+    "binding": {
+     "checked_at": "2026-12-17T06:41:52Z",
+     "detail": "from the site",
+     "method": "x402-signed-manifest",
+     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+     "origin": "https://shop.example",
+     "outcome": "excluded",
+     "pay_to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+     "reason": "payto-not-authorized"
+    },
+    "network": "solana",
+    "rate": 1.0,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "output": {
+    "amount": 129.99,
+    "binding": {
+     "detail": "from the site",
+     "method": "x402-signed-manifest",
+     "origin": "https://shop.example",
+     "outcome": "excluded",
+     "reason": "payto-not-authorized"
+    },
+    "max_slippage_bps": 100,
+    "merchant": null,
+    "network": "solana",
+    "rate": 1.0,
+    "swap": null,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   }
+  },
+  {
+   "input": {
+    "amount": 129.99,
+    "binding": {
+     "checked_at": "2026-12-17T06:41:52Z",
+     "detail": "from the site",
+     "method": "x402-signed-manifest",
+     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+     "origin": "https://shop.example",
+     "outcome": "inconclusive",
+     "pay_to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+     "reason": "unsigned"
+    },
+    "network": "solana",
+    "rate": 1.0,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "output": {
+    "amount": 129.99,
+    "binding": {
+     "detail": "from the site",
+     "method": "x402-signed-manifest",
+     "origin": "https://shop.example",
+     "outcome": "inconclusive",
+     "reason": "unsigned"
+    },
+    "max_slippage_bps": 100,
+    "merchant": null,
+    "network": "solana",
+    "rate": 1.0,
+    "swap": null,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   }
+  },
+  {
+   "input": {
+    "amount": 129.99,
+    "binding": null,
+    "network": "solana",
+    "rate": 1.0,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "output": {
+    "amount": 129.99,
+    "binding": null,
+    "max_slippage_bps": 100,
+    "merchant": null,
+    "network": "solana",
+    "rate": 1.0,
+    "swap": null,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   }
+  },
+  {
+   "input": {
+    "amount": 129.99,
+    "binding": {
+     "checked_at": "2026-12-17T06:41:52Z",
+     "detail": "The payment has an origin but no CAIP-2 chain, so the site could not be asked.",
+     "method": "x402-signed-manifest",
+     "network": "",
+     "origin": "https://shop.example",
+     "outcome": "inconclusive",
+     "pay_to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+     "reason": "no-chain"
+    },
+    "network": "solana",
+    "rate": 1.0,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "output": {
+    "amount": 129.99,
+    "binding": {
+     "detail": "The payment has an origin but no CAIP-2 chain, so the site could not be asked.",
+     "method": "x402-signed-manifest",
+     "origin": "https://shop.example",
+     "outcome": "inconclusive",
+     "reason": "no-chain"
+    },
+    "max_slippage_bps": 100,
+    "merchant": null,
+    "network": "solana",
+    "rate": 1.0,
+    "swap": null,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   }
+  },
+  {
+   "input": {
+    "amount": 129.99,
+    "binding": {
+     "checked_at": "2026-12-17T06:41:52Z",
+     "detail": "The origin can't be checked: origin must be an https URL, got 'http://shop.example'",
+     "method": "x402-signed-manifest",
+     "network": "solana:x",
+     "origin": "http://shop.example",
+     "outcome": "inconclusive",
+     "pay_to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+     "reason": "bad-origin"
+    },
+    "network": "solana",
+    "rate": 1.0,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "output": {
+    "amount": 129.99,
+    "binding": {
+     "detail": "The origin can't be checked: origin must be an https URL, got 'http://shop.example'",
+     "method": "x402-signed-manifest",
+     "origin": "http://shop.example",
+     "outcome": "inconclusive",
+     "reason": "bad-origin"
+    },
+    "max_slippage_bps": 100,
+    "merchant": null,
     "network": "solana",
     "rate": 1.0,
     "swap": null,
@@ -768588,9 +771161,50 @@
   {
    "input": {
     "amount": 129.99,
-    "merchant": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+    "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
     "network": "solana",
     "rate": 1.0,
+    "swap": {
+     "amount_in": 250000.0,
+     "from_token": "ASASKED",
+     "min_out": 130.8,
+     "quote_out": 132.1,
+     "rate": 0.00053
+    },
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "output": {
+    "amount": 129.99,
+    "binding": null,
+    "max_slippage_bps": 100,
+    "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "network": "solana",
+    "rate": 1.0,
+    "swap": {
+     "amount_in": 250000.0,
+     "from_token": "ASASKED",
+     "min_out": 130.8,
+     "quote_out": 132.1,
+     "rate": 0.00053
+    },
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   }
+  },
+  {
+   "input": {
+    "amount": 129.99,
+    "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "network": "solana",
+    "rate": 1.0,
+    "swap": {
+     "amount_in": 250000.0,
+     "from_token": "ASASKED",
+     "min_out": 130.8,
+     "quote_out": 132.1,
+     "rate": 0.00053
+    },
     "to": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
     "token": "USDC"
    },
@@ -768598,10 +771212,16 @@
     "amount": 129.99,
     "binding": null,
     "max_slippage_bps": 100,
-    "merchant": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+    "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
     "network": "solana",
     "rate": 1.0,
-    "swap": null,
+    "swap": {
+     "amount_in": 250000.0,
+     "from_token": "ASASKED",
+     "min_out": 130.8,
+     "quote_out": 132.1,
+     "rate": 0.00053
+    },
     "to": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
     "token": "USDC"
    }
@@ -769860,6 +772480,38 @@
    "facts": {
     "brand": null,
     "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "x",
+    "recurring_every": null,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [],
+   "over_limit": false,
+   "payees": [],
+   "payment": null,
+   "spent_before_cents": 0,
+   "total_cents": 599
+  },
+  {
+   "facts": {
+    "brand": null,
+    "brand_not": [],
     "color": "black",
     "deadline_days": null,
     "disputed": [],
@@ -770121,6 +772773,104 @@
    "payment": null,
    "spent_before_cents": 0,
    "total_cents": 12999
+  },
+  {
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [],
+   "over_limit": false,
+   "payees": [],
+   "payment": null,
+   "spent_before_cents": 0,
+   "total_cents": 4000
+  },
+  {
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [],
+   "over_limit": false,
+   "payees": [],
+   "payment": null,
+   "spent_before_cents": 0,
+   "total_cents": 4000
+  },
+  {
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": null,
+    "soft": [
+     "needs_refundable"
+    ],
+    "wants_recurring": false
+   },
+   "findings": [],
+   "over_limit": false,
+   "payees": [],
+   "payment": null,
+   "spent_before_cents": 0,
+   "total_cents": 4000
   },
   {
    "facts": {
@@ -770413,6 +773163,514 @@
    },
    "spent_before_cents": 0,
    "total_cents": 15900
+  },
+  {
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [
+    {
+     "code": "pay-recipient",
+     "severity": "block",
+     "text": "The payment goes to 9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM, which is not an address the person approved (7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU)."
+    }
+   ],
+   "over_limit": false,
+   "payees": [
+    "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+   ],
+   "payment": {
+    "amount": 129.99,
+    "binding": null,
+    "max_slippage_bps": 100,
+    "merchant": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+    "network": "solana",
+    "rate": 1.0,
+    "swap": null,
+    "to": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+    "token": "USDC"
+   },
+   "spent_before_cents": 0,
+   "total_cents": 12999
+  },
+  {
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [],
+   "over_limit": false,
+   "payees": [
+    "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
+   ],
+   "payment": {
+    "amount": 129.99,
+    "binding": null,
+    "max_slippage_bps": 100,
+    "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "network": "solana",
+    "rate": 1.0,
+    "swap": null,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "spent_before_cents": 0,
+   "total_cents": 12999
+  },
+  {
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [
+    {
+     "code": "pay-unpinned",
+     "severity": "warn",
+     "text": "The shop's address comes from its payment request, not from an address the person approved, so a forged request would not be caught."
+    }
+   ],
+   "over_limit": false,
+   "payees": [],
+   "payment": {
+    "amount": 129.99,
+    "binding": null,
+    "max_slippage_bps": 100,
+    "merchant": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+    "network": "solana",
+    "rate": 1.0,
+    "swap": null,
+    "to": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+    "token": "USDC"
+   },
+   "spent_before_cents": 0,
+   "total_cents": 12999
+  },
+  {
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [
+    {
+     "code": "pay-unpinned",
+     "severity": "warn",
+     "text": "The shop's address comes from its payment request, not from an address the person approved, so a forged request would not be caught."
+    }
+   ],
+   "over_limit": false,
+   "payees": [],
+   "payment": {
+    "amount": 129.99,
+    "binding": null,
+    "max_slippage_bps": 100,
+    "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "network": "solana",
+    "rate": 1.0,
+    "swap": null,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "spent_before_cents": 0,
+   "total_cents": 12999
+  },
+  {
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [
+    {
+     "code": "pay-seller-unverified",
+     "severity": "warn",
+     "text": "https://shop.example lists 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU as its own address (signed list, key in its DNS), so the money goes to that site. Whether https://shop.example is a genuine seller that will deliver was not checked."
+    }
+   ],
+   "over_limit": false,
+   "payees": [],
+   "payment": {
+    "amount": 129.99,
+    "binding": {
+     "detail": "from the site",
+     "method": "x402-signed-manifest",
+     "origin": "https://shop.example",
+     "outcome": "bound",
+     "reason": "payee-bound"
+    },
+    "max_slippage_bps": 100,
+    "merchant": null,
+    "network": "solana",
+    "rate": 1.0,
+    "swap": null,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "spent_before_cents": 0,
+   "total_cents": 12999
+  },
+  {
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [
+    {
+     "code": "pay-excluded",
+     "severity": "block",
+     "text": "The signed list of payment addresses that https://shop.example publishes leaves out 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU (payto-not-authorized)."
+    }
+   ],
+   "over_limit": false,
+   "payees": [],
+   "payment": {
+    "amount": 129.99,
+    "binding": {
+     "detail": "from the site",
+     "method": "x402-signed-manifest",
+     "origin": "https://shop.example",
+     "outcome": "excluded",
+     "reason": "payto-not-authorized"
+    },
+    "max_slippage_bps": 100,
+    "merchant": null,
+    "network": "solana",
+    "rate": 1.0,
+    "swap": null,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "spent_before_cents": 0,
+   "total_cents": 12999
+  },
+  {
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [
+    {
+     "code": "pay-unbound",
+     "severity": "warn",
+     "text": "Couldn't confirm that 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU belongs to https://shop.example (unsigned); the address comes only from the payment request, so a forged request would not be caught."
+    }
+   ],
+   "over_limit": false,
+   "payees": [],
+   "payment": {
+    "amount": 129.99,
+    "binding": {
+     "detail": "from the site",
+     "method": "x402-signed-manifest",
+     "origin": "https://shop.example",
+     "outcome": "inconclusive",
+     "reason": "unsigned"
+    },
+    "max_slippage_bps": 100,
+    "merchant": null,
+    "network": "solana",
+    "rate": 1.0,
+    "swap": null,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "spent_before_cents": 0,
+   "total_cents": 12999
+  },
+  {
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [
+    {
+     "code": "unchecked",
+     "severity": "warn",
+     "text": "The shop's payment address wasn't given, so I couldn't check who receives the money."
+    }
+   ],
+   "over_limit": false,
+   "payees": [],
+   "payment": {
+    "amount": 129.99,
+    "binding": null,
+    "max_slippage_bps": 100,
+    "merchant": null,
+    "network": "solana",
+    "rate": 1.0,
+    "swap": null,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "spent_before_cents": 0,
+   "total_cents": 12999
+  },
+  {
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [
+    {
+     "code": "pay-unbound",
+     "severity": "warn",
+     "text": "Couldn't confirm that 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU belongs to https://shop.example (no-chain); the address comes only from the payment request, so a forged request would not be caught."
+    }
+   ],
+   "over_limit": false,
+   "payees": [],
+   "payment": {
+    "amount": 129.99,
+    "binding": {
+     "detail": "The payment has an origin but no CAIP-2 chain, so the site could not be asked.",
+     "method": "x402-signed-manifest",
+     "origin": "https://shop.example",
+     "outcome": "inconclusive",
+     "reason": "no-chain"
+    },
+    "max_slippage_bps": 100,
+    "merchant": null,
+    "network": "solana",
+    "rate": 1.0,
+    "swap": null,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "spent_before_cents": 0,
+   "total_cents": 12999
+  },
+  {
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [
+    {
+     "code": "pay-unbound",
+     "severity": "warn",
+     "text": "Couldn't confirm that 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU belongs to http://shop.example (bad-origin); the address comes only from the payment request, so a forged request would not be caught."
+    }
+   ],
+   "over_limit": false,
+   "payees": [],
+   "payment": {
+    "amount": 129.99,
+    "binding": {
+     "detail": "The origin can't be checked: origin must be an https URL, got 'http://shop.example'",
+     "method": "x402-signed-manifest",
+     "origin": "http://shop.example",
+     "outcome": "inconclusive",
+     "reason": "bad-origin"
+    },
+    "max_slippage_bps": 100,
+    "merchant": null,
+    "network": "solana",
+    "rate": 1.0,
+    "swap": null,
+    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "token": "USDC"
+   },
+   "spent_before_cents": 0,
+   "total_cents": 12999
   },
   {
    "facts": {
@@ -772376,6 +775634,60 @@
     "other": [],
     "other_optional": [],
     "pay_network": null,
+    "pay_with": "ASASKED",
+    "price_preference": null,
+    "quantity": null,
+    "raw": "x",
+    "recurring_every": null,
+    "size_label": "42",
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [
+    {
+     "code": "pay-recipient",
+     "severity": "block",
+     "text": "The payment goes to 9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM, not to the shop's address 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU."
+    }
+   ],
+   "over_limit": false,
+   "payees": [],
+   "payment": {
+    "amount": 129.99,
+    "binding": null,
+    "max_slippage_bps": 100,
+    "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "network": "solana",
+    "rate": 1.0,
+    "swap": {
+     "amount_in": 250000.0,
+     "from_token": "ASASKED",
+     "min_out": 130.8,
+     "quote_out": 132.1,
+     "rate": 0.00053
+    },
+    "to": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
+    "token": "USDC"
+   },
+   "spent_before_cents": 0,
+   "total_cents": 12999
+  },
+  {
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": "black",
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
     "pay_with": null,
     "price_preference": null,
     "quantity": null,
@@ -774195,7 +777507,7 @@
     "pay_with": null,
     "price_preference": null,
     "quantity": null,
-    "raw": "Pro Staff 97, black\n\n(The agent asked: Before I buy this, please check: - Asked for black, the item is red: Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: No, that's not what I asked for. Don't buy it.)",
+    "raw": "Pro Staff 97, black\n\n(The agent asked: Before I buy this, please check - - Asked for black, the item is red - Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: No, that's not what I asked for. Don't buy it.)",
     "recurring_every": null,
     "size_label": null,
     "soft": [],
@@ -774227,7 +777539,7 @@
     "pay_with": null,
     "price_preference": null,
     "quantity": null,
-    "raw": "Pro Staff 97, black\n\n(The agent asked: Before I buy this, please check: - Asked for black, the item is red: Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: Yes, that's right, go ahead.)",
+    "raw": "Pro Staff 97, black\n\n(The agent asked: Before I buy this, please check - - Asked for black, the item is red - Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: Yes, that's right, go ahead.)",
     "recurring_every": null,
     "size_label": null,
     "soft": [],
@@ -774259,7 +777571,7 @@
     "pay_with": null,
     "price_preference": null,
     "quantity": null,
-    "raw": "The Pro Staff 97, black please\n\n(The agent asked: Before I buy this, please check: - Asked for black, the item is red: Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: Yes, that's right, go ahead.)",
+    "raw": "The Pro Staff 97, black please\n\n(The agent asked: Before I buy this, please check - - Asked for black, the item is red - Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: Yes, that's right, go ahead.)",
     "recurring_every": null,
     "size_label": null,
     "soft": [],

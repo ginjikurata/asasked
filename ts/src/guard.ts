@@ -65,6 +65,10 @@ export interface CartItem {
   level?: string | null;
   category?: string | null;
   returnable?: boolean | null;
+  /** What the buyer pays to send one item back; 0 if free, null if not said. */
+  return_shipping?: number | null;
+  /** What the shop keeps from the refund for one item; null if not said. */
+  restocking_fee?: number | null;
   delivery_days?: number | null;
   units?: number;
   /** {every: "month", price: 12.99}: renews and charges again; price optional. */
@@ -92,6 +96,14 @@ function cartItem(i: number, item: CartItem): [string, Product, number] {
   if (!Number.isInteger(quantity) || quantity < 1) {
     throw new Error(`cart[${i}]: quantity must be an integer from 1`);
   }
+  const fees: (number | null)[] = [];
+  for (const key of ["return_shipping", "restocking_fee"] as const) {
+    const fee = item[key] ?? null;
+    if (fee !== null && (!isNum(fee) || !(fee >= 0))) {
+      throw new Error(`cart[${i}]: ${key} must be a number not below zero, or null`);
+    }
+    fees.push(fee);
+  }
   const product: Product = {
     sku: `cart-${i}`,
     name: item.name,
@@ -103,6 +115,10 @@ function cartItem(i: number, item: CartItem): [string, Product, number] {
     price_cents: round(price * 100),
     refundable: item.returnable ?? null,
     ships_in_days: item.delivery_days ?? null,
+    // What a return of one item costs the buyer: return shipping plus the
+    // restocking fee. null when the shop says neither.
+    return_cost_cents: fees.every((f) => f === null)
+      ? null : round(fees.reduce<number>((a, f) => a + (f ?? 0), 0) * 100),
     units: units(i, item.units),
     recurring: recurring(i, item.recurring),
   };

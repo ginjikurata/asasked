@@ -43,6 +43,11 @@ guard.check([{"name": "ASICS Gel-Nimbus 26", "brand": "ASICS", "color": "Black/W
 - The cart is plain dicts; only `name` is required. A fact the person stated
   that the cart says nothing about (no `returnable`, no `delivery_days`) is
   not guessed: it lands in `notes` as "the order doesn't say".
+- Returnable is not the same as worth returning. When the person asked to be
+  able to return it, pass `return_shipping` (what the buyer pays to send one
+  item back; 0 if free) and `restocking_fee` (what the shop keeps). A return
+  that costs half the price or more is a reason to ask; a cheaper non-free
+  return is shown in `notes`.
 - An item that renews and charges again (a subscription, a free trial that
   turns paid) carries `"recurring": {"every": "month", "price": 12.99}`;
   `price` is the renewal price and defaults to the item's price. Such an item

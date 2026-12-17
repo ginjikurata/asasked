@@ -106,7 +106,8 @@ person did not state is `null` (or `false` for `needs_refundable`).
 ## 5. Checks
 
 Every check compares one fact with the cart. The item attributes it needs
-(brand, name, colour, size, level, returnability, delivery time, units, price)
+(brand, name, colour, size, level, returnability and return cost, delivery time,
+units, price)
 come from the catalog or checkout data. If the person stated a fact and the
 item has no value for the attribute it needs, the check does not run; it
 returns an `unchecked` finding, always `warn`, so the person sees what could
@@ -121,6 +122,7 @@ not be checked.
 | `size` | item has a size and it ≠ `size_label` (below) |
 | `level` | item level is not `level` and not `any` |
 | `refund` | `needs_refundable` and the item is final sale |
+| `return-cost` | `needs_refundable`, the item is returnable, and returning one item (return shipping + restocking fee) costs half its price or more; a cheaper non-free return is a note |
 | `deadline` | item delivery time > `deadline_days` |
 | `price` | `price_preference = cheap`, a single-item cart, and an item that fits every stated fact is more than 15% cheaper among the allowed items |
 | `explicit-max` | cart total > `explicit_max_cents` |
@@ -263,6 +265,8 @@ verified by a human without trusting a model.
   returnable) is not yet expressible; shared facts apply to every item.
 - **The catalog must expose the attributes.** Without returnability or
   delivery time on the item, the `refund` and `deadline` checks cannot run.
+  Without the return shipping and restocking fee, `return-cost` cannot run
+  and the guard notes that the order doesn't say what a return costs.
 - **`price` is a heuristic.** "Cheap" is compared only within items that fit
   every other stated fact, with a fixed 15% threshold.
 - **Extraction quality bounds the guard.** Two extractors reduce silent errors
