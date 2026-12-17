@@ -6,6 +6,17 @@ export type Day = { date: string; changes: Change[] };
 
 export const CHANGELOG: Day[] = [
   {
+    date: "2026-12-17",
+    changes: [
+      {
+        area: "guard",
+        text:
+          "Version 0.1.16 and npm 0.1.3: when the person asked to be able to return the item, the guard now checks what a return costs. A cart item can carry return_shipping and restocking_fee; if together they come to half the price or more, the guard asks the person instead of paying. A cheaper paid return pays with a note, and a returnable item whose return cost the order doesn't state gets a note too. The return window in days is not checked.",
+        commit: "cc80c12",
+      },
+    ],
+  },
+  {
     date: "2026-12-12",
     changes: [
       {
