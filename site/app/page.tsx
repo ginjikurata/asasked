@@ -10,6 +10,7 @@ import { RunGrid } from "@/components/RunGrid";
 import { HEADLINE, TAGLINE } from "@/lib/headline";
 import {
   GUARD_STEPS,
+  LAB_URL,
   LIMITATIONS,
   PYPI_URL,
   RELEASE_URL,
@@ -122,21 +123,30 @@ export default function Home() {
 
         {/* ── 01 Try ── */}
         <Section id="examples" n="01" title="Try it">
+          <h3 id="try" className="font-medium text-ink">Live: a real agent shops, the guard checks before it pays</h3>
           <p>
-            Eight tasks from the open half of the dataset. A baseline agent bought the first search result; payment
-            would have gone through. Pick a request and see what the guard says, then switch to the right purchase.
-          </p>
-          <div className="pt-2">
-            <GuardDemo />
-          </div>
-          <h3 id="try" className="pt-8 font-medium text-ink">Or write your own</h3>
-          <p>
-            Type a request the way you&apos;d say it to a person. A real agent shops in the sandbox tennis store, and the
-            guard checks the cart against your words before it pays. A run takes about half a minute to a minute, so give it a
-            moment after you press send.
+            Type a request the way you&apos;d say it to a person and press <span className="font-mono">send to agent</span>.
+            A real model shops in the sandbox tennis store over the network, and the guard checks the cart against your
+            words before it pays. A run takes about half a minute to a minute, so give it a moment.
           </p>
           <div className="pt-2">
             <LiveTry />
+          </div>
+          <p className="pt-4">
+            Want to see it with payment cards? In{" "}
+            <a href={LAB_URL} className="link">
+              AsAsked Lab
+            </a>{" "}
+            an agent buys in test shops, and the guard checks every cart before a one-time test card is issued.
+          </p>
+          <h3 className="pt-8 font-medium text-ink">Or replay recorded tasks</h3>
+          <p>
+            Eight tasks from the open half of the dataset, recorded: these run in your browser with no network call. A
+            baseline agent bought the first search result; payment would have gone through. Pick a request and see what
+            the guard says, then switch to the right purchase.
+          </p>
+          <div className="pt-2">
+            <GuardDemo />
           </div>
         </Section>
 
