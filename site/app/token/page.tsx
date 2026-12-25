@@ -35,7 +35,8 @@ const fmt = (n: number) => Math.round(n).toLocaleString("en-US");
 function BurnProgress() {
   const burned = TOKEN.burns.reduce((sum, b) => sum + b.amount, 0);
   const share = Math.min(burned / TOKEN.burnTarget, 1);
-  const pct = (share * 100).toFixed(1);
+  // The bar stops at the goal; the figure does not.
+  const pct = ((burned / TOKEN.burnTarget) * 100).toFixed(1);
   return (
     <>
       <div className="mt-6">
@@ -49,7 +50,7 @@ function BurnProgress() {
           aria-label="Tokens burned from creator fees, against the goal"
           aria-valuemin={0}
           aria-valuemax={TOKEN.burnTarget}
-          aria-valuenow={Math.round(burned)}
+          aria-valuenow={Math.min(Math.round(burned), TOKEN.burnTarget)}
           aria-valuetext={`${fmt(burned)} of ${fmt(TOKEN.burnTarget)} tokens, ${pct}%`}
         >
           <div className="h-full bg-signal" style={{ width: `${Math.max(share * 100, burned > 0 ? 0.6 : 0)}%` }} />
