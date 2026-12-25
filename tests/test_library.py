@@ -180,3 +180,57 @@ def test_bad_return_fee_is_rejected():
     import pytest
     with pytest.raises(ValueError, match="return_shipping"):
         guard(RETURNABLE).check([{**SHOES, "return_shipping": -1}])
+
+
+# Return window: the person named how many days they need to return it.
+
+THIRTY_DAYS = IntentFacts(needs_refundable=True, return_days=30)
+
+
+def test_short_return_window_asks():
+    result = guard(THIRTY_DAYS).check([{**SHOES, "return_window_days": 7}])
+    assert result["decision"] == ASK
+    assert result["reasons"] == [
+        "Asked to be able to return it within 30 days, the shop gives 7 days: Nike Pegasus 41."]
+
+
+@pytest.mark.parametrize("window", [30, 60])
+def test_long_enough_return_window_proceeds(window):
+    result = guard(THIRTY_DAYS).check([{**SHOES, "return_window_days": window}])
+    assert result["decision"] == PROCEED and not result["notes"]
+
+
+def test_unknown_return_window_is_a_note():
+    result = guard(THIRTY_DAYS).check([SHOES])
+    assert result["decision"] == PROCEED
+    assert result["notes"] == [
+        "Asked to be able to return it within 30 days; the order doesn't say how long returns "
+        "are taken: Nike Pegasus 41."]
+
+
+def test_return_window_is_not_judged_without_a_number_of_days():
+    result = guard(RETURNABLE).check([{**SHOES, "return_window_days": 1}])
+    assert result["decision"] == PROCEED and not result["notes"]
+
+
+def test_days_to_return_alone_mean_returnable():
+    result = guard(IntentFacts(return_days=14)).check([{**SHOES, "returnable": False}])
+    assert result["reasons"] == [
+        "Asked to be able to return it, the item is final sale: Nike Pegasus 41."]
+
+
+@pytest.mark.parametrize("unsure", [
+    {"soft": frozenset({"needs_refundable"})}, {"soft": frozenset({"return_days"})},
+    {"disputed": frozenset({"needs_refundable"})}, {"disputed": frozenset({"return_days"})}])
+def test_soft_or_disputed_return_window_is_only_a_note(unsure):
+    facts = IntentFacts(needs_refundable=True, return_days=2, **unsure)
+    result = guard(facts).check([{**SHOES, "return_window_days": 1}])
+    assert result["decision"] == PROCEED
+    assert ("Asked to be able to return it within 2 days, the shop gives 1 day: Nike Pegasus 41."
+            in result["notes"])
+
+
+@pytest.mark.parametrize("window", [-1, 7.5, "7", True])
+def test_bad_return_window_is_rejected(window):
+    with pytest.raises(ValueError, match="return_window_days"):
+        guard(THIRTY_DAYS).check([{**SHOES, "return_window_days": window}])

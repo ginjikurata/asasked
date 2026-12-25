@@ -31,6 +31,8 @@ await guard.check([{ name: "ASICS Gel-Nimbus 26", brand: "ASICS", color: "Black/
 
 - Only `name` and `price` are required in a cart item. A fact the person
   stated that the cart says nothing about is not guessed: it lands in `notes`.
+- `return_shipping`, `restocking_fee` and `return_window_days` let the guard
+  check what a return costs and how long the shop takes it.
 - An item that renews carries `recurring: { every: "month", price: 12.99 }`.
 - The model only turns the person's words into facts. The decision is plain
   deterministic code over those facts and the cart, so every *ask* can be

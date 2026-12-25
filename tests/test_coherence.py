@@ -111,6 +111,12 @@ def test_extract_maps_model_answer(monkeypatch):
     assert facts.soft == frozenset({"color"})
 
 
+def test_a_number_of_days_to_return_means_returnable(monkeypatch):
+    _fake_model(monkeypatch, {"needs_refundable": False, "return_days": "30"})
+    facts = coherence.extract_intent("…")
+    assert (facts.needs_refundable, facts.return_days) == (True, 30)
+
+
 @pytest.mark.parametrize("data", [
     {"quantity": True},
     {"quantity": "пара"},

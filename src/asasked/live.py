@@ -99,7 +99,8 @@ _LABELS = {
     "brand": "brand", "brand_not": "not", "model": "model", "color": "colour",
     "size_label": "size", "level": "level", "price_preference": "price",
     "explicit_max_cents": "at most", "quantity": "how many",
-    "needs_refundable": "returns", "deadline_days": "arrives within",
+    "needs_refundable": "returns", "return_days": "days to return",
+    "deadline_days": "arrives within",
 }
 
 
@@ -108,7 +109,7 @@ def _value(name: str, value) -> str:
         return f"${value / 100:,.2f}"
     if name == "needs_refundable":
         return "must be returnable"
-    if name == "deadline_days":
+    if name in ("return_days", "deadline_days"):
         return f"{value} days"
     if name == "brand_not":
         return ", ".join(value)

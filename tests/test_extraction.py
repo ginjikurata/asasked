@@ -46,6 +46,15 @@ def test_deadline_found_by_any_takes_the_strictest_without_dispute():
     assert one_sided.disputed == frozenset()
 
 
+def test_the_longest_return_window_heard_wins_without_dispute():
+    merged = merge_facts([IntentFacts(needs_refundable=True, return_days=14),
+                          IntentFacts(needs_refundable=True, return_days=30)])
+    assert merged.return_days == 30 and merged.disputed == frozenset()
+    one_sided = merge_facts([IntentFacts(needs_refundable=True),
+                             IntentFacts(needs_refundable=True, return_days=30)])
+    assert one_sided.return_days == 30 and one_sided.disputed == frozenset()
+
+
 def test_soft_is_union():
     merged = merge_facts([IntentFacts(soft=frozenset({"color"})),
                           IntentFacts(soft=frozenset({"quantity"}))])

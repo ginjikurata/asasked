@@ -94,6 +94,8 @@ class CartItem(BaseModel):
     restocking_fee: float | None = Field(None, ge=0, description="What the shop keeps from the "
                                          "refund for one item, same currency as price; "
                                          "null if the shop doesn't say")
+    return_window_days: int | None = Field(None, ge=0, description="How many days the shop "
+                                           "takes returns for; null if the shop doesn't say")
     delivery_days: int | None = Field(None, description="Days until it arrives")
     recurring: Recurring | None = Field(None, description=(
         "Set when the item renews and charges again (a subscription, a trial "

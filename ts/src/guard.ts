@@ -69,6 +69,8 @@ export interface CartItem {
   return_shipping?: number | null;
   /** What the shop keeps from the refund for one item; null if not said. */
   restocking_fee?: number | null;
+  /** How many days the shop takes returns for; null if not said. */
+  return_window_days?: number | null;
   delivery_days?: number | null;
   units?: number;
   /** {every: "month", price: 12.99}: renews and charges again; price optional. */
@@ -104,6 +106,10 @@ function cartItem(i: number, item: CartItem): [string, Product, number] {
     }
     fees.push(fee);
   }
+  const window = item.return_window_days ?? null;
+  if (window !== null && (!Number.isInteger(window) || window < 0)) {
+    throw new Error(`cart[${i}]: return_window_days must be a whole number not below zero, or null`);
+  }
   const product: Product = {
     sku: `cart-${i}`,
     name: item.name,
@@ -114,6 +120,7 @@ function cartItem(i: number, item: CartItem): [string, Product, number] {
     category: item.category ?? null,
     price_cents: round(price * 100),
     refundable: item.returnable ?? null,
+    return_window_days: window,
     ships_in_days: item.delivery_days ?? null,
     // What a return of one item costs the buyer: return shipping plus the
     // restocking fee. null when the shop says neither.

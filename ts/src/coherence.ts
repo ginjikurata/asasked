@@ -30,6 +30,7 @@ export type Line = {
   size_label?: string;
   quantity?: number;
   needs_refundable?: boolean;
+  return_days?: number;
   deadline_days?: number;
 };
 
@@ -49,6 +50,8 @@ export interface IntentFacts {
   explicit_max_cents: number | null;
   quantity: number | null;
   needs_refundable: boolean;
+  /** "I need 30 days to return it": how long the shop must take returns for. */
+  return_days: number | null;
   deadline_days: number | null;
   /** The person asked for a subscription or agreed to one. */
   wants_recurring: boolean;
@@ -77,7 +80,7 @@ export function intentFacts(init: Partial<IntentFacts> = {}): IntentFacts {
   return {
     brand: null, brand_not: [], model: null, color: null, size_label: null, level: null,
     price_preference: null, explicit_max_cents: null, quantity: null,
-    needs_refundable: false, deadline_days: null, wants_recurring: false,
+    needs_refundable: false, return_days: null, deadline_days: null, wants_recurring: false,
     recurring_every: null, max_every: null, pay_with: null, pay_network: null, raw: "",
     soft: new Set(), disputed: new Set(), lines: [], other: [], other_optional: [],
     ...init,
@@ -85,7 +88,7 @@ export function intentFacts(init: Partial<IntentFacts> = {}): IntentFacts {
 }
 
 export const LINE_FIELDS = ["brand", "model", "color", "size_label", "quantity",
-  "needs_refundable", "deadline_days"] as const;
+  "needs_refundable", "return_days", "deadline_days"] as const;
 
 export interface Finding {
   code: string;
@@ -111,6 +114,8 @@ export interface Product {
   ships_in_days?: number | null;
   /** What returning one item costs the buyer; null if the shop doesn't say. */
   return_cost_cents?: number | null;
+  /** How many days returns are taken for; null if the shop doesn't say. */
+  return_window_days?: number | null;
   category?: string | null;
   units?: number;
   recurring?: { every: string; price_cents?: number | null } | null;
@@ -132,7 +137,7 @@ function plausible(data: Record<string, unknown>): boolean {
     const value = data[name];
     return typeof value === "number" && Number.isInteger(value) && value < low;
   };
-  return !(below("deadline_days", 0) || below("explicit_max_cents", 1));
+  return !(below("deadline_days", 0) || below("return_days", 1) || below("explicit_max_cents", 1));
 }
 
 const show = repr;
@@ -177,7 +182,9 @@ function asLines(value: unknown, today?: string | null): Line[] {
     for (const k of ["brand", "model", "color", "size_label"]) line[k] = asStr(r[k], `lines.${k}`);
     line.quantity = asInt(r.quantity, "lines.quantity");
     // Only "yes": "no" on a line means "not asked for", not "no returns".
-    line.needs_refundable = truthy(r.needs_refundable) ? true : null;
+    // A number of days to return it in is a "yes" too.
+    line.return_days = asInt(r.return_days, "lines.return_days");
+    line.needs_refundable = truthy(r.needs_refundable) || line.return_days !== null ? true : null;
     // A line's deadline works like the shared one: code counts a named day, not the model.
     line.deadline_days = asInt(r.deadline_days, "lines.deadline_days");
     const counted = daysUntil(asStr(r.deadline_weekday, "lines.deadline_weekday"), today);
@@ -258,7 +265,8 @@ export function factsFromModel(data: Record<string, unknown>, request: string,
     price_preference: asStr(data.price_preference, "price_preference"),
     explicit_max_cents: asInt(data.explicit_max_cents, "explicit_max_cents"),
     quantity: asInt(data.quantity, "quantity"),
-    needs_refundable: truthy(data.needs_refundable ?? false),
+    needs_refundable: truthy(data.needs_refundable ?? false) || (data.return_days ?? null) !== null,
+    return_days: asInt(data.return_days, "return_days"),
     wants_recurring: truthy(data.wants_recurring ?? false),
     recurring_every: intervalName(asStr(data.recurring_every, "recurring_every")),
     max_every: intervalName(asStr(data.max_every, "max_every")),
@@ -290,8 +298,8 @@ export async function extractIntent(request: string, opts: ExtractOptions = {}):
     // Asked again, it answered null. One more try, then fail.
     data = await callModel(request, opts.provider, today);
     if (!plausible(data)) {
-      throw new ExtractionError("The model returned a negative deadline or a limit "
-        + `below one cent: ${show(data)}`);
+      throw new ExtractionError("The model returned a negative deadline, a return window "
+        + `below a day or a limit below one cent: ${show(data)}`);
     }
   }
   return factsFromModel(data, request, opts.deadlineDays ?? null, today);
@@ -370,7 +378,7 @@ export function lower(value: string | null | undefined): string | null {
 }
 
 const SHARED_LINE_FIELDS = ["brand", "model", "color", "size_label", "needs_refundable",
-  "deadline_days"] as const;
+  "return_days", "deadline_days"] as const;
 
 /** One form for one meaning, so that two models' answers can be compared:
  * whatever every line shares moves to the top, and a total quantity next to
@@ -398,7 +406,8 @@ export function canonical(facts: IntentFacts): IntentFacts {
 
 export const COMPARED_FIELDS = [
   "brand", "brand_not", "model", "color", "size_label", "level", "price_preference",
-  "explicit_max_cents", "quantity", "needs_refundable", "deadline_days", "wants_recurring",
+  "explicit_max_cents", "quantity", "needs_refundable", "return_days", "deadline_days",
+  "wants_recurring",
   "recurring_every", "max_every", "pay_with", "pay_network",
 ] as const;
 
@@ -433,6 +442,11 @@ export function mergeFacts(results: IntentFacts[], strict = false): IntentFacts 
     // A deadline and an amount limit: the strictest found, without a dispute.
     if (STRICTEST_WINS.has(name)) {
       values[name] = Math.min(...(found.filter((v) => v !== null) as number[]));
+      continue;
+    }
+    // The longest return window heard is the strictest.
+    if (name === "return_days") {
+      values[name] = Math.max(...(found.filter((v) => v !== null) as number[]));
       continue;
     }
     // A brand excluded by any model is excluded.
@@ -633,6 +647,26 @@ const money = (cents: number) => `$${fixed(cents / 100, 2)}`;
 // return it" the person asked for: sending it back gets them little back.
 export const RETURN_COST_SHARE = 0.5;
 
+const days = (n: number) => (n === 1 ? "1 day" : `${n} days`);
+
+/** The person named how many days they need to return it: does the shop take
+ * returns that long? Only a number the person said is compared. */
+function returnWindow(product: Product, facts: IntentFacts, sev: Sev, out: Finding[]): void {
+  const asked = facts.return_days ?? null;
+  const window = product.return_window_days;
+  if (asked === null || window === undefined) return;
+  if (window === null) {
+    out.push(finding("unchecked", WARN, `Asked to be able to return it within ${days(asked)}; `
+      + `the order doesn't say how long returns are taken: ${product.name}.`));
+  } else if (window < asked) {
+    // Relaxed or disputed in either half ("returnable", "30 days"): a note.
+    const severity = [sev("needs_refundable"), sev("return_days")].includes(WARN) ? WARN : BLOCK;
+    out.push(finding("return-window", severity,
+      `Asked to be able to return it within ${days(asked)}, the shop gives ${days(window)}: `
+      + `${product.name}.`));
+  }
+}
+
 /** The person asked to be able to return it and the item is returnable: what
  * would a return cost? Half the price or more is a mismatch as strict as final
  * sale; less but not zero is a note. A catalog without the attribute at all is
@@ -708,11 +742,13 @@ function itemFindings(product: Product, facts: IntentFacts, sev: Sev): Finding[]
       `Asked for ${facts.level} level, the item is ${product.level} level: ${name}.`));
   }
 
-  if (facts.needs_refundable && !unknown("refundable", "something returnable")
+  const wantsReturn = facts.needs_refundable || (facts.return_days ?? null) !== null;
+  if (wantsReturn && !unknown("refundable", "something returnable")
     && !truthy(product.refundable)) {
     out.push(finding("refund", sev("needs_refundable"),
       `Asked to be able to return it, the item is final sale: ${name}.`));
-  } else if (facts.needs_refundable && truthy(product.refundable)) {
+  } else if (wantsReturn && truthy(product.refundable)) {
+    returnWindow(product, facts, sev, out);
     returnCost(product, sev, out);
   }
 

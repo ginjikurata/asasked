@@ -117,7 +117,7 @@ COLORS = ["black", "white", "blue", "yellow", "silver", "red", "green", "grey", 
 WEEKDAYS = ["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
 SOFTENABLE_FIELDS = [
     "brand", "brand_not", "model", "color", "size_label", "level", "price_preference",
-    "explicit_max_cents", "quantity", "needs_refundable", "deadline_days",
+    "explicit_max_cents", "quantity", "needs_refundable", "return_days", "deadline_days",
     "pay_with", "pay_network",
 ]
 
@@ -186,6 +186,10 @@ keys (use null when the attribute is not stated):
 - "needs_refundable": true if the person wants to be able to return or
   exchange the item if it doesn't fit or work out ("devolver", "renvoyer",
   "返品", "退货"); otherwise false.
+- "return_days": how many days the person says they need to be able to return
+  it in, as a number ("a month to return it" = 30, "two weeks to try them, or
+  they go back" = 14); needs_refundable is then true. Otherwise null: "must be
+  returnable" names no number. When it should arrive is not this field.
 - "wants_recurring": true if the person asks for a subscription or a
   repeat order ("subscribe me", "every month", "a monthly delivery",
   "подписка", "каждый месяц", "cada mes", "毎月"), or agrees to one the agent
@@ -220,8 +224,9 @@ keys (use null when the attribute is not stated):
   "a HEAD racket and a can of Wilson balls", "headphones and a case for
   them"): one object per item with the
   fields that differ between them ("brand", "model", "color", "size_label",
-  "quantity", "needs_refundable", "deadline_days", "deadline_weekday"; null
-  where not stated, needs_refundable false unless asked for that item), and
+  "quantity", "needs_refundable", "return_days", "deadline_days",
+  "deadline_weekday"; null where not stated, needs_refundable false unless asked
+  for that item), and
   leave those fields null at the top level. A condition the person ties to
   one item ("the balls by Wednesday, the racket can take as long as it
   likes") goes in that item's line only. An item named with neither a brand
@@ -302,6 +307,7 @@ RESPONSE_SCHEMA = {
         "explicit_max_cents": {"type": ["integer", "null"]},
         "quantity": {"type": ["integer", "null"]},
         "needs_refundable": {"type": "boolean"},
+        "return_days": {"type": ["integer", "null"]},
         "wants_recurring": {"type": "boolean"},
         "recurring_every": {"type": ["string", "null"]},
         "max_every": {"type": ["string", "null"]},
@@ -318,12 +324,14 @@ RESPONSE_SCHEMA = {
                 "size_label": {"type": ["string", "null"]},
                 "quantity": {"type": ["integer", "null"]},
                 "needs_refundable": {"type": "boolean"},
+                "return_days": {"type": ["integer", "null"]},
                 "deadline_days": {"type": ["integer", "null"]},
                 "deadline_weekday": {"anyOf": [{"type": "string", "enum": WEEKDAYS},
                                                {"type": "null"}]},
             },
             "required": ["brand", "model", "color", "size_label", "quantity",
-                         "needs_refundable", "deadline_days", "deadline_weekday"],
+                         "needs_refundable", "return_days", "deadline_days",
+                         "deadline_weekday"],
             "additionalProperties": False,
         }},
         "soft_fields": {"type": "array", "items": {"type": "string", "enum": SOFTENABLE_FIELDS}},
@@ -337,7 +345,8 @@ RESPONSE_SCHEMA = {
     "required": [
         "brand", "brand_not", "model", "color", "size_label", "level", "price_preference",
         "explicit_max_cents",
-        "quantity", "needs_refundable", "wants_recurring", "recurring_every", "max_every",
+        "quantity", "needs_refundable", "return_days", "wants_recurring", "recurring_every",
+        "max_every",
         "deadline_days", "deadline_weekday", "pay_with", "pay_network", "lines",
         "soft_fields", "other_conditions",
     ],
