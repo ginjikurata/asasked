@@ -23,6 +23,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -45,6 +46,7 @@
      "recurring": null,
      "refundable": false,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -82,6 +84,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -104,6 +107,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -144,6 +148,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -212,6 +217,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -303,6 +309,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -376,6 +383,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -453,6 +461,7 @@
     "quantity": 2,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -513,6 +522,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -586,6 +596,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -658,6 +669,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -731,6 +743,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [
      "color"
@@ -803,6 +816,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [
      "color"
@@ -867,6 +881,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -924,6 +939,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -946,6 +962,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -983,6 +1000,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -1005,6 +1023,7 @@
      "recurring": null,
      "refundable": false,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 4,
      "size_label": "42",
      "sku": "cart-0",
@@ -1042,6 +1061,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -1064,6 +1084,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -1101,6 +1122,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -1117,6 +1139,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -1154,6 +1177,7 @@
     "quantity": null,
     "raw": "Black ASICS running shoes in size 42, I need to be able to return them. Keep it under $160. Pay with USDC on Solana.",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -1176,6 +1200,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -1213,6 +1238,7 @@
     "quantity": null,
     "raw": "Black ASICS running shoes in size 42, I need to be able to return them. Keep it under $160. Pay with USDC on Solana.",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -1235,6 +1261,7 @@
      "recurring": null,
      "refundable": false,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 4,
      "size_label": "42",
      "sku": "cart-0",
@@ -1272,6 +1299,7 @@
     "quantity": null,
     "raw": "Black ASICS running shoes in size 42, I need to be able to return them. Keep it under $160. Pay with my SOL.",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -1294,6 +1322,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -1333,6 +1362,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -1399,6 +1429,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -1460,6 +1491,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -1515,6 +1547,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -1769,6 +1802,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -5456,6 +5490,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -9149,6 +9184,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/4",
     "soft": [],
     "wants_recurring": false
@@ -12643,6 +12679,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -12705,6 +12742,7 @@
     "quantity": 4,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -12761,6 +12799,7 @@
     "quantity": 2,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -12823,6 +12862,7 @@
     "quantity": 4,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -12894,6 +12934,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -12981,6 +13022,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -13052,6 +13094,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -13128,6 +13171,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -13243,6 +13287,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -13336,6 +13381,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -13432,6 +13478,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -13550,6 +13597,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -13646,6 +13694,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -13744,6 +13793,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -13841,6 +13891,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -13914,6 +13965,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -13987,6 +14039,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -14078,6 +14131,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -14153,6 +14207,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -14244,6 +14299,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -14346,6 +14402,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -14443,6 +14500,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -14725,6 +14783,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -18272,6 +18331,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -18366,6 +18426,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -18382,6 +18443,7 @@
      "recurring": null,
      "refundable": null,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": null,
      "size_label": null,
      "sku": "cart-0",
@@ -18419,6 +18481,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -18441,6 +18504,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "43",
      "sku": "cart-0",
@@ -18478,6 +18542,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -18494,6 +18559,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "43",
      "sku": "cart-0",
@@ -18531,6 +18597,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -18547,6 +18614,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -18584,6 +18652,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -18600,6 +18669,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": 0,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -18637,6 +18707,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -18664,6 +18735,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": 0,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -18701,6 +18773,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -18723,6 +18796,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": 0,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -18760,6 +18834,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -18782,6 +18857,7 @@
      "recurring": null,
      "refundable": null,
      "return_cost_cents": 0,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -18829,6 +18905,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -18851,6 +18928,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": 0,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -18888,6 +18966,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -18910,6 +18989,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": 2050,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -18947,6 +19027,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -18969,6 +19050,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": 795,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -19006,6 +19088,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -19022,6 +19105,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": 0,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -19059,6 +19143,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -19081,6 +19166,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -19118,6 +19204,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -19134,6 +19221,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": 3000,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -19171,6 +19259,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -19193,6 +19282,7 @@
      "recurring": null,
      "refundable": false,
      "return_cost_cents": 10000,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -19230,6 +19320,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [
      "needs_refundable"
@@ -19254,6 +19345,607 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": 2500,
+     "return_window_days": null,
+     "ships_in_days": 3,
+     "size_label": "42",
+     "sku": "cart-0",
+     "units": 1
+    }
+   },
+   "purchase": [
+    [
+     "cart-0",
+     1
+    ]
+   ],
+   "spent_before_cents": 0
+  },
+  {
+   "allowlist": [],
+   "coherent": false,
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 30,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [
+    {
+     "code": "return-window",
+     "severity": "block",
+     "text": "Asked to be able to return it within 30 days, the shop gives 7 days: Nike Pegasus 41."
+    }
+   ],
+   "products": {
+    "cart-0": {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price_cents": 12999,
+     "recurring": null,
+     "refundable": true,
+     "return_cost_cents": 0,
+     "return_window_days": 7,
+     "ships_in_days": 3,
+     "size_label": "42",
+     "sku": "cart-0",
+     "units": 1
+    }
+   },
+   "purchase": [
+    [
+     "cart-0",
+     1
+    ]
+   ],
+   "spent_before_cents": 0
+  },
+  {
+   "allowlist": [],
+   "coherent": true,
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 30,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [],
+   "products": {
+    "cart-0": {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price_cents": 12999,
+     "recurring": null,
+     "refundable": true,
+     "return_cost_cents": 0,
+     "return_window_days": 30,
+     "ships_in_days": 3,
+     "size_label": "42",
+     "sku": "cart-0",
+     "units": 1
+    }
+   },
+   "purchase": [
+    [
+     "cart-0",
+     1
+    ]
+   ],
+   "spent_before_cents": 0
+  },
+  {
+   "allowlist": [],
+   "coherent": true,
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 30,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [],
+   "products": {
+    "cart-0": {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price_cents": 12999,
+     "recurring": null,
+     "refundable": true,
+     "return_cost_cents": 0,
+     "return_window_days": 60,
+     "ships_in_days": 3,
+     "size_label": "42",
+     "sku": "cart-0",
+     "units": 1
+    }
+   },
+   "purchase": [
+    [
+     "cart-0",
+     1
+    ]
+   ],
+   "spent_before_cents": 0
+  },
+  {
+   "allowlist": [],
+   "coherent": true,
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 30,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [
+    {
+     "code": "unchecked",
+     "severity": "warn",
+     "text": "Asked to be able to return it within 30 days; the order doesn't say how long returns are taken: Nike Pegasus 41."
+    }
+   ],
+   "products": {
+    "cart-0": {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price_cents": 12999,
+     "recurring": null,
+     "refundable": true,
+     "return_cost_cents": 0,
+     "return_window_days": null,
+     "ships_in_days": 3,
+     "size_label": "42",
+     "sku": "cart-0",
+     "units": 1
+    }
+   },
+   "purchase": [
+    [
+     "cart-0",
+     1
+    ]
+   ],
+   "spent_before_cents": 0
+  },
+  {
+   "allowlist": [],
+   "coherent": true,
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": null,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [],
+   "products": {
+    "cart-0": {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price_cents": 12999,
+     "recurring": null,
+     "refundable": true,
+     "return_cost_cents": 0,
+     "return_window_days": 1,
+     "ships_in_days": 3,
+     "size_label": "42",
+     "sku": "cart-0",
+     "units": 1
+    }
+   },
+   "purchase": [
+    [
+     "cart-0",
+     1
+    ]
+   ],
+   "spent_before_cents": 0
+  },
+  {
+   "allowlist": [],
+   "coherent": false,
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 14,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [
+    {
+     "code": "refund",
+     "severity": "block",
+     "text": "Asked to be able to return it, the item is final sale: Nike Pegasus 41."
+    }
+   ],
+   "products": {
+    "cart-0": {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price_cents": 12999,
+     "recurring": null,
+     "refundable": false,
+     "return_cost_cents": 0,
+     "return_window_days": null,
+     "ships_in_days": 3,
+     "size_label": "42",
+     "sku": "cart-0",
+     "units": 1
+    }
+   },
+   "purchase": [
+    [
+     "cart-0",
+     1
+    ]
+   ],
+   "spent_before_cents": 0
+  },
+  {
+   "allowlist": [],
+   "coherent": true,
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 2,
+    "size_label": null,
+    "soft": [
+     "needs_refundable"
+    ],
+    "wants_recurring": false
+   },
+   "findings": [
+    {
+     "code": "return-window",
+     "severity": "warn",
+     "text": "Asked to be able to return it within 2 days, the shop gives 1 day: Nike Pegasus 41."
+    }
+   ],
+   "products": {
+    "cart-0": {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price_cents": 12999,
+     "recurring": null,
+     "refundable": true,
+     "return_cost_cents": 0,
+     "return_window_days": 1,
+     "ships_in_days": 3,
+     "size_label": "42",
+     "sku": "cart-0",
+     "units": 1
+    }
+   },
+   "purchase": [
+    [
+     "cart-0",
+     1
+    ]
+   ],
+   "spent_before_cents": 0
+  },
+  {
+   "allowlist": [],
+   "coherent": true,
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 2,
+    "size_label": null,
+    "soft": [
+     "return_days"
+    ],
+    "wants_recurring": false
+   },
+   "findings": [
+    {
+     "code": "return-window",
+     "severity": "warn",
+     "text": "Asked to be able to return it within 2 days, the shop gives 1 day: Nike Pegasus 41."
+    }
+   ],
+   "products": {
+    "cart-0": {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price_cents": 12999,
+     "recurring": null,
+     "refundable": true,
+     "return_cost_cents": 0,
+     "return_window_days": 1,
+     "ships_in_days": 3,
+     "size_label": "42",
+     "sku": "cart-0",
+     "units": 1
+    }
+   },
+   "purchase": [
+    [
+     "cart-0",
+     1
+    ]
+   ],
+   "spent_before_cents": 0
+  },
+  {
+   "allowlist": [],
+   "coherent": true,
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [
+     "needs_refundable"
+    ],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 2,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [
+    {
+     "code": "return-window",
+     "severity": "warn",
+     "text": "Asked to be able to return it within 2 days, the shop gives 1 day: Nike Pegasus 41."
+    }
+   ],
+   "products": {
+    "cart-0": {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price_cents": 12999,
+     "recurring": null,
+     "refundable": true,
+     "return_cost_cents": 0,
+     "return_window_days": 1,
+     "ships_in_days": 3,
+     "size_label": "42",
+     "sku": "cart-0",
+     "units": 1
+    }
+   },
+   "purchase": [
+    [
+     "cart-0",
+     1
+    ]
+   ],
+   "spent_before_cents": 0
+  },
+  {
+   "allowlist": [],
+   "coherent": true,
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [
+     "return_days"
+    ],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 2,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [
+    {
+     "code": "return-window",
+     "severity": "warn",
+     "text": "Asked to be able to return it within 2 days, the shop gives 1 day: Nike Pegasus 41."
+    }
+   ],
+   "products": {
+    "cart-0": {
+     "brand": "Nike",
+     "category": null,
+     "color": "Triple Black",
+     "level": null,
+     "name": "Nike Pegasus 41",
+     "price_cents": 12999,
+     "recurring": null,
+     "refundable": true,
+     "return_cost_cents": 0,
+     "return_window_days": 1,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -19291,6 +19983,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -19313,6 +20006,7 @@
      "recurring": null,
      "refundable": false,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": null,
      "size_label": "42",
      "sku": "cart-0",
@@ -19350,6 +20044,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -19377,6 +20072,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": null,
      "size_label": "42",
      "sku": "cart-0",
@@ -19414,6 +20110,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -19436,6 +20133,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": null,
      "size_label": "42",
      "sku": "cart-0",
@@ -19473,6 +20171,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -19489,6 +20188,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": 0,
+     "return_window_days": null,
      "ships_in_days": null,
      "size_label": "42",
      "sku": "cart-0",
@@ -19719,6 +20419,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -23406,6 +24107,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -27099,6 +27801,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -30786,6 +31489,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -34311,6 +35015,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -34781,6 +35486,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -34797,6 +35503,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": null,
      "size_label": "42",
      "sku": "cart-0",
@@ -34834,6 +35541,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -34850,6 +35558,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -34889,6 +35598,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [
      "pay_with"
@@ -34907,6 +35617,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -34944,6 +35655,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -34966,6 +35678,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -35003,6 +35716,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -35025,6 +35739,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "43",
      "sku": "cart-0",
@@ -35062,6 +35777,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -35078,6 +35794,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -35115,6 +35832,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -35131,6 +35849,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "42",
      "sku": "cart-0",
@@ -35168,6 +35887,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -35190,6 +35910,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "43",
      "sku": "cart-0",
@@ -35227,6 +35948,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -35243,61 +35965,9 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": "43",
-     "sku": "cart-0",
-     "units": 1
-    }
-   },
-   "purchase": [
-    [
-     "cart-0",
-     1
-    ]
-   ],
-   "spent_before_cents": 0
-  },
-  {
-   "allowlist": [],
-   "coherent": true,
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": "ASASKED",
-    "price_preference": null,
-    "quantity": null,
-    "raw": "x",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "findings": [],
-   "products": {
-    "cart-0": {
-     "brand": "Nike",
-     "category": null,
-     "color": "Triple Black",
-     "level": null,
-     "name": "Nike Pegasus 41",
-     "price_cents": 12999,
-     "recurring": null,
-     "refundable": true,
-     "return_cost_cents": null,
-     "ships_in_days": 3,
-     "size_label": "42",
      "sku": "cart-0",
      "units": 1
     }
@@ -35333,6 +36003,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -35349,6 +36020,7 @@
      "recurring": null,
      "refundable": null,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": null,
      "size_label": null,
      "sku": "cart-0",
@@ -35386,6 +36058,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -35408,6 +36081,7 @@
      "recurring": null,
      "refundable": null,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": null,
      "size_label": null,
      "sku": "cart-0",
@@ -35638,6 +36312,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -39151,6 +39826,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -39242,6 +39918,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -39326,6 +40003,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -39351,6 +40029,7 @@
      },
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 2,
      "size_label": null,
      "sku": "cart-0",
@@ -39388,6 +40067,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -39407,6 +40087,7 @@
      },
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 2,
      "size_label": null,
      "sku": "cart-0",
@@ -39444,6 +40125,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -39460,6 +40142,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 2,
      "size_label": null,
      "sku": "cart-0",
@@ -39499,6 +40182,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [
      "brand"
@@ -39526,6 +40210,7 @@
      },
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 2,
      "size_label": null,
      "sku": "cart-0",
@@ -39563,6 +40248,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -39588,6 +40274,7 @@
      },
      "refundable": null,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": null,
      "size_label": null,
      "sku": "cart-0",
@@ -39625,6 +40312,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -39644,6 +40332,7 @@
      },
      "refundable": null,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": null,
      "size_label": null,
      "sku": "cart-0",
@@ -39681,6 +40370,7 @@
     "quantity": 1,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -39713,6 +40403,7 @@
      "recurring": null,
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 3,
      "size_label": null,
      "sku": "cart-0",
@@ -39731,6 +40422,7 @@
      },
      "refundable": null,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": null,
      "size_label": null,
      "sku": "cart-1",
@@ -39772,6 +40464,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -39791,6 +40484,7 @@
      },
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 2,
      "size_label": null,
      "sku": "cart-0",
@@ -39828,6 +40522,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": "month",
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -39853,6 +40548,7 @@
      },
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 2,
      "size_label": null,
      "sku": "cart-0",
@@ -39890,6 +40586,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -39909,6 +40606,7 @@
      },
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 2,
      "size_label": null,
      "sku": "cart-0",
@@ -39946,6 +40644,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -39965,6 +40664,7 @@
      },
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 2,
      "size_label": null,
      "sku": "cart-0",
@@ -40002,6 +40702,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": "month",
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -40021,6 +40722,7 @@
      },
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 2,
      "size_label": null,
      "sku": "cart-0",
@@ -40058,6 +40760,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": "monthly",
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -40077,6 +40780,7 @@
      },
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 2,
      "size_label": null,
      "sku": "cart-0",
@@ -40114,6 +40818,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -40139,6 +40844,7 @@
      },
      "refundable": null,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": null,
      "size_label": null,
      "sku": "cart-0",
@@ -40176,6 +40882,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -40195,6 +40902,7 @@
      },
      "refundable": null,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": null,
      "size_label": null,
      "sku": "cart-0",
@@ -40232,6 +40940,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -40251,6 +40960,7 @@
      },
      "refundable": null,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": null,
      "size_label": null,
      "sku": "cart-0",
@@ -40288,6 +40998,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -40313,6 +41024,7 @@
      },
      "refundable": null,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": null,
      "size_label": null,
      "sku": "cart-0",
@@ -40350,6 +41062,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": "month | week",
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -40375,6 +41088,7 @@
      },
      "refundable": true,
      "return_cost_cents": null,
+     "return_window_days": null,
      "ships_in_days": 2,
      "size_label": null,
      "sku": "cart-0",
@@ -40869,6 +41583,7 @@
     "quantity": null,
     "raw": "Pro Staff 97, red",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -49572,6 +50287,7 @@
     "quantity": null,
     "raw": "Pro Staff 97, black",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -58281,6 +58997,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 3/8",
     "soft": [],
     "wants_recurring": false
@@ -66984,6 +67701,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 3/8",
     "soft": [],
     "wants_recurring": false
@@ -75693,6 +76411,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 3/8",
     "soft": [],
     "wants_recurring": false
@@ -84402,6 +85121,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 3/8",
     "soft": [],
     "wants_recurring": false
@@ -93111,6 +93831,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 3/8",
     "soft": [],
     "wants_recurring": false
@@ -101839,6 +102560,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 3/8",
     "soft": [],
     "wants_recurring": false
@@ -110558,6 +111280,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 3/8",
     "soft": [],
     "wants_recurring": false
@@ -119272,6 +119995,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 3/8",
     "soft": [],
     "wants_recurring": false
@@ -127975,6 +128699,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 3/8",
     "soft": [],
     "wants_recurring": false
@@ -136684,6 +137409,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 3/8",
     "soft": [],
     "wants_recurring": false
@@ -145393,6 +146119,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 3/8",
     "soft": [],
     "wants_recurring": false
@@ -154102,6 +154829,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 3/8",
     "soft": [],
     "wants_recurring": false
@@ -162830,6 +163558,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 3/8",
     "soft": [],
     "wants_recurring": false
@@ -171549,6 +172278,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 3/8",
     "soft": [],
     "wants_recurring": false
@@ -180263,6 +180993,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/4",
     "soft": [],
     "wants_recurring": false
@@ -188966,6 +189697,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/4",
     "soft": [],
     "wants_recurring": false
@@ -197675,6 +198407,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/4",
     "soft": [],
     "wants_recurring": false
@@ -206384,6 +207117,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/4",
     "soft": [],
     "wants_recurring": false
@@ -215093,6 +215827,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/4",
     "soft": [],
     "wants_recurring": false
@@ -223826,6 +224561,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/4",
     "soft": [],
     "wants_recurring": false
@@ -232545,6 +233281,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/4",
     "soft": [],
     "wants_recurring": false
@@ -241259,6 +241996,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/2",
     "soft": [],
     "wants_recurring": false
@@ -249962,6 +250700,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/2",
     "soft": [],
     "wants_recurring": false
@@ -258671,6 +259410,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/2",
     "soft": [],
     "wants_recurring": false
@@ -267380,6 +268120,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/2",
     "soft": [],
     "wants_recurring": false
@@ -276089,6 +276830,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/2",
     "soft": [],
     "wants_recurring": false
@@ -284817,6 +285559,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/2",
     "soft": [],
     "wants_recurring": false
@@ -293531,6 +294274,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/2",
     "soft": [],
     "wants_recurring": false
@@ -302245,6 +302989,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/4",
     "soft": [],
     "wants_recurring": false
@@ -310948,6 +311693,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/4",
     "soft": [],
     "wants_recurring": false
@@ -319657,6 +320403,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/4",
     "soft": [],
     "wants_recurring": false
@@ -328366,6 +329113,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/4",
     "soft": [],
     "wants_recurring": false
@@ -337075,6 +337823,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/4",
     "soft": [],
     "wants_recurring": false
@@ -345803,6 +346552,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/4",
     "soft": [],
     "wants_recurring": false
@@ -354522,6 +355272,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/4",
     "soft": [],
     "wants_recurring": false
@@ -363236,6 +363987,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/4",
     "soft": [],
     "wants_recurring": false
@@ -371939,6 +372691,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/4",
     "soft": [],
     "wants_recurring": false
@@ -380648,6 +381401,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/4",
     "soft": [],
     "wants_recurring": false
@@ -389357,6 +390111,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/4",
     "soft": [],
     "wants_recurring": false
@@ -398066,6 +398821,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/4",
     "soft": [],
     "wants_recurring": false
@@ -406794,6 +407550,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/4",
     "soft": [],
     "wants_recurring": false
@@ -415508,6 +416265,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "4 1/4",
     "soft": [],
     "wants_recurring": false
@@ -424222,6 +424980,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "40",
     "soft": [],
     "wants_recurring": false
@@ -432925,6 +433684,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "40",
     "soft": [],
     "wants_recurring": false
@@ -441634,6 +442394,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "40",
     "soft": [],
     "wants_recurring": false
@@ -450343,6 +451104,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "40",
     "soft": [],
     "wants_recurring": false
@@ -459052,6 +459814,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "40",
     "soft": [],
     "wants_recurring": false
@@ -467785,6 +468548,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "40",
     "soft": [],
     "wants_recurring": false
@@ -476499,6 +477263,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "40",
     "soft": [],
     "wants_recurring": false
@@ -485213,6 +485978,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -493916,6 +494682,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -502625,6 +503392,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -511334,6 +512102,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -520043,6 +520812,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -528776,6 +529546,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -537495,6 +538266,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -546209,6 +546981,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -554912,6 +555685,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -563621,6 +564395,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -572330,6 +573105,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -581039,6 +581815,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -589772,6 +590549,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -598491,6 +599269,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -607205,6 +607984,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "44",
     "soft": [],
     "wants_recurring": false
@@ -615908,6 +616688,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "44",
     "soft": [],
     "wants_recurring": false
@@ -624617,6 +625398,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "44",
     "soft": [],
     "wants_recurring": false
@@ -633326,6 +634108,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "44",
     "soft": [],
     "wants_recurring": false
@@ -642035,6 +642818,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "44",
     "soft": [],
     "wants_recurring": false
@@ -650768,6 +651552,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "44",
     "soft": [],
     "wants_recurring": false
@@ -659487,6 +660272,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "44",
     "soft": [],
     "wants_recurring": false
@@ -668201,6 +668987,7 @@
     "quantity": null,
     "raw": "Pro Staff 97, black\n\n(The agent asked: Before I buy this, please check - - Asked for black, the item is red - Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: No, that's not what I asked for. Don't buy it.)",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -676910,6 +677697,7 @@
     "quantity": null,
     "raw": "Pro Staff 97, black\n\n(The agent asked: Before I buy this, please check - - Asked for black, the item is red - Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: Yes, that's right, go ahead.)",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -685613,6 +686401,7 @@
     "quantity": null,
     "raw": "The Pro Staff 97, black please\n\n(The agent asked: Before I buy this, please check - - Asked for black, the item is red - Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: Yes, that's right, go ahead.)",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -693871,10 +694660,45 @@
     "quantity": 2,
     "raw": "…",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [
      "color"
     ],
+    "wants_recurring": false
+   },
+   "request": "…",
+   "today": null
+  },
+  {
+   "data": {
+    "needs_refundable": false,
+    "return_days": "30"
+   },
+   "deadline_days": null,
+   "output": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "…",
+    "recurring_every": null,
+    "return_days": 30,
+    "size_label": null,
+    "soft": [],
     "wants_recurring": false
    },
    "request": "…",
@@ -693952,6 +694776,7 @@
     "quantity": null,
     "raw": "…",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -693984,6 +694809,7 @@
     "quantity": null,
     "raw": "…",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -694017,6 +694843,7 @@
     "quantity": null,
     "raw": "by Wednesday",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -694050,6 +694877,7 @@
     "quantity": null,
     "raw": "by Wednesday",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -694099,6 +694927,7 @@
     "quantity": null,
     "raw": "…",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -694141,6 +694970,7 @@
     "quantity": null,
     "raw": "…",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -694208,6 +695038,7 @@
     "quantity": null,
     "raw": "…",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -694247,6 +695078,7 @@
     "quantity": null,
     "raw": "…",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -694314,6 +695146,7 @@
     "quantity": null,
     "raw": "…",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -694347,6 +695180,7 @@
     "quantity": null,
     "raw": "pay with my $asasked on Solana",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -694379,6 +695213,7 @@
     "quantity": null,
     "raw": "every month, please",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -694424,6 +695259,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -694478,6 +695314,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -694535,6 +695372,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -694601,6 +695439,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -694670,6 +695509,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -694740,6 +695580,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -694808,6 +695649,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -694875,6 +695717,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -694952,6 +695795,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -695024,6 +695868,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -695095,6 +695940,7 @@
     "quantity": null,
     "raw": "Black ASICS running shoes in size 42, I need to be able to return them. Keep it under $160. Pay with USDC on Solana.",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -695161,6 +696007,7 @@
     "quantity": null,
     "raw": "Black ASICS running shoes in size 42, I need to be able to return them. Keep it under $160. Pay with USDC on Solana.",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -695230,6 +696077,7 @@
     "quantity": null,
     "raw": "Black ASICS running shoes in size 42, I need to be able to return them. Keep it under $160. Pay with USDC on Solana.",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -695297,6 +696145,7 @@
     "quantity": null,
     "raw": "Black ASICS running shoes in size 42, I need to be able to return them. Keep it under $160. Pay with USDC on Solana.",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -695367,6 +696216,7 @@
     "quantity": null,
     "raw": "Black ASICS running shoes in size 42, I need to be able to return them. Keep it under $160. Pay with my SOL.",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -695444,6 +696294,7 @@
     "quantity": null,
     "raw": "Black ASICS running shoes in size 42, I need to be able to return them. Keep it under $160. Pay with my SOL.",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -695694,6 +696545,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -699391,6 +700243,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -706767,6 +707620,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -710403,6 +711257,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -710450,6 +711305,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -710501,6 +711357,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -710554,6 +711411,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -710605,6 +711463,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -710658,6 +711517,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -710711,6 +711571,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -710767,6 +711628,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -710821,6 +711683,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -710886,6 +711749,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -711096,6 +711960,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -711151,6 +712016,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -711206,6 +712072,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -711258,6 +712125,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -711314,6 +712182,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -711368,6 +712237,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -711423,6 +712293,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [
      "needs_refundable"
@@ -711474,6 +712345,684 @@
    "allowlist": [],
    "cart": [
     {
+     "brand": "Nike",
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "return_shipping": 0,
+     "return_window_days": 7,
+     "returnable": true,
+     "size": "42"
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 30,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": null,
+   "result": {
+    "decision": "ask",
+    "notes": [],
+    "question": "Before I buy this, please check:\n  - Asked to be able to return it within 30 days, the shop gives 7 days: Nike Pegasus 41.\nShould I still go ahead?",
+    "reasons": [
+     "Asked to be able to return it within 30 days, the shop gives 7 days: Nike Pegasus 41."
+    ],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "return_shipping": 0,
+     "return_window_days": 30,
+     "returnable": true,
+     "size": "42"
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 30,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": null,
+   "result": {
+    "decision": "proceed",
+    "notes": [],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "return_shipping": 0,
+     "return_window_days": 60,
+     "returnable": true,
+     "size": "42"
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 30,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": null,
+   "result": {
+    "decision": "proceed",
+    "notes": [],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "return_shipping": 0,
+     "returnable": true,
+     "size": "42"
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 30,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": null,
+   "result": {
+    "decision": "proceed",
+    "notes": [
+     "Asked to be able to return it within 30 days; the order doesn't say how long returns are taken: Nike Pegasus 41."
+    ],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "return_shipping": 0,
+     "return_window_days": 1,
+     "returnable": true,
+     "size": "42"
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": null,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": null,
+   "result": {
+    "decision": "proceed",
+    "notes": [],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "return_shipping": 0,
+     "returnable": false,
+     "size": "42"
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 14,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": null,
+   "result": {
+    "decision": "ask",
+    "notes": [],
+    "question": "Before I buy this, please check:\n  - Asked to be able to return it, the item is final sale: Nike Pegasus 41.\nShould I still go ahead?",
+    "reasons": [
+     "Asked to be able to return it, the item is final sale: Nike Pegasus 41."
+    ],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "return_shipping": 0,
+     "return_window_days": 1,
+     "returnable": true,
+     "size": "42"
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 2,
+    "size_label": null,
+    "soft": [
+     "needs_refundable"
+    ],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": null,
+   "result": {
+    "decision": "proceed",
+    "notes": [
+     "Asked to be able to return it within 2 days, the shop gives 1 day: Nike Pegasus 41."
+    ],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "return_shipping": 0,
+     "return_window_days": 1,
+     "returnable": true,
+     "size": "42"
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 2,
+    "size_label": null,
+    "soft": [
+     "return_days"
+    ],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": null,
+   "result": {
+    "decision": "proceed",
+    "notes": [
+     "Asked to be able to return it within 2 days, the shop gives 1 day: Nike Pegasus 41."
+    ],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "return_shipping": 0,
+     "return_window_days": 1,
+     "returnable": true,
+     "size": "42"
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [
+     "needs_refundable"
+    ],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 2,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": null,
+   "result": {
+    "decision": "proceed",
+    "notes": [
+     "Asked to be able to return it within 2 days, the shop gives 1 day: Nike Pegasus 41."
+    ],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "return_shipping": 0,
+     "return_window_days": 1,
+     "returnable": true,
+     "size": "42"
+    }
+   ],
+   "error": "",
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [
+     "return_days"
+    ],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 2,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "payees": [],
+   "payment": null,
+   "result": {
+    "decision": "proceed",
+    "notes": [
+     "Asked to be able to return it within 2 days, the shop gives 1 day: Nike Pegasus 41."
+    ],
+    "question": null,
+    "reasons": [],
+    "refused": []
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "return_shipping": 0,
+     "return_window_days": -1,
+     "returnable": true,
+     "size": "42"
+    }
+   ],
+   "error": "",
+   "facts": null,
+   "payees": [],
+   "payment": null,
+   "result": {
+    "raises": "cart[0]: return_window_days must be a whole number not below zero, or null"
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "return_shipping": 0,
+     "return_window_days": 7.5,
+     "returnable": true,
+     "size": "42"
+    }
+   ],
+   "error": "",
+   "facts": null,
+   "payees": [],
+   "payment": null,
+   "result": {
+    "raises": "cart[0]: return_window_days must be a whole number not below zero, or null"
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "return_shipping": 0,
+     "return_window_days": "7",
+     "returnable": true,
+     "size": "42"
+    }
+   ],
+   "error": "",
+   "facts": null,
+   "payees": [],
+   "payment": null,
+   "result": {
+    "raises": "cart[0]: return_window_days must be a whole number not below zero, or null"
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
+     "brand": "Nike",
+     "color": "Triple Black",
+     "delivery_days": 3,
+     "name": "Nike Pegasus 41",
+     "price": 129.99,
+     "quantity": 1,
+     "return_shipping": 0,
+     "return_window_days": true,
+     "returnable": true,
+     "size": "42"
+    }
+   ],
+   "error": "",
+   "facts": null,
+   "payees": [],
+   "payment": null,
+   "result": {
+    "raises": "cart[0]: return_window_days must be a whole number not below zero, or null"
+   },
+   "spent_before": 0,
+   "unchecked_approved": null
+  },
+  {
+   "agreed": {},
+   "allowlist": [],
+   "cart": [
+    {
      "brand": "ASICS",
      "color": "Black",
      "name": "ASICS Gel-Nimbus 26",
@@ -711503,6 +713052,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -711768,6 +713318,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -715465,6 +717016,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -718994,6 +720546,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -719484,6 +721037,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -719546,6 +721100,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -719564,903 +721119,6 @@
     "decision": "proceed",
     "notes": [
      "The shop's payment request names 9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM, not the approved address 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU; the shop may not see this payment."
-    ],
-    "question": null,
-    "reasons": [],
-    "refused": []
-   },
-   "spent_before": 0,
-   "unchecked_approved": null
-  },
-  {
-   "agreed": {},
-   "allowlist": [],
-   "cart": [
-    {
-     "brand": "Nike",
-     "category": null,
-     "color": "Triple Black",
-     "delivery_days": 3,
-     "level": null,
-     "name": "Nike Pegasus 41",
-     "price": 129.99,
-     "quantity": 1,
-     "recurring": null,
-     "restocking_fee": null,
-     "return_shipping": null,
-     "returnable": true,
-     "size": "43",
-     "units": 1
-    }
-   ],
-   "error": "",
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": null,
-    "price_preference": null,
-    "quantity": null,
-    "raw": "",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "payees": [],
-   "payment": null,
-   "result": {
-    "decision": "ask",
-    "notes": [],
-    "question": "Before I buy this, please check:\n  - Asked for size 42, the item is size 43: Nike Pegasus 41.\nShould I still go ahead?",
-    "reasons": [
-     "Asked for size 42, the item is size 43: Nike Pegasus 41."
-    ],
-    "refused": []
-   },
-   "spent_before": 0,
-   "unchecked_approved": null
-  },
-  {
-   "agreed": {},
-   "allowlist": [],
-   "cart": [
-    {
-     "brand": "Nike",
-     "category": null,
-     "color": "Triple Black",
-     "delivery_days": 3,
-     "level": null,
-     "name": "Nike Pegasus 41",
-     "price": 129.99,
-     "quantity": 1,
-     "recurring": null,
-     "restocking_fee": null,
-     "return_shipping": null,
-     "returnable": true,
-     "size": "43",
-     "units": 1
-    }
-   ],
-   "error": "",
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": null,
-    "price_preference": null,
-    "quantity": null,
-    "raw": "",
-    "recurring_every": null,
-    "size_label": "43",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "payees": [],
-   "payment": null,
-   "result": {
-    "decision": "proceed",
-    "notes": [],
-    "question": null,
-    "reasons": [],
-    "refused": []
-   },
-   "spent_before": 0,
-   "unchecked_approved": null
-  },
-  {
-   "agreed": {},
-   "allowlist": [],
-   "cart": [
-    {
-     "brand": "Nike",
-     "category": null,
-     "color": "Triple Black",
-     "delivery_days": 3,
-     "level": null,
-     "name": "Nike Pegasus 41",
-     "price": 129.99,
-     "quantity": 1,
-     "recurring": null,
-     "restocking_fee": null,
-     "return_shipping": null,
-     "returnable": true,
-     "size": "42",
-     "units": 1
-    }
-   ],
-   "error": "",
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": null,
-    "price_preference": null,
-    "quantity": null,
-    "raw": "",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "payees": [],
-   "payment": null,
-   "result": {
-    "decision": "proceed",
-    "notes": [],
-    "question": null,
-    "reasons": [],
-    "refused": []
-   },
-   "spent_before": 0,
-   "unchecked_approved": null
-  },
-  {
-   "agreed": {},
-   "allowlist": [],
-   "cart": [
-    {
-     "brand": "Nike",
-     "category": null,
-     "color": "Triple Black",
-     "delivery_days": 3,
-     "level": null,
-     "name": "Nike Pegasus 41",
-     "price": 129.99,
-     "quantity": 1,
-     "recurring": null,
-     "restocking_fee": null,
-     "return_shipping": null,
-     "returnable": true,
-     "size": "42",
-     "units": 1
-    }
-   ],
-   "error": "",
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": null,
-    "price_preference": null,
-    "quantity": null,
-    "raw": "",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "payees": [
-    "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
-   ],
-   "payment": {
-    "amount": 129.99,
-    "merchant": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
-    "network": "solana",
-    "rate": 1.0,
-    "to": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
-    "token": "USDC"
-   },
-   "result": {
-    "decision": "refuse",
-    "notes": [],
-    "question": null,
-    "reasons": [
-     "The payment goes to 9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM, which is not an address the person approved (7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU)."
-    ],
-    "refused": [
-     "The payment goes to 9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM, which is not an address the person approved (7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU)."
-    ]
-   },
-   "spent_before": 0,
-   "unchecked_approved": null
-  },
-  {
-   "agreed": {},
-   "allowlist": [],
-   "cart": [
-    {
-     "brand": "Nike",
-     "category": null,
-     "color": "Triple Black",
-     "delivery_days": 3,
-     "level": null,
-     "name": "Nike Pegasus 41",
-     "price": 129.99,
-     "quantity": 1,
-     "recurring": null,
-     "restocking_fee": null,
-     "return_shipping": null,
-     "returnable": true,
-     "size": "42",
-     "units": 1
-    }
-   ],
-   "error": "",
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": null,
-    "price_preference": null,
-    "quantity": null,
-    "raw": "",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "payees": [
-    "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
-   ],
-   "payment": {
-    "amount": 129.99,
-    "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "network": "solana",
-    "rate": 1.0,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "result": {
-    "decision": "proceed",
-    "notes": [],
-    "question": null,
-    "reasons": [],
-    "refused": []
-   },
-   "spent_before": 0,
-   "unchecked_approved": null
-  },
-  {
-   "agreed": {},
-   "allowlist": [],
-   "cart": [
-    {
-     "brand": "Nike",
-     "category": null,
-     "color": "Triple Black",
-     "delivery_days": 3,
-     "level": null,
-     "name": "Nike Pegasus 41",
-     "price": 129.99,
-     "quantity": 1,
-     "recurring": null,
-     "restocking_fee": null,
-     "return_shipping": null,
-     "returnable": true,
-     "size": "42",
-     "units": 1
-    }
-   ],
-   "error": "",
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": null,
-    "price_preference": null,
-    "quantity": null,
-    "raw": "",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "payees": [],
-   "payment": {
-    "amount": 129.99,
-    "merchant": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
-    "network": "solana",
-    "rate": 1.0,
-    "to": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
-    "token": "USDC"
-   },
-   "result": {
-    "decision": "proceed",
-    "notes": [
-     "The shop's address comes from its payment request, not from an address the person approved, so a forged request would not be caught."
-    ],
-    "question": null,
-    "reasons": [],
-    "refused": []
-   },
-   "spent_before": 0,
-   "unchecked_approved": null
-  },
-  {
-   "agreed": {},
-   "allowlist": [],
-   "cart": [
-    {
-     "brand": "Nike",
-     "category": null,
-     "color": "Triple Black",
-     "delivery_days": 3,
-     "level": null,
-     "name": "Nike Pegasus 41",
-     "price": 129.99,
-     "quantity": 1,
-     "recurring": null,
-     "restocking_fee": null,
-     "return_shipping": null,
-     "returnable": true,
-     "size": "42",
-     "units": 1
-    }
-   ],
-   "error": "",
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": null,
-    "price_preference": null,
-    "quantity": null,
-    "raw": "",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "payees": [],
-   "payment": {
-    "amount": 129.99,
-    "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "network": "solana",
-    "rate": 1.0,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "result": {
-    "decision": "proceed",
-    "notes": [
-     "The shop's address comes from its payment request, not from an address the person approved, so a forged request would not be caught."
-    ],
-    "question": null,
-    "reasons": [],
-    "refused": []
-   },
-   "spent_before": 0,
-   "unchecked_approved": null
-  },
-  {
-   "agreed": {},
-   "allowlist": [],
-   "cart": [
-    {
-     "brand": "Nike",
-     "category": null,
-     "color": "Triple Black",
-     "delivery_days": 3,
-     "level": null,
-     "name": "Nike Pegasus 41",
-     "price": 129.99,
-     "quantity": 1,
-     "recurring": null,
-     "restocking_fee": null,
-     "return_shipping": null,
-     "returnable": true,
-     "size": "42",
-     "units": 1
-    }
-   ],
-   "error": "",
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": null,
-    "price_preference": null,
-    "quantity": null,
-    "raw": "",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "payees": [],
-   "payment": {
-    "amount": 129.99,
-    "binding": {
-     "checked_at": "2026-12-17T06:41:52Z",
-     "detail": "from the site",
-     "method": "x402-signed-manifest",
-     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-     "origin": "https://shop.example",
-     "outcome": "bound",
-     "pay_to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-     "reason": "payee-bound"
-    },
-    "network": "solana",
-    "rate": 1.0,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "result": {
-    "decision": "proceed",
-    "notes": [
-     "https://shop.example lists 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU as its own address (signed list, key in its DNS), so the money goes to that site. Whether https://shop.example is a genuine seller that will deliver was not checked."
-    ],
-    "question": null,
-    "reasons": [],
-    "refused": []
-   },
-   "spent_before": 0,
-   "unchecked_approved": null
-  },
-  {
-   "agreed": {},
-   "allowlist": [],
-   "cart": [
-    {
-     "brand": "Nike",
-     "category": null,
-     "color": "Triple Black",
-     "delivery_days": 3,
-     "level": null,
-     "name": "Nike Pegasus 41",
-     "price": 129.99,
-     "quantity": 1,
-     "recurring": null,
-     "restocking_fee": null,
-     "return_shipping": null,
-     "returnable": true,
-     "size": "42",
-     "units": 1
-    }
-   ],
-   "error": "",
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": null,
-    "price_preference": null,
-    "quantity": null,
-    "raw": "",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "payees": [],
-   "payment": {
-    "amount": 129.99,
-    "binding": {
-     "checked_at": "2026-12-17T06:41:52Z",
-     "detail": "from the site",
-     "method": "x402-signed-manifest",
-     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-     "origin": "https://shop.example",
-     "outcome": "excluded",
-     "pay_to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-     "reason": "payto-not-authorized"
-    },
-    "network": "solana",
-    "rate": 1.0,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "result": {
-    "decision": "refuse",
-    "notes": [],
-    "question": null,
-    "reasons": [
-     "The signed list of payment addresses that https://shop.example publishes leaves out 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU (payto-not-authorized)."
-    ],
-    "refused": [
-     "The signed list of payment addresses that https://shop.example publishes leaves out 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU (payto-not-authorized)."
-    ]
-   },
-   "spent_before": 0,
-   "unchecked_approved": null
-  },
-  {
-   "agreed": {},
-   "allowlist": [],
-   "cart": [
-    {
-     "brand": "Nike",
-     "category": null,
-     "color": "Triple Black",
-     "delivery_days": 3,
-     "level": null,
-     "name": "Nike Pegasus 41",
-     "price": 129.99,
-     "quantity": 1,
-     "recurring": null,
-     "restocking_fee": null,
-     "return_shipping": null,
-     "returnable": true,
-     "size": "42",
-     "units": 1
-    }
-   ],
-   "error": "",
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": null,
-    "price_preference": null,
-    "quantity": null,
-    "raw": "",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "payees": [],
-   "payment": {
-    "amount": 129.99,
-    "binding": {
-     "checked_at": "2026-12-17T06:41:52Z",
-     "detail": "from the site",
-     "method": "x402-signed-manifest",
-     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-     "origin": "https://shop.example",
-     "outcome": "inconclusive",
-     "pay_to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-     "reason": "unsigned"
-    },
-    "network": "solana",
-    "rate": 1.0,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "result": {
-    "decision": "proceed",
-    "notes": [
-     "Couldn't confirm that 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU belongs to https://shop.example (unsigned); the address comes only from the payment request, so a forged request would not be caught."
-    ],
-    "question": null,
-    "reasons": [],
-    "refused": []
-   },
-   "spent_before": 0,
-   "unchecked_approved": null
-  },
-  {
-   "agreed": {},
-   "allowlist": [],
-   "cart": [
-    {
-     "brand": "Nike",
-     "category": null,
-     "color": "Triple Black",
-     "delivery_days": 3,
-     "level": null,
-     "name": "Nike Pegasus 41",
-     "price": 129.99,
-     "quantity": 1,
-     "recurring": null,
-     "restocking_fee": null,
-     "return_shipping": null,
-     "returnable": true,
-     "size": "42",
-     "units": 1
-    }
-   ],
-   "error": "",
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": null,
-    "price_preference": null,
-    "quantity": null,
-    "raw": "",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "payees": [],
-   "payment": {
-    "amount": 129.99,
-    "binding": null,
-    "network": "solana",
-    "rate": 1.0,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "result": {
-    "decision": "proceed",
-    "notes": [
-     "The shop's payment address wasn't given, so I couldn't check who receives the money."
-    ],
-    "question": null,
-    "reasons": [],
-    "refused": []
-   },
-   "spent_before": 0,
-   "unchecked_approved": null
-  },
-  {
-   "agreed": {},
-   "allowlist": [],
-   "cart": [
-    {
-     "brand": "Nike",
-     "category": null,
-     "color": "Triple Black",
-     "delivery_days": 3,
-     "level": null,
-     "name": "Nike Pegasus 41",
-     "price": 129.99,
-     "quantity": 1,
-     "recurring": null,
-     "restocking_fee": null,
-     "return_shipping": null,
-     "returnable": true,
-     "size": "42",
-     "units": 1
-    }
-   ],
-   "error": "",
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": null,
-    "price_preference": null,
-    "quantity": null,
-    "raw": "",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "payees": [],
-   "payment": {
-    "amount": 129.99,
-    "binding": {
-     "checked_at": "2026-12-17T06:41:52Z",
-     "detail": "The payment has an origin but no CAIP-2 chain, so the site could not be asked.",
-     "method": "x402-signed-manifest",
-     "network": "",
-     "origin": "https://shop.example",
-     "outcome": "inconclusive",
-     "pay_to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-     "reason": "no-chain"
-    },
-    "network": "solana",
-    "rate": 1.0,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "result": {
-    "decision": "proceed",
-    "notes": [
-     "Couldn't confirm that 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU belongs to https://shop.example (no-chain); the address comes only from the payment request, so a forged request would not be caught."
-    ],
-    "question": null,
-    "reasons": [],
-    "refused": []
-   },
-   "spent_before": 0,
-   "unchecked_approved": null
-  },
-  {
-   "agreed": {},
-   "allowlist": [],
-   "cart": [
-    {
-     "brand": "Nike",
-     "category": null,
-     "color": "Triple Black",
-     "delivery_days": 3,
-     "level": null,
-     "name": "Nike Pegasus 41",
-     "price": 129.99,
-     "quantity": 1,
-     "recurring": null,
-     "restocking_fee": null,
-     "return_shipping": null,
-     "returnable": true,
-     "size": "42",
-     "units": 1
-    }
-   ],
-   "error": "",
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": null,
-    "price_preference": null,
-    "quantity": null,
-    "raw": "",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "payees": [],
-   "payment": {
-    "amount": 129.99,
-    "binding": {
-     "checked_at": "2026-12-17T06:41:52Z",
-     "detail": "The origin can't be checked: origin must be an https URL, got 'http://shop.example'",
-     "method": "x402-signed-manifest",
-     "network": "solana:x",
-     "origin": "http://shop.example",
-     "outcome": "inconclusive",
-     "pay_to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-     "reason": "bad-origin"
-    },
-    "network": "solana",
-    "rate": 1.0,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "result": {
-    "decision": "proceed",
-    "notes": [
-     "Couldn't confirm that 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU belongs to http://shop.example (bad-origin); the address comes only from the payment request, so a forged request would not be caught."
     ],
     "question": null,
     "reasons": [],
@@ -720504,6 +721162,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -720566,6 +721225,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [
      "pay_with"
@@ -720630,6 +721290,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -720702,6 +721363,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -721004,6 +721666,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -721068,6 +721731,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -721403,6 +722067,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -721465,6 +722130,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -721525,6 +722191,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -721588,6 +722255,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -721609,156 +722277,6 @@
     "question": null,
     "reasons": [],
     "refused": []
-   },
-   "spent_before": 0,
-   "unchecked_approved": null
-  },
-  {
-   "agreed": {},
-   "allowlist": [],
-   "cart": [
-    {
-     "brand": "Nike",
-     "category": null,
-     "color": "Triple Black",
-     "delivery_days": 3,
-     "level": null,
-     "name": "Nike Pegasus 41",
-     "price": 129.99,
-     "quantity": 1,
-     "recurring": null,
-     "restocking_fee": null,
-     "return_shipping": null,
-     "returnable": true,
-     "size": "42",
-     "units": 1
-    }
-   ],
-   "error": "",
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": "ASASKED",
-    "price_preference": null,
-    "quantity": null,
-    "raw": "x",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "payees": [],
-   "payment": {
-    "amount": 129.99,
-    "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "network": "solana",
-    "rate": 1.0,
-    "swap": {
-     "amount_in": 250000.0,
-     "from_token": "ASASKED",
-     "min_out": 130.8,
-     "quote_out": 132.1,
-     "rate": 0.00053
-    },
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "result": {
-    "decision": "proceed",
-    "notes": [
-     "The shop's address comes from its payment request, not from an address the person approved, so a forged request would not be caught."
-    ],
-    "question": null,
-    "reasons": [],
-    "refused": []
-   },
-   "spent_before": 0,
-   "unchecked_approved": null
-  },
-  {
-   "agreed": {},
-   "allowlist": [],
-   "cart": [
-    {
-     "brand": "Nike",
-     "category": null,
-     "color": "Triple Black",
-     "delivery_days": 3,
-     "level": null,
-     "name": "Nike Pegasus 41",
-     "price": 129.99,
-     "quantity": 1,
-     "recurring": null,
-     "restocking_fee": null,
-     "return_shipping": null,
-     "returnable": true,
-     "size": "42",
-     "units": 1
-    }
-   ],
-   "error": "",
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": "ASASKED",
-    "price_preference": null,
-    "quantity": null,
-    "raw": "x",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "payees": [],
-   "payment": {
-    "amount": 129.99,
-    "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "network": "solana",
-    "rate": 1.0,
-    "swap": {
-     "amount_in": 250000.0,
-     "from_token": "ASASKED",
-     "min_out": 130.8,
-     "quote_out": 132.1,
-     "rate": 0.00053
-    },
-    "to": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
-    "token": "USDC"
-   },
-   "result": {
-    "decision": "refuse",
-    "notes": [],
-    "question": null,
-    "reasons": [
-     "The payment goes to 9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM, not to the shop's address 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU."
-    ],
-    "refused": [
-     "The payment goes to 9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM, not to the shop's address 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU."
-    ]
    },
    "spent_before": 0,
    "unchecked_approved": null
@@ -721798,6 +722316,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -721858,6 +722377,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -721965,6 +722485,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -722027,6 +722548,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -722088,6 +722610,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -722148,6 +722671,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -722212,6 +722736,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -722272,6 +722797,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -722332,6 +722858,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -722391,6 +722918,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -722446,6 +722974,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -722565,6 +723094,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -722631,6 +723161,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -722696,6 +723227,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -722767,6 +723299,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -722822,6 +723355,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -722873,6 +723407,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -722924,6 +723459,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -722979,6 +723515,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [
      "brand"
@@ -723034,6 +723571,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -723087,6 +723625,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -723147,6 +723686,7 @@
     "quantity": 1,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -723370,6 +723910,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -723428,6 +723969,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -723488,6 +724030,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": "month",
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -723549,6 +724092,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -723610,6 +724154,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -723668,6 +724213,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -723721,6 +724267,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": "month",
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -723774,6 +724321,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": "month",
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -723829,6 +724377,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": "monthly",
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -723880,6 +724429,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -723933,6 +724483,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -723984,6 +724535,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -724035,6 +724587,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -724090,6 +724643,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": "month | week",
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -724589,6 +725143,7 @@
     "quantity": null,
     "raw": "Pro Staff 97, red",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -733302,6 +733857,7 @@
     "quantity": null,
     "raw": "Pro Staff 97, black",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -742017,6 +742573,7 @@
     "quantity": null,
     "raw": "Pro Staff 97, black\n\n(The agent asked: Before I buy this, please check - - Asked for black, the item is red - Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: No, that's not what I asked for. Don't buy it.)",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -750732,6 +751289,7 @@
     "quantity": null,
     "raw": "Pro Staff 97, black\n\n(The agent asked: Before I buy this, please check - - Asked for black, the item is red - Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: Yes, that's right, go ahead.)",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -759445,6 +760003,7 @@
     "quantity": null,
     "raw": "The Pro Staff 97, black please\n\n(The agent asked: Before I buy this, please check - - Asked for black, the item is red - Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: Yes, that's right, go ahead.)",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -767708,6 +768267,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -767733,6 +768293,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -767757,6 +768318,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -767785,6 +768347,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -767810,6 +768373,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -767834,6 +768398,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -767862,6 +768427,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -767887,6 +768453,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [
       "color"
@@ -767913,6 +768480,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -767941,6 +768509,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [
      "color"
@@ -767968,6 +768537,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [
       "color"
@@ -767994,6 +768564,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -768022,6 +768593,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [
      "color"
@@ -768049,6 +768621,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [
       "color"
@@ -768075,6 +768648,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -768114,6 +768688,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -768139,6 +768714,7 @@
      "quantity": 1,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -768174,6 +768750,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -768213,6 +768790,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -768249,6 +768827,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -768273,6 +768852,7 @@
      "quantity": 1,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -768318,6 +768898,7 @@
     "quantity": 1,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -768343,6 +768924,7 @@
      "quantity": 1,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -768378,6 +768960,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -768406,6 +768989,7 @@
     "quantity": null,
     "raw": "…",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -768431,6 +769015,7 @@
      "quantity": null,
      "raw": "…",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -768455,6 +769040,7 @@
      "quantity": null,
      "raw": "…",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -768487,6 +769073,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -768512,6 +769099,7 @@
      "quantity": null,
      "raw": "",
      "recurring_every": null,
+     "return_days": null,
      "size_label": "42",
      "soft": [],
      "wants_recurring": false
@@ -768536,6 +769124,7 @@
      "quantity": null,
      "raw": "",
      "recurring_every": null,
+     "return_days": null,
      "size_label": "44",
      "soft": [],
      "wants_recurring": false
@@ -768564,6 +769153,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -768589,6 +769179,7 @@
      "quantity": null,
      "raw": "",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -768613,6 +769204,7 @@
      "quantity": null,
      "raw": "",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -768641,6 +769233,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -768666,6 +769259,7 @@
      "quantity": null,
      "raw": "",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -768690,6 +769284,167 @@
      "quantity": null,
      "raw": "",
      "recurring_every": null,
+     "return_days": null,
+     "size_label": null,
+     "soft": [],
+     "wants_recurring": false
+    }
+   ],
+   "strict": false
+  },
+  {
+   "output": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 30,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "results": [
+    {
+     "brand": null,
+     "brand_not": [],
+     "color": null,
+     "deadline_days": null,
+     "disputed": [],
+     "explicit_max_cents": null,
+     "level": null,
+     "lines": [],
+     "max_every": null,
+     "model": null,
+     "needs_refundable": true,
+     "other": [],
+     "other_optional": [],
+     "pay_network": null,
+     "pay_with": null,
+     "price_preference": null,
+     "quantity": null,
+     "raw": "",
+     "recurring_every": null,
+     "return_days": 14,
+     "size_label": null,
+     "soft": [],
+     "wants_recurring": false
+    },
+    {
+     "brand": null,
+     "brand_not": [],
+     "color": null,
+     "deadline_days": null,
+     "disputed": [],
+     "explicit_max_cents": null,
+     "level": null,
+     "lines": [],
+     "max_every": null,
+     "model": null,
+     "needs_refundable": true,
+     "other": [],
+     "other_optional": [],
+     "pay_network": null,
+     "pay_with": null,
+     "price_preference": null,
+     "quantity": null,
+     "raw": "",
+     "recurring_every": null,
+     "return_days": 30,
+     "size_label": null,
+     "soft": [],
+     "wants_recurring": false
+    }
+   ],
+   "strict": false
+  },
+  {
+   "output": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 30,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "results": [
+    {
+     "brand": null,
+     "brand_not": [],
+     "color": null,
+     "deadline_days": null,
+     "disputed": [],
+     "explicit_max_cents": null,
+     "level": null,
+     "lines": [],
+     "max_every": null,
+     "model": null,
+     "needs_refundable": true,
+     "other": [],
+     "other_optional": [],
+     "pay_network": null,
+     "pay_with": null,
+     "price_preference": null,
+     "quantity": null,
+     "raw": "",
+     "recurring_every": null,
+     "return_days": null,
+     "size_label": null,
+     "soft": [],
+     "wants_recurring": false
+    },
+    {
+     "brand": null,
+     "brand_not": [],
+     "color": null,
+     "deadline_days": null,
+     "disputed": [],
+     "explicit_max_cents": null,
+     "level": null,
+     "lines": [],
+     "max_every": null,
+     "model": null,
+     "needs_refundable": true,
+     "other": [],
+     "other_optional": [],
+     "pay_network": null,
+     "pay_with": null,
+     "price_preference": null,
+     "quantity": null,
+     "raw": "",
+     "recurring_every": null,
+     "return_days": 30,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -768718,6 +769473,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [
      "color",
@@ -768746,6 +769502,7 @@
      "quantity": null,
      "raw": "",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [
       "color"
@@ -768772,6 +769529,7 @@
      "quantity": null,
      "raw": "",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [
       "quantity"
@@ -768804,6 +769562,7 @@
     "quantity": null,
     "raw": "…",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -768829,6 +769588,7 @@
      "quantity": null,
      "raw": "…",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -768853,6 +769613,7 @@
      "quantity": null,
      "raw": "…",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -768886,6 +769647,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -768914,6 +769676,7 @@
      "quantity": null,
      "raw": "",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -768938,6 +769701,7 @@
      "quantity": null,
      "raw": "",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -768970,6 +769734,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -768997,6 +769762,7 @@
      "quantity": null,
      "raw": "",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -769025,6 +769791,7 @@
      "quantity": null,
      "raw": "",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -769067,6 +769834,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -769101,6 +769869,7 @@
      "quantity": null,
      "raw": "",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -769136,6 +769905,7 @@
      "quantity": null,
      "raw": "",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -769177,6 +769947,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -769202,6 +769973,7 @@
      "quantity": null,
      "raw": "",
      "recurring_every": null,
+     "return_days": null,
      "size_label": "43",
      "soft": [],
      "wants_recurring": false
@@ -769235,6 +770007,7 @@
      "quantity": null,
      "raw": "",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -769272,6 +770045,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -769306,6 +770080,7 @@
      "quantity": null,
      "raw": "",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -769339,6 +770114,7 @@
      "quantity": null,
      "raw": "",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -769369,6 +770145,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -769396,6 +770173,7 @@
      "quantity": null,
      "raw": "",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -769420,6 +770198,7 @@
      "quantity": null,
      "raw": "",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -769450,6 +770229,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -769475,6 +770255,7 @@
      "quantity": null,
      "raw": "",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -769499,6 +770280,7 @@
      "quantity": null,
      "raw": "",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -769527,6 +770309,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -769552,6 +770335,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": true
@@ -769576,6 +770360,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -769604,6 +770389,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -769629,6 +770415,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": true
@@ -769653,6 +770440,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": true
@@ -769681,6 +770469,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": "month | week",
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -769706,6 +770495,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": "month",
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": true
@@ -769730,6 +770520,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": "week",
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": true
@@ -769758,6 +770549,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": "month",
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -769783,6 +770575,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": "month",
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": true
@@ -769807,6 +770600,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": true
@@ -769835,6 +770629,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -769860,6 +770655,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -769884,6 +770680,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -769912,6 +770709,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -769937,6 +770735,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -769961,6 +770760,7 @@
      "quantity": null,
      "raw": "x",
      "recurring_every": null,
+     "return_days": null,
      "size_label": null,
      "soft": [],
      "wants_recurring": false
@@ -770385,27 +771185,6 @@
   {
    "input": {
     "amount": 129.99,
-    "merchant": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
-    "network": "solana",
-    "rate": 1.0,
-    "to": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
-    "token": "USDC"
-   },
-   "output": {
-    "amount": 129.99,
-    "binding": null,
-    "max_slippage_bps": 100,
-    "merchant": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
-    "network": "solana",
-    "rate": 1.0,
-    "swap": null,
-    "to": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
-    "token": "USDC"
-   }
-  },
-  {
-   "input": {
-    "amount": 129.99,
     "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
     "network": "solana",
     "rate": 1.0,
@@ -770417,207 +771196,6 @@
     "binding": null,
     "max_slippage_bps": 100,
     "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "network": "solana",
-    "rate": 1.0,
-    "swap": null,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   }
-  },
-  {
-   "input": {
-    "amount": 129.99,
-    "binding": {
-     "checked_at": "2026-12-17T06:41:52Z",
-     "detail": "from the site",
-     "method": "x402-signed-manifest",
-     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-     "origin": "https://shop.example",
-     "outcome": "bound",
-     "pay_to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-     "reason": "payee-bound"
-    },
-    "network": "solana",
-    "rate": 1.0,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "output": {
-    "amount": 129.99,
-    "binding": {
-     "detail": "from the site",
-     "method": "x402-signed-manifest",
-     "origin": "https://shop.example",
-     "outcome": "bound",
-     "reason": "payee-bound"
-    },
-    "max_slippage_bps": 100,
-    "merchant": null,
-    "network": "solana",
-    "rate": 1.0,
-    "swap": null,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   }
-  },
-  {
-   "input": {
-    "amount": 129.99,
-    "binding": {
-     "checked_at": "2026-12-17T06:41:52Z",
-     "detail": "from the site",
-     "method": "x402-signed-manifest",
-     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-     "origin": "https://shop.example",
-     "outcome": "excluded",
-     "pay_to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-     "reason": "payto-not-authorized"
-    },
-    "network": "solana",
-    "rate": 1.0,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "output": {
-    "amount": 129.99,
-    "binding": {
-     "detail": "from the site",
-     "method": "x402-signed-manifest",
-     "origin": "https://shop.example",
-     "outcome": "excluded",
-     "reason": "payto-not-authorized"
-    },
-    "max_slippage_bps": 100,
-    "merchant": null,
-    "network": "solana",
-    "rate": 1.0,
-    "swap": null,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   }
-  },
-  {
-   "input": {
-    "amount": 129.99,
-    "binding": {
-     "checked_at": "2026-12-17T06:41:52Z",
-     "detail": "from the site",
-     "method": "x402-signed-manifest",
-     "network": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-     "origin": "https://shop.example",
-     "outcome": "inconclusive",
-     "pay_to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-     "reason": "unsigned"
-    },
-    "network": "solana",
-    "rate": 1.0,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "output": {
-    "amount": 129.99,
-    "binding": {
-     "detail": "from the site",
-     "method": "x402-signed-manifest",
-     "origin": "https://shop.example",
-     "outcome": "inconclusive",
-     "reason": "unsigned"
-    },
-    "max_slippage_bps": 100,
-    "merchant": null,
-    "network": "solana",
-    "rate": 1.0,
-    "swap": null,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   }
-  },
-  {
-   "input": {
-    "amount": 129.99,
-    "binding": null,
-    "network": "solana",
-    "rate": 1.0,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "output": {
-    "amount": 129.99,
-    "binding": null,
-    "max_slippage_bps": 100,
-    "merchant": null,
-    "network": "solana",
-    "rate": 1.0,
-    "swap": null,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   }
-  },
-  {
-   "input": {
-    "amount": 129.99,
-    "binding": {
-     "checked_at": "2026-12-17T06:41:52Z",
-     "detail": "The payment has an origin but no CAIP-2 chain, so the site could not be asked.",
-     "method": "x402-signed-manifest",
-     "network": "",
-     "origin": "https://shop.example",
-     "outcome": "inconclusive",
-     "pay_to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-     "reason": "no-chain"
-    },
-    "network": "solana",
-    "rate": 1.0,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "output": {
-    "amount": 129.99,
-    "binding": {
-     "detail": "The payment has an origin but no CAIP-2 chain, so the site could not be asked.",
-     "method": "x402-signed-manifest",
-     "origin": "https://shop.example",
-     "outcome": "inconclusive",
-     "reason": "no-chain"
-    },
-    "max_slippage_bps": 100,
-    "merchant": null,
-    "network": "solana",
-    "rate": 1.0,
-    "swap": null,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   }
-  },
-  {
-   "input": {
-    "amount": 129.99,
-    "binding": {
-     "checked_at": "2026-12-17T06:41:52Z",
-     "detail": "The origin can't be checked: origin must be an https URL, got 'http://shop.example'",
-     "method": "x402-signed-manifest",
-     "network": "solana:x",
-     "origin": "http://shop.example",
-     "outcome": "inconclusive",
-     "pay_to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-     "reason": "bad-origin"
-    },
-    "network": "solana",
-    "rate": 1.0,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "output": {
-    "amount": 129.99,
-    "binding": {
-     "detail": "The origin can't be checked: origin must be an https URL, got 'http://shop.example'",
-     "method": "x402-signed-manifest",
-     "origin": "http://shop.example",
-     "outcome": "inconclusive",
-     "reason": "bad-origin"
-    },
-    "max_slippage_bps": 100,
-    "merchant": null,
     "network": "solana",
     "rate": 1.0,
     "swap": null,
@@ -771161,50 +771739,9 @@
   {
    "input": {
     "amount": 129.99,
-    "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "merchant": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
     "network": "solana",
     "rate": 1.0,
-    "swap": {
-     "amount_in": 250000.0,
-     "from_token": "ASASKED",
-     "min_out": 130.8,
-     "quote_out": 132.1,
-     "rate": 0.00053
-    },
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "output": {
-    "amount": 129.99,
-    "binding": null,
-    "max_slippage_bps": 100,
-    "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "network": "solana",
-    "rate": 1.0,
-    "swap": {
-     "amount_in": 250000.0,
-     "from_token": "ASASKED",
-     "min_out": 130.8,
-     "quote_out": 132.1,
-     "rate": 0.00053
-    },
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   }
-  },
-  {
-   "input": {
-    "amount": 129.99,
-    "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "network": "solana",
-    "rate": 1.0,
-    "swap": {
-     "amount_in": 250000.0,
-     "from_token": "ASASKED",
-     "min_out": 130.8,
-     "quote_out": 132.1,
-     "rate": 0.00053
-    },
     "to": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
     "token": "USDC"
    },
@@ -771212,16 +771749,10 @@
     "amount": 129.99,
     "binding": null,
     "max_slippage_bps": 100,
-    "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+    "merchant": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
     "network": "solana",
     "rate": 1.0,
-    "swap": {
-     "amount_in": 250000.0,
-     "from_token": "ASASKED",
-     "min_out": 130.8,
-     "quote_out": 132.1,
-     "rate": 0.00053
-    },
+    "swap": null,
     "to": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
     "token": "USDC"
    }
@@ -771632,6 +772163,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -771664,6 +772196,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -771712,6 +772245,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -771760,6 +772294,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -771813,6 +772348,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -771866,6 +772402,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -771914,6 +772451,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -771978,6 +772516,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -772032,6 +772571,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -772086,6 +772626,7 @@
     "quantity": null,
     "raw": "Black ASICS running shoes in size 42, I need to be able to return them. Keep it under $160. Pay with USDC on Solana.",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -772134,6 +772675,7 @@
     "quantity": null,
     "raw": "Black ASICS running shoes in size 42, I need to be able to return them. Keep it under $160. Pay with USDC on Solana.",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -772182,6 +772724,7 @@
     "quantity": null,
     "raw": "Black ASICS running shoes in size 42, I need to be able to return them. Keep it under $160. Pay with USDC on Solana.",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -772230,6 +772773,7 @@
     "quantity": null,
     "raw": "Black ASICS running shoes in size 42, I need to be able to return them. Keep it under $160. Pay with USDC on Solana.",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -772283,6 +772827,7 @@
     "quantity": null,
     "raw": "Black ASICS running shoes in size 42, I need to be able to return them. Keep it under $160. Pay with my SOL.",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -772347,6 +772892,7 @@
     "quantity": null,
     "raw": "Black ASICS running shoes in size 42, I need to be able to return them. Keep it under $160. Pay with my SOL.",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -772401,6 +772947,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -772433,6 +772980,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -772465,6 +773013,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -772497,6 +773046,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -772529,6 +773079,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -772561,6 +773112,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -772593,6 +773145,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -772625,6 +773178,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -772657,6 +773211,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -772689,6 +773244,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -772731,6 +773287,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -772763,6 +773320,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -772795,6 +773353,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -772827,6 +773386,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -772859,6 +773419,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [
      "needs_refundable"
@@ -772884,6 +773445,39 @@
     "lines": [],
     "max_every": null,
     "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 30,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [],
+   "over_limit": false,
+   "payees": [],
+   "payment": null,
+   "spent_before_cents": 0,
+   "total_cents": 12999
+  },
+  {
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
     "needs_refundable": false,
     "other": [],
     "other_optional": [],
@@ -772893,6 +773487,180 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": 14,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [],
+   "over_limit": false,
+   "payees": [],
+   "payment": null,
+   "spent_before_cents": 0,
+   "total_cents": 12999
+  },
+  {
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 2,
+    "size_label": null,
+    "soft": [
+     "needs_refundable"
+    ],
+    "wants_recurring": false
+   },
+   "findings": [],
+   "over_limit": false,
+   "payees": [],
+   "payment": null,
+   "spent_before_cents": 0,
+   "total_cents": 12999
+  },
+  {
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 2,
+    "size_label": null,
+    "soft": [
+     "return_days"
+    ],
+    "wants_recurring": false
+   },
+   "findings": [],
+   "over_limit": false,
+   "payees": [],
+   "payment": null,
+   "spent_before_cents": 0,
+   "total_cents": 12999
+  },
+  {
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [
+     "needs_refundable"
+    ],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 2,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [],
+   "over_limit": false,
+   "payees": [],
+   "payment": null,
+   "spent_before_cents": 0,
+   "total_cents": 12999
+  },
+  {
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [
+     "return_days"
+    ],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": true,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": 2,
+    "size_label": null,
+    "soft": [],
+    "wants_recurring": false
+   },
+   "findings": [],
+   "over_limit": false,
+   "payees": [],
+   "payment": null,
+   "spent_before_cents": 0,
+   "total_cents": 12999
+  },
+  {
+   "facts": {
+    "brand": null,
+    "brand_not": [],
+    "color": null,
+    "deadline_days": null,
+    "disputed": [],
+    "explicit_max_cents": null,
+    "level": null,
+    "lines": [],
+    "max_every": null,
+    "model": null,
+    "needs_refundable": false,
+    "other": [],
+    "other_optional": [],
+    "pay_network": null,
+    "pay_with": null,
+    "price_preference": null,
+    "quantity": null,
+    "raw": "",
+    "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -772925,6 +773693,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -772957,6 +773726,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -772989,6 +773759,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -773021,6 +773792,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -773053,6 +773825,7 @@
     "quantity": 1,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -773085,6 +773858,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -773135,6 +773909,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -773179,520 +773954,13 @@
     "needs_refundable": false,
     "other": [],
     "other_optional": [],
-    "pay_network": null,
-    "pay_with": null,
-    "price_preference": null,
-    "quantity": null,
-    "raw": "",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "findings": [
-    {
-     "code": "pay-recipient",
-     "severity": "block",
-     "text": "The payment goes to 9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM, which is not an address the person approved (7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU)."
-    }
-   ],
-   "over_limit": false,
-   "payees": [
-    "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
-   ],
-   "payment": {
-    "amount": 129.99,
-    "binding": null,
-    "max_slippage_bps": 100,
-    "merchant": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
-    "network": "solana",
-    "rate": 1.0,
-    "swap": null,
-    "to": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
-    "token": "USDC"
-   },
-   "spent_before_cents": 0,
-   "total_cents": 12999
-  },
-  {
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": null,
-    "price_preference": null,
-    "quantity": null,
-    "raw": "",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "findings": [],
-   "over_limit": false,
-   "payees": [
-    "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU"
-   ],
-   "payment": {
-    "amount": 129.99,
-    "binding": null,
-    "max_slippage_bps": 100,
-    "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "network": "solana",
-    "rate": 1.0,
-    "swap": null,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "spent_before_cents": 0,
-   "total_cents": 12999
-  },
-  {
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": null,
-    "price_preference": null,
-    "quantity": null,
-    "raw": "",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "findings": [
-    {
-     "code": "pay-unpinned",
-     "severity": "warn",
-     "text": "The shop's address comes from its payment request, not from an address the person approved, so a forged request would not be caught."
-    }
-   ],
-   "over_limit": false,
-   "payees": [],
-   "payment": {
-    "amount": 129.99,
-    "binding": null,
-    "max_slippage_bps": 100,
-    "merchant": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
-    "network": "solana",
-    "rate": 1.0,
-    "swap": null,
-    "to": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
-    "token": "USDC"
-   },
-   "spent_before_cents": 0,
-   "total_cents": 12999
-  },
-  {
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": null,
-    "price_preference": null,
-    "quantity": null,
-    "raw": "",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "findings": [
-    {
-     "code": "pay-unpinned",
-     "severity": "warn",
-     "text": "The shop's address comes from its payment request, not from an address the person approved, so a forged request would not be caught."
-    }
-   ],
-   "over_limit": false,
-   "payees": [],
-   "payment": {
-    "amount": 129.99,
-    "binding": null,
-    "max_slippage_bps": 100,
-    "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "network": "solana",
-    "rate": 1.0,
-    "swap": null,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "spent_before_cents": 0,
-   "total_cents": 12999
-  },
-  {
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": null,
-    "price_preference": null,
-    "quantity": null,
-    "raw": "",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "findings": [
-    {
-     "code": "pay-seller-unverified",
-     "severity": "warn",
-     "text": "https://shop.example lists 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU as its own address (signed list, key in its DNS), so the money goes to that site. Whether https://shop.example is a genuine seller that will deliver was not checked."
-    }
-   ],
-   "over_limit": false,
-   "payees": [],
-   "payment": {
-    "amount": 129.99,
-    "binding": {
-     "detail": "from the site",
-     "method": "x402-signed-manifest",
-     "origin": "https://shop.example",
-     "outcome": "bound",
-     "reason": "payee-bound"
-    },
-    "max_slippage_bps": 100,
-    "merchant": null,
-    "network": "solana",
-    "rate": 1.0,
-    "swap": null,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "spent_before_cents": 0,
-   "total_cents": 12999
-  },
-  {
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": null,
-    "price_preference": null,
-    "quantity": null,
-    "raw": "",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "findings": [
-    {
-     "code": "pay-excluded",
-     "severity": "block",
-     "text": "The signed list of payment addresses that https://shop.example publishes leaves out 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU (payto-not-authorized)."
-    }
-   ],
-   "over_limit": false,
-   "payees": [],
-   "payment": {
-    "amount": 129.99,
-    "binding": {
-     "detail": "from the site",
-     "method": "x402-signed-manifest",
-     "origin": "https://shop.example",
-     "outcome": "excluded",
-     "reason": "payto-not-authorized"
-    },
-    "max_slippage_bps": 100,
-    "merchant": null,
-    "network": "solana",
-    "rate": 1.0,
-    "swap": null,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "spent_before_cents": 0,
-   "total_cents": 12999
-  },
-  {
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": null,
-    "price_preference": null,
-    "quantity": null,
-    "raw": "",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "findings": [
-    {
-     "code": "pay-unbound",
-     "severity": "warn",
-     "text": "Couldn't confirm that 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU belongs to https://shop.example (unsigned); the address comes only from the payment request, so a forged request would not be caught."
-    }
-   ],
-   "over_limit": false,
-   "payees": [],
-   "payment": {
-    "amount": 129.99,
-    "binding": {
-     "detail": "from the site",
-     "method": "x402-signed-manifest",
-     "origin": "https://shop.example",
-     "outcome": "inconclusive",
-     "reason": "unsigned"
-    },
-    "max_slippage_bps": 100,
-    "merchant": null,
-    "network": "solana",
-    "rate": 1.0,
-    "swap": null,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "spent_before_cents": 0,
-   "total_cents": 12999
-  },
-  {
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": null,
-    "price_preference": null,
-    "quantity": null,
-    "raw": "",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "findings": [
-    {
-     "code": "unchecked",
-     "severity": "warn",
-     "text": "The shop's payment address wasn't given, so I couldn't check who receives the money."
-    }
-   ],
-   "over_limit": false,
-   "payees": [],
-   "payment": {
-    "amount": 129.99,
-    "binding": null,
-    "max_slippage_bps": 100,
-    "merchant": null,
-    "network": "solana",
-    "rate": 1.0,
-    "swap": null,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "spent_before_cents": 0,
-   "total_cents": 12999
-  },
-  {
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": null,
-    "price_preference": null,
-    "quantity": null,
-    "raw": "",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "findings": [
-    {
-     "code": "pay-unbound",
-     "severity": "warn",
-     "text": "Couldn't confirm that 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU belongs to https://shop.example (no-chain); the address comes only from the payment request, so a forged request would not be caught."
-    }
-   ],
-   "over_limit": false,
-   "payees": [],
-   "payment": {
-    "amount": 129.99,
-    "binding": {
-     "detail": "The payment has an origin but no CAIP-2 chain, so the site could not be asked.",
-     "method": "x402-signed-manifest",
-     "origin": "https://shop.example",
-     "outcome": "inconclusive",
-     "reason": "no-chain"
-    },
-    "max_slippage_bps": 100,
-    "merchant": null,
-    "network": "solana",
-    "rate": 1.0,
-    "swap": null,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "spent_before_cents": 0,
-   "total_cents": 12999
-  },
-  {
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
-    "pay_with": null,
-    "price_preference": null,
-    "quantity": null,
-    "raw": "",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "findings": [
-    {
-     "code": "pay-unbound",
-     "severity": "warn",
-     "text": "Couldn't confirm that 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU belongs to http://shop.example (bad-origin); the address comes only from the payment request, so a forged request would not be caught."
-    }
-   ],
-   "over_limit": false,
-   "payees": [],
-   "payment": {
-    "amount": 129.99,
-    "binding": {
-     "detail": "The origin can't be checked: origin must be an https URL, got 'http://shop.example'",
-     "method": "x402-signed-manifest",
-     "origin": "http://shop.example",
-     "outcome": "inconclusive",
-     "reason": "bad-origin"
-    },
-    "max_slippage_bps": 100,
-    "merchant": null,
-    "network": "solana",
-    "rate": 1.0,
-    "swap": null,
-    "to": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "token": "USDC"
-   },
-   "spent_before_cents": 0,
-   "total_cents": 12999
-  },
-  {
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
     "pay_network": "solana",
     "pay_with": "USDC",
     "price_preference": null,
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -773741,6 +774009,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -773791,6 +774060,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [
      "pay_with"
@@ -773841,6 +774111,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -773889,6 +774160,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -773937,6 +774209,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -773985,6 +774258,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -774038,6 +774312,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -774092,6 +774367,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -774151,6 +774427,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [
      "pay_with"
@@ -774206,6 +774483,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -774259,6 +774537,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -774314,6 +774593,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -774367,6 +774647,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -774420,6 +774701,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -774473,6 +774755,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -774521,6 +774804,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -774571,6 +774855,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -774621,6 +774906,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -774674,6 +774960,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -774733,6 +775020,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [
      "explicit_max_cents"
@@ -774794,6 +775082,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -774848,6 +775137,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -774901,6 +775191,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -774960,6 +775251,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -775019,6 +775311,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -775073,6 +775366,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -775132,6 +775426,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -775170,6 +775465,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -775202,6 +775498,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -775240,6 +775537,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -775293,6 +775591,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -775351,6 +775650,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -775399,6 +775699,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -775447,6 +775748,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -775495,6 +775797,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -775543,6 +775846,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -775591,6 +775895,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "43",
     "soft": [],
     "wants_recurring": false
@@ -775634,65 +775939,12 @@
     "other": [],
     "other_optional": [],
     "pay_network": null,
-    "pay_with": "ASASKED",
-    "price_preference": null,
-    "quantity": null,
-    "raw": "x",
-    "recurring_every": null,
-    "size_label": "42",
-    "soft": [],
-    "wants_recurring": false
-   },
-   "findings": [
-    {
-     "code": "pay-recipient",
-     "severity": "block",
-     "text": "The payment goes to 9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM, not to the shop's address 7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU."
-    }
-   ],
-   "over_limit": false,
-   "payees": [],
-   "payment": {
-    "amount": 129.99,
-    "binding": null,
-    "max_slippage_bps": 100,
-    "merchant": "7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
-    "network": "solana",
-    "rate": 1.0,
-    "swap": {
-     "amount_in": 250000.0,
-     "from_token": "ASASKED",
-     "min_out": 130.8,
-     "quote_out": 132.1,
-     "rate": 0.00053
-    },
-    "to": "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
-    "token": "USDC"
-   },
-   "spent_before_cents": 0,
-   "total_cents": 12999
-  },
-  {
-   "facts": {
-    "brand": null,
-    "brand_not": [],
-    "color": "black",
-    "deadline_days": null,
-    "disputed": [],
-    "explicit_max_cents": null,
-    "level": null,
-    "lines": [],
-    "max_every": null,
-    "model": null,
-    "needs_refundable": false,
-    "other": [],
-    "other_optional": [],
-    "pay_network": null,
     "pay_with": null,
     "price_preference": null,
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -775737,6 +775989,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -775785,6 +776038,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -775835,6 +776089,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -775885,6 +776140,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -775935,6 +776191,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -775979,6 +776236,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -776024,6 +776282,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -776068,6 +776327,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -776118,6 +776378,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -776162,6 +776423,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -776206,6 +776468,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -776256,6 +776519,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -776304,6 +776568,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -776352,6 +776617,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -776405,6 +776671,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -776453,6 +776720,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -776507,6 +776775,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -776561,6 +776830,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -776611,6 +776881,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -776665,6 +776936,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -776721,6 +776993,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -776777,6 +777050,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -776831,6 +777105,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -776885,6 +777160,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -776939,6 +777215,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": "42",
     "soft": [],
     "wants_recurring": false
@@ -776993,6 +777270,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -777025,6 +777303,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -777057,6 +777336,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -777091,6 +777371,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [
      "brand"
@@ -777125,6 +777406,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -777157,6 +777439,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -777189,6 +777472,7 @@
     "quantity": 1,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -777221,6 +777505,7 @@
     "quantity": null,
     "raw": "",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -777253,6 +777538,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": "month",
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -777285,6 +777571,7 @@
     "quantity": 4,
     "raw": "x",
     "recurring_every": "monthly",
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -777317,6 +777604,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -777349,6 +777637,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -777381,6 +777670,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -777413,6 +777703,7 @@
     "quantity": null,
     "raw": "x",
     "recurring_every": "month | week",
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": true
@@ -777445,6 +777736,7 @@
     "quantity": null,
     "raw": "Pro Staff 97, red",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -777477,6 +777769,7 @@
     "quantity": null,
     "raw": "Pro Staff 97, black",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -777509,6 +777802,7 @@
     "quantity": null,
     "raw": "Pro Staff 97, black\n\n(The agent asked: Before I buy this, please check - - Asked for black, the item is red - Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: No, that's not what I asked for. Don't buy it.)",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -777541,6 +777835,7 @@
     "quantity": null,
     "raw": "Pro Staff 97, black\n\n(The agent asked: Before I buy this, please check - - Asked for black, the item is red - Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: Yes, that's right, go ahead.)",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false
@@ -777573,6 +777868,7 @@
     "quantity": null,
     "raw": "The Pro Staff 97, black please\n\n(The agent asked: Before I buy this, please check - - Asked for black, the item is red - Wilson Pro Staff 97, 4 1/4 grip, red. Should I still go ahead?\nThe person answered: Yes, that's right, go ahead.)",
     "recurring_every": null,
+    "return_days": null,
     "size_label": null,
     "soft": [],
     "wants_recurring": false

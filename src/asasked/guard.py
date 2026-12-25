@@ -40,7 +40,9 @@ a payment to any other address is refused, even if the request names it.
 When the person asks to be able to return it, a cart line can also say what a
 return costs: "return_shipping" (what the buyer pays to send one item back,
 0 if free) and "restocking_fee" (what the shop keeps). A return costing half
-the price or more is a reason to ask; a cheaper one is a note.
+the price or more is a reason to ask; a cheaper one is a note. When the person
+names a number of days ("I need 30 days to return it"), "return_window_days"
+(how many days the shop takes returns for) is compared with it.
 
 A Verifiable Intent mandate is optional. A feature the cart does not have is
 not checked but goes into notes ("could not be checked"). With the person's
@@ -125,6 +127,11 @@ def _cart_item(i: int, item: dict) -> tuple[str, dict, int]:
                                 or not fee >= 0):
             raise ValueError(f"cart[{i}]: {key} must be a number not below zero, or null")
         fees.append(fee)
+    window = item.get("return_window_days")
+    if window is not None and (isinstance(window, bool) or not isinstance(window, int)
+                               or window < 0):
+        raise ValueError(f"cart[{i}]: return_window_days must be a whole number "
+                         "not below zero, or null")
     product = {
         "sku": f"cart-{i}",
         "name": item["name"],
@@ -135,6 +142,7 @@ def _cart_item(i: int, item: dict) -> tuple[str, dict, int]:
         "category": item.get("category"),
         "price_cents": round(price * 100),
         "refundable": item.get("returnable"),
+        "return_window_days": window,
         "ships_in_days": item.get("delivery_days"),
         # What a return of one item costs the buyer: return shipping plus the
         # restocking fee. None when the shop says neither.

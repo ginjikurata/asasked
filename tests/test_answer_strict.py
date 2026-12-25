@@ -52,6 +52,12 @@ def test_a_broken_number_is_asked_again(monkeypatch):
     assert facts.deadline_days is None and facts.explicit_max_cents == 2000
 
 
+def test_a_return_window_below_a_day_is_asked_again(monkeypatch):
+    answers = iter([{"return_days": 0}, {"needs_refundable": True, "return_days": 30}])
+    monkeypatch.setattr(coherence, "call_model", lambda *a, **k: next(answers))
+    assert coherence.extract_intent("30 days to return it").return_days == 30
+
+
 def test_a_number_broken_twice_fails(monkeypatch):
     import pytest
     monkeypatch.setattr(coherence, "call_model", lambda *a, **k: {"explicit_max_cents": 0})

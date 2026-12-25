@@ -42,8 +42,8 @@ TWO_DECIMAL = frozenset({"USD", "EUR", "GBP", "CAD", "AUD", "NZD", "CHF", "SEK",
                          "ZAR", "RUB", "TRY", "ILS", "AED"})
 
 # Item attributes the guard knows (see guard._cart_item); details() may give these.
-DETAILS = ("brand", "color", "size", "level", "category", "returnable", "delivery_days", "units",
-           "recurring")
+DETAILS = ("brand", "color", "size", "level", "category", "returnable", "return_shipping",
+           "restocking_fee", "return_window_days", "delivery_days", "units", "recurring")
 
 
 class CheckoutError(ValueError):

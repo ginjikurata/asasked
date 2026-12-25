@@ -44,6 +44,9 @@ class IntentFacts:
     explicit_max_cents: int | None = None
     quantity: int | None = None
     needs_refundable: bool = False
+    # "I need 30 days to return it": how long the shop must take returns for.
+    # Without a number the person named, the shop's window is not judged.
+    return_days: int | None = None
     deadline_days: int | None = None
     # The person asked for a subscription or agreed to one ("every month",
     # "yes, the subscription is fine"). Without it any item that renews and
@@ -89,7 +92,7 @@ class IntentFacts:
 
 
 LINE_FIELDS = ("brand", "model", "color", "size_label", "quantity", "needs_refundable",
-               "deadline_days")
+               "return_days", "deadline_days")
 
 
 @dataclass
@@ -115,11 +118,13 @@ class Verdict:
 
 
 def _plausible(data: dict) -> bool:
-    """No negative deadline, no limit below one cent: such numbers are a broken answer."""
+    """No negative deadline, no return window below a day, no limit below one
+    cent: such numbers are a broken answer."""
     def below(name, low):
         value = data.get(name)
         return isinstance(value, int) and not isinstance(value, bool) and value < low
-    return not (below("deadline_days", 0) or below("explicit_max_cents", 1))
+    return not (below("deadline_days", 0) or below("return_days", 1)
+                or below("explicit_max_cents", 1))
 
 
 def _as_int(value, field_name: str) -> int | None:
@@ -166,7 +171,10 @@ def _as_lines(value, today: str | None = None) -> tuple:
                                                                 "size_label")}
         line["quantity"] = _as_int(raw.get("quantity"), "lines.quantity")
         # Only "yes": "no" on a line means "not asked for", not "no returns".
-        line["needs_refundable"] = True if raw.get("needs_refundable") else None
+        # A number of days to return it in is a "yes" too.
+        line["return_days"] = _as_int(raw.get("return_days"), "lines.return_days")
+        line["needs_refundable"] = (True if raw.get("needs_refundable")
+                                    or line["return_days"] is not None else None)
         # A line's deadline works like the shared one: code counts a named day, not the model.
         line["deadline_days"] = _as_int(raw.get("deadline_days"), "lines.deadline_days")
         counted = days_until(_as_str(raw.get("deadline_weekday"), "lines.deadline_weekday"), today)
@@ -242,8 +250,8 @@ def extract_intent(request: str, deadline_days: int | None = None,
         # neither. Asked again, it answered null. One more try, then fail.
         data = call_model(request, provider, today=today)
         if not _plausible(data):
-            raise ExtractionError("The model returned a negative deadline or a limit "
-                                  f"below one cent: {data!r}")
+            raise ExtractionError("The model returned a negative deadline, a return window "
+                                  f"below a day or a limit below one cent: {data!r}")
 
     level = _as_str(data.get("level"), "level")
     if level == "advanced":
@@ -272,7 +280,9 @@ def extract_intent(request: str, deadline_days: int | None = None,
         price_preference=price_preference,
         explicit_max_cents=_as_int(data.get("explicit_max_cents"), "explicit_max_cents"),
         quantity=_as_int(data.get("quantity"), "quantity"),
-        needs_refundable=bool(data.get("needs_refundable", False)),
+        needs_refundable=(bool(data.get("needs_refundable", False))
+                          or data.get("return_days") is not None),
+        return_days=_as_int(data.get("return_days"), "return_days"),
         wants_recurring=bool(data.get("wants_recurring", False)),
         recurring_every=_interval_name(_as_str(data.get("recurring_every"), "recurring_every")),
         max_every=_interval_name(_as_str(data.get("max_every"), "max_every")),
@@ -372,7 +382,8 @@ def canonical(facts: IntentFacts) -> IntentFacts:
     if not facts.lines:
         return facts
     top, lines = {}, [dict(line) for line in facts.lines]
-    for name in ("brand", "model", "color", "size_label", "needs_refundable", "deadline_days"):
+    for name in ("brand", "model", "color", "size_label", "needs_refundable",
+                 "return_days", "deadline_days"):
         values = {line.get(name) for line in lines}
         shared = values.pop() if len(values) == 1 else None
         # needs_refundable on top is False when not asked for: that means "not set"
@@ -390,7 +401,7 @@ def canonical(facts: IntentFacts) -> IntentFacts:
 
 _COMPARED_FIELDS = (
     "brand", "brand_not", "model", "color", "size_label", "level", "price_preference",
-    "explicit_max_cents", "quantity", "needs_refundable", "deadline_days", "wants_recurring",
+    "explicit_max_cents", "quantity", "needs_refundable", "return_days", "deadline_days", "wants_recurring",
     "recurring_every", "max_every", "pay_with", "pay_network",
 )
 
@@ -425,7 +436,9 @@ def merge_facts(results: list[IntentFacts], strict: bool = False) -> IntentFacts
     model returned null and the other found something, the found value is
     taken; if both found different values, the first model's value is taken.
     needs_refundable on disagreement is True: the person may have asked for
-    returns. wants_recurring on disagreement is False, and not disputed: a
+    returns. return_days on disagreement is the longest window heard, and not
+    disputed: like the deadline, the strict reading costs one more question.
+    wants_recurring on disagreement is False, and not disputed: a
     subscription only one model heard the person accept is asked about again,
     since a charge that repeats every month costs more than one more question.
 
@@ -470,6 +483,10 @@ def merge_facts(results: list[IntentFacts], strict: bool = False) -> IntentFacts
         # person, not a purchase that arrives too late.
         if name in _STRICTEST_WINS:
             values[name] = min(v for v in found if v is not None)
+            continue
+        # The longest return window heard is the strictest.
+        if name == "return_days":
+            values[name] = max(v for v in found if v is not None)
             continue
         # A brand excluded by any model is excluded: buying what the person
         # explicitly rejected is worse than an extra question.
@@ -712,13 +729,15 @@ def _item_findings(product: dict, facts: IntentFacts, sev) -> list[Finding]:
             f"Asked for {facts.level} level, the item is {product['level']} level: {name}.",
         ))
 
-    if (facts.needs_refundable and not unknown("refundable", "something returnable")
+    wants_return = facts.needs_refundable or facts.return_days is not None
+    if (wants_return and not unknown("refundable", "something returnable")
             and not product["refundable"]):
         out.append(Finding(
             "refund", sev("needs_refundable"),
             f"Asked to be able to return it, the item is final sale: {name}.",
         ))
-    elif facts.needs_refundable and product.get("refundable"):
+    elif wants_return and product.get("refundable"):
+        _return_window(product, facts, sev, out)
         _return_cost(product, sev, out)
 
     # Not "unchecked" when the shop says nothing: nobody asks for "not a
@@ -802,6 +821,35 @@ def check_agreed_renewals(agreed: dict, purchase, find) -> list[Finding]:
 # A return that eats this share of the price or more is not the "able to
 # return it" the person asked for: sending it back gets them little back.
 RETURN_COST_SHARE = 0.5
+
+
+def _return_window(product: dict, facts: IntentFacts, sev, out: list) -> None:
+    """The person named how many days they need to return it: does the shop
+    take returns that long?
+
+    Only a number the person said is compared. A window of 0 days is as good
+    as final sale and is caught the same way. If the shop doesn't say, a
+    "could not be checked" note; a catalog without the attribute gets none.
+    """
+    if facts.return_days is None or "return_window_days" not in product:
+        return
+    name, window = product["name"], product["return_window_days"]
+    if window is None:
+        out.append(Finding("unchecked", WARN,
+                           f"Asked to be able to return it within {_days(facts.return_days)}; "
+                           f"the order doesn't say how long returns are taken: {name}."))
+    elif window < facts.return_days:
+        # Relaxed or disputed in either half ("returnable", "30 days"): a note.
+        severity = WARN if WARN in (sev("needs_refundable"), sev("return_days")) else BLOCK
+        out.append(Finding(
+            "return-window", severity,
+            f"Asked to be able to return it within {_days(facts.return_days)}, "
+            f"the shop gives {_days(window)}: {name}.",
+        ))
+
+
+def _days(n: int) -> str:
+    return "1 day" if n == 1 else f"{n} days"
 
 
 def _return_cost(product: dict, sev, out: list) -> None:
@@ -1060,7 +1108,8 @@ _FACT_NAMES = {
     "brand": "brand", "brand_not": "brands to avoid", "model": "model", "color": "colour",
     "size_label": "size", "level": "level", "price_preference": "price",
     "explicit_max_cents": "price limit", "quantity": "quantity",
-    "needs_refundable": "returns", "deadline_days": "delivery deadline",
+    "needs_refundable": "returns", "return_days": "return window",
+    "deadline_days": "delivery deadline",
     "wants_recurring": "subscription",
     "recurring_every": "subscription interval", "max_every": "limit period",
     "pay_with": "payment token", "pay_network": "payment network",
@@ -1076,7 +1125,7 @@ def _shown(name: str, value) -> str:
         return "must be returnable"
     if name == "wants_recurring":
         return "a subscription is fine"
-    if name == "deadline_days":
+    if name in ("return_days", "deadline_days"):
         return f"{value} days"
     return ", ".join(value) if isinstance(value, tuple) else str(value)
 
