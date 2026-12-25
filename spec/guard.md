@@ -56,6 +56,7 @@ person did not state is `null` (or `false` for `needs_refundable`).
 | `explicit_max_cents` | integer | A stated spending limit, in minor units. Hyperbole is not a limit. |
 | `quantity` | integer | How many, **in the units the person counts** (cans of balls, not packs). |
 | `needs_refundable` | boolean | The person wants to be able to return or exchange. |
+| `return_days` | integer | How many days the person said they need to be able to return it. A number implies `needs_refundable`. |
 | `deadline_days` | integer | Days until a stated deadline, relative to a given *today*. |
 | `pay_with` | string | The token or coin the person wants to pay with ("pay in USDC", "with my SOL"), as an upper-case ticker without `$`. Not a card, cash or the currency prices are in. |
 | `pay_network` | string | The blockchain the person named for the payment ("on Solana"), lower-case English. |
@@ -76,6 +77,8 @@ person did not state is `null` (or `false` for `needs_refundable`).
      estimates of one deadline are not a disagreement about whether it exists,
      and extractors miss stated deadlines and limits far more often than they
      invent them; the cost of a wrong value is one extra question;
+   - `return_days` found by **at least one** extractor → the longest value
+     found, not disputed, for the same reason;
    - `brand_not` → the union: a brand any extractor heard excluded stays
      excluded;
    - one extractor found a value and another returned `null` → the found
@@ -106,9 +109,8 @@ person did not state is `null` (or `false` for `needs_refundable`).
 ## 5. Checks
 
 Every check compares one fact with the cart. The item attributes it needs
-(brand, name, colour, size, level, returnability and return cost, delivery time,
-units, price)
-come from the catalog or checkout data. If the person stated a fact and the
+(brand, name, colour, size, level, returnability, return cost and return window,
+delivery time, units, price) come from the catalog or checkout data. If the person stated a fact and the
 item has no value for the attribute it needs, the check does not run; it
 returns an `unchecked` finding, always `warn`, so the person sees what could
 not be checked.
@@ -123,6 +125,7 @@ not be checked.
 | `level` | item level is not `level` and not `any` |
 | `refund` | `needs_refundable` and the item is final sale |
 | `return-cost` | `needs_refundable`, the item is returnable, and returning one item (return shipping + restocking fee) costs half its price or more; a cheaper non-free return is a note |
+| `return-window` | `return_days` is stated, the item is returnable, and the shop takes returns for fewer days |
 | `deadline` | item delivery time > `deadline_days` |
 | `price` | `price_preference = cheap`, a single-item cart, and an item that fits every stated fact is more than 15% cheaper among the allowed items |
 | `explicit-max` | cart total > `explicit_max_cents` |
@@ -267,6 +270,8 @@ verified by a human without trusting a model.
   delivery time on the item, the `refund` and `deadline` checks cannot run.
   Without the return shipping and restocking fee, `return-cost` cannot run
   and the guard notes that the order doesn't say what a return costs.
+  Without the return window, `return-window` cannot run, and the guard notes
+  that the order doesn't say how long returns are taken.
 - **`price` is a heuristic.** "Cheap" is compared only within items that fit
   every other stated fact, with a fixed 15% threshold.
 - **Extraction quality bounds the guard.** Two extractors reduce silent errors

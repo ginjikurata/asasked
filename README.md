@@ -47,7 +47,9 @@ guard.check([{"name": "ASICS Gel-Nimbus 26", "brand": "ASICS", "color": "Black/W
   able to return it, pass `return_shipping` (what the buyer pays to send one
   item back; 0 if free) and `restocking_fee` (what the shop keeps). A return
   that costs half the price or more is a reason to ask; a cheaper non-free
-  return is shown in `notes`.
+  return is shown in `notes`. If the person said how long they need ("30 days
+  to return them"), pass `return_window_days`: a shorter window is a reason to
+  ask.
 - An item that renews and charges again (a subscription, a free trial that
   turns paid) carries `"recurring": {"every": "month", "price": 12.99}`;
   `price` is the renewal price and defaults to the item's price. Such an item

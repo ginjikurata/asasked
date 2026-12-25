@@ -6,6 +6,17 @@ export type Day = { date: string; changes: Change[] };
 
 export const CHANGELOG: Day[] = [
   {
+    date: "2026-12-25",
+    changes: [
+      {
+        area: "guard",
+        text:
+          "In the code, not in a release yet: the guard checks how long the shop takes returns. When the person says how many days they need (\"30 days to return them\") and the cart item's return_window_days is shorter, the guard asks the person instead of paying. If the order doesn't state the window, that goes in a note. Python and TypeScript give the same answers.",
+        commit: "928e54c",
+      },
+    ],
+  },
+  {
     date: "2026-12-17",
     changes: [
       {
